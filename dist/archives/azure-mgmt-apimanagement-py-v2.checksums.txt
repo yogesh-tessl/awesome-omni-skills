@@ -1,0 +1,2 @@
+5469d11ffe1f67c56db2a7e9d84624676b9b2810c85f91f426a4e5072f715c01  azure-mgmt-apimanagement-py-v2.zip
+c2bc0b2d5532986134cdbd3254bd06d2b052dc99dbaed5ee9100670f25f8a3b4  azure-mgmt-apimanagement-py-v2.tar.gz

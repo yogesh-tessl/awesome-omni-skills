@@ -1,0 +1,2 @@
+3445e1e5546f6fae655c68afad3b672cd6d2b4044118b2169928d17ced7283d2  mermaid-expert-v2.zip
+61ab172b861f1f9b95cc7f89529a891a41f2b6db3c2f5fa7f9aaea32cca1d69b  mermaid-expert-v2.tar.gz

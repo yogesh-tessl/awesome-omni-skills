@@ -1,0 +1,2 @@
+4d80f964576dad7e61a0275f5ed4cc90fab1c95138d0f30da6c9794149415358  inventory-demand-planning-v2.zip
+4467acf3dbaf95b67d3f3f7bae517514c2b9855b134a44052aa2d00527467a7d  inventory-demand-planning-v2.tar.gz

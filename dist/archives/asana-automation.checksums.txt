@@ -1,0 +1,2 @@
+48d391670660f8bdfcd281384940880bc0eb0dfc0ecd4c16e2b35665a8314a4d  asana-automation.zip
+833b2807dde9d0f891471f9e866b5c4ed981d1fa19789487962fef1ea2b3d68c  asana-automation.tar.gz

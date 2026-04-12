@@ -1,0 +1,2 @@
+56c05820d93be350ebc18093f18968ee8856d288920289fd773cc1cfb6164b7f  odoo-sales-crm-expert.zip
+7b1c2aca00c4fd0dc343d31830ec569c6ce0cb46095ebc6fc503285e80aaa62e  odoo-sales-crm-expert.tar.gz

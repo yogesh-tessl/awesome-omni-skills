@@ -1,0 +1,2 @@
+e6c5bd0f5f1d5efb1d59e2c0a752f8df603df5b8212351ad9e8aa37e6a3a177e  database-design-v3.zip
+412793ecd640a73ed9e68da4d195949710d91b42cb47c3be615acceedeef9b72  database-design-v3.tar.gz

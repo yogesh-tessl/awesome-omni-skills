@@ -1,0 +1,2 @@
+1dd6337745c99df8dfbf61bef1bae6243f803df5391f72489f3cb345ccd0f05a  docker-expert-v3.zip
+d63da5cc00ccb3c44992fcb7c9dee10bdcf801d74201b1cc99fa7832fca3ed7f  docker-expert-v3.tar.gz

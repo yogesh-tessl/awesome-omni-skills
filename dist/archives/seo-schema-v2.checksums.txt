@@ -1,0 +1,2 @@
+b02a85c5ba32b1f6d042dd5751ff68658c6dc2ad14e5aec97222dceb2a960ab4  seo-schema-v2.zip
+144eae594b3b5149259768a8cebb70fcaa096d6dce263845effd4c2915314a71  seo-schema-v2.tar.gz

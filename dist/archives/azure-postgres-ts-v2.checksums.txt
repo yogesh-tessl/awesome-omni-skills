@@ -1,0 +1,2 @@
+a8190e7999ea6f33db2fd07a35abf102238f52cbfe8d8bca7ccbae9f8b9e47af  azure-postgres-ts-v2.zip
+4d464c35ba94ebb88efc2181ff8ae13e431377e30a933ef7b20ac19405f37844  azure-postgres-ts-v2.tar.gz

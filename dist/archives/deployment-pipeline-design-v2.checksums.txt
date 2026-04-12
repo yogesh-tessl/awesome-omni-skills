@@ -1,0 +1,2 @@
+07648cea9a601d750f1443c3944ef51b5d03031cdb594b82feaa18afc14ee822  deployment-pipeline-design-v2.zip
+7b9ccc298b156b595b439cf90b377deac9e749467edab5e8724650ae1ad8a692  deployment-pipeline-design-v2.tar.gz

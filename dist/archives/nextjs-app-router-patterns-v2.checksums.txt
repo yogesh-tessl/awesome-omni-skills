@@ -1,0 +1,2 @@
+ce9c455c0b7a4e012ab1031f2a767826e4b0a9f53b79e4ce381c68195afa6a13  nextjs-app-router-patterns-v2.zip
+8de20290b88cc5fc10157bbe65416f075a608bfd76f0197e86cbce13c9cc6236  nextjs-app-router-patterns-v2.tar.gz

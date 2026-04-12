@@ -1,0 +1,2 @@
+175104d74f8fe06534b1f7b0729d064c4ab3992e802ea75121874626414443b0  hugging-face-paper-publisher.zip
+66d3f5361aa63fa15d24a9a091f909f1b533434598b200fc4cf9eafec36827c4  hugging-face-paper-publisher.tar.gz

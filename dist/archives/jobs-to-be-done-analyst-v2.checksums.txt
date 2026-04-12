@@ -1,0 +1,2 @@
+89a1069f4a48f78b60fcb1400892006de04eacb1aeec60a5fe5b97af4e0c149f  jobs-to-be-done-analyst-v2.zip
+56af6f35b9d5f61a16f0223a808175d85e4245d46df2ef2f6674afb69ada8e57  jobs-to-be-done-analyst-v2.tar.gz

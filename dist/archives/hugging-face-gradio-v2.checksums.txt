@@ -1,0 +1,2 @@
+e7cb4408afc0e048e5b70e758db87d243ee9f7cce54570ff92625e7894f1772c  hugging-face-gradio-v2.zip
+a7d9de3a6740627b16b2875f77b7223b92f5a78a8228fc7d37a737f5a8fa1623  hugging-face-gradio-v2.tar.gz

@@ -1,0 +1,2 @@
+efb5cedd1523bc5bb4899ff2db3476a8910a4b3b514cdcb0bb028809257d4960  00-andruia-consultant-v2.zip
+09b59eb6e8442547883ff0a99ab56eb071074e99084aec891802735992ddcc62  00-andruia-consultant-v2.tar.gz

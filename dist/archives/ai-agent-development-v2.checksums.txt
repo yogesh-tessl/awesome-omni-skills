@@ -1,0 +1,2 @@
+e263132f5d980bf8023805215dc3903a3ab66013d4b4fda42f5702a53bee1f02  ai-agent-development-v2.zip
+57155f9fc7ed8ade1536aed313947a13efc9597b05a77dfbcde93083f95f4ed3  ai-agent-development-v2.tar.gz

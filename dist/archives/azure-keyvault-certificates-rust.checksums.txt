@@ -1,0 +1,2 @@
+a4beae1b7700645a8f7519a18e7f898efb290da460a92e6b6e28cafd0689bae4  azure-keyvault-certificates-rust.zip
+3c426578165847dd759b6efe5bda23014543620e72326c50c2d0f9a0eecf2e72  azure-keyvault-certificates-rust.tar.gz

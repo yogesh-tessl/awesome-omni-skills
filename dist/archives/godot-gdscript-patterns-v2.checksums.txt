@@ -1,0 +1,2 @@
+1edd6d5dded34ea9759795d107c63eb949d92f63204b379aad926ca6427af27a  godot-gdscript-patterns-v2.zip
+45e8409e257a943828c65f8c4c21009eea8cf93ec8eabaede2843f7e834403c7  godot-gdscript-patterns-v2.tar.gz

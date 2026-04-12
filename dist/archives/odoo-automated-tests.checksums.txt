@@ -1,0 +1,2 @@
+73a68388b20c91a6fa36c25c14a9c64ccdc9954ad68e6a9423da28ec4a3820d4  odoo-automated-tests.zip
+66f77eccccf28114f13309311d2cc7cb653a1533f300c42c9e4baa1b8ef017c1  odoo-automated-tests.tar.gz

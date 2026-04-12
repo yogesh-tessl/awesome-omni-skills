@@ -1,0 +1,2 @@
+b86b24fd0d08c797efbad5245df9ed98c10eb7b83feba39c05c066e76c3653b1  cc-skill-backend-patterns-v2.zip
+b826b87434a15e54292859b6340f0c65e37eead8906ada5b25afae0c5d3ea181  cc-skill-backend-patterns-v2.tar.gz

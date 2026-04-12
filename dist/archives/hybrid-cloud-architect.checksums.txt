@@ -1,0 +1,2 @@
+b5aaa26251d44aa10561746fda5ca362cda869efbeccd9f8e5b17c6bad41c3fb  hybrid-cloud-architect.zip
+89a3ee2b26448b3168ab775469ea6e605682b3caca8cfc61d32bdf3862ad12a6  hybrid-cloud-architect.tar.gz

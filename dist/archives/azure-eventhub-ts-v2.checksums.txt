@@ -1,0 +1,2 @@
+92a6626eb13e4f72de6764a49b34fd3d83936515a23344d48407caee4b231c24  azure-eventhub-ts-v2.zip
+44875b44a2b5a22bd37568816b4e401af6b5e4b601d55e3bb7b9ee0ead02b395  azure-eventhub-ts-v2.tar.gz

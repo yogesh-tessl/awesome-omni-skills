@@ -1,0 +1,2 @@
+ad373513e362fa15b69f1588495e3f2452dc8894dc9c31ebf01c35a5558e1e1e  hig-components-menus.zip
+e675aefe5bad9b60c77a08fd068436315407fb1dd0a9d51b5326a2a583dab29d  hig-components-menus.tar.gz

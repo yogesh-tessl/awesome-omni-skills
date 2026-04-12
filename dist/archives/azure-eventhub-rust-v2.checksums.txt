@@ -1,0 +1,2 @@
+dc543a972dca42d5ef5cbb7ed57fd14030d960af173ac2c28dbddaba6411e086  azure-eventhub-rust-v2.zip
+d5e3312f9c835f46d0e3796f4c619036e192b4db3ee47c696b027f66767cadba  azure-eventhub-rust-v2.tar.gz

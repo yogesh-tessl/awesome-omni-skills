@@ -1,0 +1,2 @@
+dbd13c44d1f39ee0752d9d08d1db23ff02bed9df91b5a86d3e5f8b0698bf403d  browser-automation-v2.zip
+b7da9d31b29d7fa2e8b6886029650787f8639d3d19595b9bf9fd2c9fa12ce812  browser-automation-v2.tar.gz

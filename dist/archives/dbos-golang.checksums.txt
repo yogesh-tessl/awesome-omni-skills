@@ -1,0 +1,2 @@
+41fbdbb874d670fd06be490746b6ad5bf478683ea72ea981e1969eee7301a5f7  dbos-golang.zip
+959cec11e8de6d6d9b786ea7fdffddd4ebe7a047268c107ef9d4ad5ab352e087  dbos-golang.tar.gz

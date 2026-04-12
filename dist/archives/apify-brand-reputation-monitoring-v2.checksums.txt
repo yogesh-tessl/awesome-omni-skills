@@ -1,0 +1,2 @@
+d56fd8c705b90a241d3a91ade8ede6173f21bf9fa9783c92432bafb67cfde4e1  apify-brand-reputation-monitoring-v2.zip
+4b6604b2f557ecd0ae8c0709406a94cf829449b7977bc77d9ee445a155bc17ba  apify-brand-reputation-monitoring-v2.tar.gz

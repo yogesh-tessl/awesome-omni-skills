@@ -1,0 +1,2 @@
+4355bce09ae14611ebdee52d7a9a8abee1bf7103b03f2012d9e3a0606dc5f496  linkedin-cli-v2.zip
+850f0b4aab2a1ff965d15705bd93214a3ffd3c2d02220b7e773fe80973a1bab9  linkedin-cli-v2.tar.gz

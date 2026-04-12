@@ -1,0 +1,2 @@
+d219be434233edd0df55fd916ee09f0150be4c0e7175e21826755602b2a4a9c8  google-sheets-automation.zip
+0ee9824c2cb1e193c52e6939b4a6b6043e15aae262483c8cb2790307a0415472  google-sheets-automation.tar.gz

@@ -1,0 +1,2 @@
+abf4dd85840f8230ed24e65114d8999348984273f7f19f894d6fa32aadef2a99  odoo-hr-payroll-setup-v2.zip
+395717b615931f8fa95b15d3dd09907f921fdce0041be1f3d260d09b3ee8fb05  odoo-hr-payroll-setup-v2.tar.gz

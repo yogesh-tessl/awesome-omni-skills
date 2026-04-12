@@ -1,0 +1,2 @@
+d9b42dd7f8ce1b8ab6a85167f921b80fc91795dfa94af6adf1d10ccbc954833f  git-hooks-automation-v2.zip
+bdfaa08b1bb82ec314822c3df13b157cbed3c39cbee034c747a8dcf7c51f1318  git-hooks-automation-v2.tar.gz

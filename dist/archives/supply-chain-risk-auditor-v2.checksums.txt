@@ -1,0 +1,2 @@
+2085f3d7d68bb968028c1f58444c427eb1cf42d0ea09b03592b52b1198fd2627  supply-chain-risk-auditor-v2.zip
+df1295c8392c36044076554e9a96370ece8cbc410da62162a063dd6cee237869  supply-chain-risk-auditor-v2.tar.gz

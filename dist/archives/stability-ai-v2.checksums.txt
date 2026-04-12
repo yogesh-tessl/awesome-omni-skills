@@ -1,0 +1,2 @@
+efeeef35ae6654e929b789c75026a50fe7c0f7a4c8a351d130c2753a68121ef4  stability-ai-v2.zip
+f0c7271890aa50900979e11adb065b211ceefbff29094c6b4ca0a3886fe907df  stability-ai-v2.tar.gz

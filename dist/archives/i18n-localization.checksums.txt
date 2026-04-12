@@ -1,0 +1,2 @@
+b044ab0129b9894c8253033e40ab2eae6f8ea88a5af093c07f9e334cbad8fd67  i18n-localization.zip
+18182cc2b463ec284d423faafe7b70a5421aa290d0a9669f5bd03d70572b8d94  i18n-localization.tar.gz

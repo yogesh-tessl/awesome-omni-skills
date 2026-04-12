@@ -1,0 +1,2 @@
+bf3caa52e840e07429879197f088333d7898512d13f1dc56ca48c9361109435c  github-actions-templates-v2.zip
+00070996dea60d1eec774d95688af8a5be18a1383bd3a4a69d31df2a82cd6d27  github-actions-templates-v2.tar.gz

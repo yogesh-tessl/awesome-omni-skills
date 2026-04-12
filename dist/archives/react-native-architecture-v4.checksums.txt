@@ -1,0 +1,2 @@
+dfaedb4c274bbde03ec47305347d374ba4e8386bce8e0c8cce48a4cb327d5a94  react-native-architecture-v4.zip
+b4a6793caeec1caee6e846a3a735b45e6ccd5f8503d359d3c3ddec5f9c4ee0cf  react-native-architecture-v4.tar.gz

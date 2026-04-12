@@ -1,0 +1,2 @@
+9529b84f077598b4940993d4de90998e495a5a927d465fdd3356be9961787b8c  azure-eventhub-py.zip
+aceeeddb60146a2d5169daa927adebe8c275fe3f610f4cc60281e2acce384cce  azure-eventhub-py.tar.gz

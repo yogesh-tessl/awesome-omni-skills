@@ -1,0 +1,2 @@
+b885dac946f5eb7407899365e3e4fecd757eb9be788edc68d4bb7d29165ef153  lightning-factory-explainer.zip
+ed80af07199227633b81bbdac306de47910ddb09ea0e41b72a1fede05ee43f47  lightning-factory-explainer.tar.gz

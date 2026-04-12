@@ -1,0 +1,2 @@
+12350592487267ee255c6fa728b3a3bd7afa283798d72149a15bb4c6a2b75de0  global-chat-agent-discovery-v2.zip
+74d5c1fa57e3a1e168c17a56fa0ea317e32836b687396488f79666fee398cccd  global-chat-agent-discovery-v2.tar.gz

@@ -1,0 +1,2 @@
+9a8d104a9e0110dfdbadaf345e7ecec906e1047383bc4d31300ed5953fb01409  skill-improver.zip
+b1902d75209e026baff4ef80e6d1217f8b212acab0e774a5c78c25cbfe949577  skill-improver.tar.gz

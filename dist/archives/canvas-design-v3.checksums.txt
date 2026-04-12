@@ -1,0 +1,2 @@
+9cef21ef6c67c384eea9799b41261cbe1b17eb6849a5a933dea389d44c66876e  canvas-design-v3.zip
+64aff4c66830ed3c49fe2793ac87ddb00f68ddd60c0c8330db2c2e361ea9c355  canvas-design-v3.tar.gz

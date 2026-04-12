@@ -1,0 +1,2 @@
+89f81d894acd559619af04d415cfa3df38ff1eb5677a11a0b8585ae420aafa85  senior-fullstack-v2.zip
+5508be1b7a5a0e2a603fe62367bf4d0a90a2181f76a9c69f03de9a2cfa753716  senior-fullstack-v2.tar.gz

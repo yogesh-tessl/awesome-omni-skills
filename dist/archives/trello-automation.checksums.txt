@@ -1,0 +1,2 @@
+e942b94d2f3eff16a40ba7b12ab6a0b52cdd7b6d5d6a2ca72843eb3b392f3cdc  trello-automation.zip
+ca7ded26f0d77824561bfed890e5b923bfb9c31ddd23b466583e18affd682840  trello-automation.tar.gz

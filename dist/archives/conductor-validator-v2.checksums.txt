@@ -1,0 +1,2 @@
+061830fee0da908cc5cf0184d47e0d4929f05e066a5d90f0414fc18ce60dc5fd  conductor-validator-v2.zip
+76c7a7fa0b2658501fca8989a9eceed8aa8666b6976a05cbccc9bc2e09d68b31  conductor-validator-v2.tar.gz

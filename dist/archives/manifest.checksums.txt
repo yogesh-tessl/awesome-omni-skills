@@ -1,0 +1,2 @@
+f1e12badd755235ce03b76f1bcb35e2ba39fcfac08fc5a363b1da05e0b2d559f  manifest.zip
+4aba611bba41a6e8a7d7a5c1c91e54e84c887c69e1a716810710628cb5f7a4c6  manifest.tar.gz

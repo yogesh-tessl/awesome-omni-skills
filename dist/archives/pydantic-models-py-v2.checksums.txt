@@ -1,0 +1,2 @@
+d3bb2de754852ec07b5c2162f06286904e06370aa47aba3e880e05edf5717e79  pydantic-models-py-v2.zip
+65a411d716f57ea732d2fa9f61a5ad50b788efaff4ca3688d554b76b57e3cc21  pydantic-models-py-v2.tar.gz

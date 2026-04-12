@@ -1,0 +1,2 @@
+cf8a767fba0db6c7b7fdbcbb676330793f8004c94250e40a2d7e930e4bf673ae  algolia-search-v3.zip
+0d2a13af3341bdf78f796949d24c84212d8ff60409ccbc460fcd788ad2f8b32c  algolia-search-v3.tar.gz

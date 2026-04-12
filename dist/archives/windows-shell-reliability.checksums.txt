@@ -1,0 +1,2 @@
+0804b592ff884cb3de3c8856556cf18f08a187535f33fade471dc80467442f64  windows-shell-reliability.zip
+9874f9474306bd52c324d0add7fbb8f696d808e901408cfc0671c2bc248134c3  windows-shell-reliability.tar.gz

@@ -1,0 +1,2 @@
+1a6a257b565d593f5a1e84192413767989ce664251490d2640d016254e54da93  deployment-validation-config-validate-v2.zip
+b44f529a58047d3cab553ae973f7ab1a9bf7f7f967be44b686c738f61cf5610a  deployment-validation-config-validate-v2.tar.gz

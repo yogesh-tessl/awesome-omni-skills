@@ -1,0 +1,2 @@
+b731c44ef08c22774b65e710b95e4db7f5d50ddc0e4d7e5f1e5d10c43fe3739f  yann-lecun-filosofia-v2.zip
+3bbebdd287a13b7b0e055e7dad4603ae4c042a58052e3346cb18c245a4446042  yann-lecun-filosofia-v2.tar.gz

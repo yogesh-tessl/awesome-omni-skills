@@ -1,0 +1,2 @@
+bec8e86ce6a0f8e514b15c4bff197f26557175c30f442b2345f272dae9f64312  plaid-fintech-v3.zip
+d7cd736556e8a71b3eb3237e1d86450043f0c02e3293bec45d4ebc9d950c6dc1  plaid-fintech-v3.tar.gz

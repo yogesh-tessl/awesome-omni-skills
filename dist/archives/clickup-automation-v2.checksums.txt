@@ -1,0 +1,2 @@
+3726c9052028e9781382430122d5f11749fa0d484ea5a7ab5a980fa2e1eb9d6f  clickup-automation-v2.zip
+5f1647081be47718d5f6c25f6d3e2fa752f9cfe21f702fc75b995e1f141ce18c  clickup-automation-v2.tar.gz

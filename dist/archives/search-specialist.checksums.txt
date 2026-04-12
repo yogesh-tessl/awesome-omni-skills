@@ -1,0 +1,2 @@
+72dcb5a62207718f0915cf8e6c0ee7040b60bcf84bccb4bd7ce78197b72d9d10  search-specialist.zip
+e5bafd548e55d5dc05cebf6b6860d99dc49d95f4a7b96cf3d831910af7aa13a9  search-specialist.tar.gz

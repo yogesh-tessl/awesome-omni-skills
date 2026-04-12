@@ -1,0 +1,2 @@
+1911cfcdd92816513fa3d761e74080e82af36657b40eadc4b9dff3b413cca6b9  sql-optimization-patterns.zip
+d92bfaf8b39421b63ddc34b55098ac7fd219bb411e7c101591ecc3e4afae24c8  sql-optimization-patterns.tar.gz

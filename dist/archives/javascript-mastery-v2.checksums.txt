@@ -1,0 +1,2 @@
+9ac36eb0c45108761914006ebf6971fa46388c606502efef176b7884a79f06b2  javascript-mastery-v2.zip
+4a0e49b05e98f149aff387a08c4e8cedd912413292cfa055b80e719f447e542d  javascript-mastery-v2.tar.gz

@@ -1,0 +1,2 @@
+e61d7e59acf2b43affcea3101bdd276f14fecab3485c31a4f3f77fd5682f7712  pakistan-payments-stack.zip
+fa49bf3f6b25ebd71a92b48289a55f3356d986960ac0e2aca2637c5985c1a06f  pakistan-payments-stack.tar.gz

@@ -1,0 +1,2 @@
+d31baf87d81dfac7e9a85bbde847193c63b7cc3d0c14635a061de1554871a01f  dotnet-backend-patterns-v2.zip
+39a242231cbe386444b4dc422b268eb434bd18bd2a04e773ea73b0915d46bb2f  dotnet-backend-patterns-v2.tar.gz

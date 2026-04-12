@@ -1,0 +1,2 @@
+713722b9e51286d3630f49ddbbefdc9ae6613d379786a2dc96bba777ba9fad5b  site-architecture.zip
+178a52b2cf663e397aa5d3978e63080ce2e44d423323875923bb6494f4e8be55  site-architecture.tar.gz

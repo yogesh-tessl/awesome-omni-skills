@@ -1,0 +1,2 @@
+9856cd41fad70db50899733fc55745b94b9adabef475f3c301c09b2e32ac79fc  circleci-automation-v2.zip
+5454c7a2df03bee54062098bc0d9e43d08f311a342e9785cae12e589f4596cde  circleci-automation-v2.tar.gz

@@ -1,0 +1,2 @@
+9cb6984fa39df5feb1f178235f1dadd02544d734e748bf20de2d9d1feebca5cf  vercel-ai-sdk-expert-v2.zip
+a80b50009d140c6f9172fe8986c4ef068e191c284ba060d3beb96d95396c1adf  vercel-ai-sdk-expert-v2.tar.gz

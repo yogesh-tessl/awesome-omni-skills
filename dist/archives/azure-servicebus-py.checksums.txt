@@ -1,0 +1,2 @@
+f7ed270b927d72e438a7e7181a88d41e958a92ce7ca4b230b5baa5b3163b2456  azure-servicebus-py.zip
+f58c458113c8421aba145e7369f4b1cb6ef0fc541d10d661ad85d25396f4b296  azure-servicebus-py.tar.gz

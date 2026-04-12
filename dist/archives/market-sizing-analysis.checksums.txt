@@ -1,0 +1,2 @@
+8b300e6730ee63e65232443bb4e5bdc908162034850b5212ac05f0cd84d106ce  market-sizing-analysis.zip
+2d058c3642506f439080a8851616189abbd1aefb3c518dcadd9e1dfd347eea82  market-sizing-analysis.tar.gz

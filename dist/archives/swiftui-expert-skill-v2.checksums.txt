@@ -1,0 +1,2 @@
+e6f87a19d0fc18cd2119b97bbdaaa27c1e1c8bd8adc679a077f0819491093779  swiftui-expert-skill-v2.zip
+c63ddfd967bd6da3eb6a237c77685b4be0f91156a4513b779c2a9ddbfb464c61  swiftui-expert-skill-v2.tar.gz

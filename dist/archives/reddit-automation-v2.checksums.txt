@@ -1,0 +1,2 @@
+0dbfe7a380acc5f19d2e805b95edcf4016670b589e66963c3b89850ed5c15333  reddit-automation-v2.zip
+0bb574b8cfa63d5228cbe6d9956d38c5f898acf2620a2312f40b2c97ff5feb25  reddit-automation-v2.tar.gz

@@ -1,0 +1,2 @@
+0dd91349c9f773dffca5fe6ea5e6504751394724fdafeedca2e58eff47851bf5  customer-psychographic-profiler.zip
+547d13062851dc86af98c694f4537a295a1e6495e5070271ec5f5c26a22e8888  customer-psychographic-profiler.tar.gz

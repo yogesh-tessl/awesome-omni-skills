@@ -1,0 +1,2 @@
+89a7c41c5a4cfd5888afe720b8a2f20af37c6562756682d9c6606faa0664de7d  devops-deploy.zip
+0a8a167d1dc87b4634e1acf205dd86c416489dce821cf239d0416e74bdb175bc  devops-deploy.tar.gz

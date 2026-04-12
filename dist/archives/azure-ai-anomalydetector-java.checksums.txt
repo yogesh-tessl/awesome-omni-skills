@@ -1,0 +1,2 @@
+0380d5d6d40069ef7126704f9e821b7b48f3ce160f37384dc886fdd33dfd0c88  azure-ai-anomalydetector-java.zip
+4c436e6e04e66812f0731e7c23c5069aab96564f44ac6162f9c57fc00cd11873  azure-ai-anomalydetector-java.tar.gz

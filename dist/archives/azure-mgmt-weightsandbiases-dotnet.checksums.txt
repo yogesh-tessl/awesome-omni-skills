@@ -1,0 +1,2 @@
+8553bbd77641ae459b16fc17aa6a028b009e7083dea5dce73d9844cf71c0cba5  azure-mgmt-weightsandbiases-dotnet.zip
+e4845c0cab43466eb3132b78510f689c8d96e78d1e93b3a293f4664861e11f4a  azure-mgmt-weightsandbiases-dotnet.tar.gz

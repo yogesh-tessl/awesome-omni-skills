@@ -1,0 +1,2 @@
+5121b953bedd4e2e5bea321c05815d9d123b05cd633ffe68d9f7fc08a7bf1006  makepad-platform.zip
+5d96e591e811431eda9d7dcc1d72d707fb08e61f8c923a107f247e8e3daeb980  makepad-platform.tar.gz

@@ -1,0 +1,2 @@
+a92fbdaed79c87cc0c4496dfc305d58d5dad5e67636bcedd18711e61470fe710  geoffrey-hinton-v2.zip
+8feb32393c83afffeab3b2683396c75391c0efbbb95222840ab83814a78282f8  geoffrey-hinton-v2.tar.gz

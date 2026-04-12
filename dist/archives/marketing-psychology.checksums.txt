@@ -1,0 +1,2 @@
+427ce72cbc64cf799902b5ffee859230652dec907479bb0e483664df1dbb5862  marketing-psychology.zip
+e45b9298514c5766d8916c8070d79b8f7fadc3b3c1b7db3d3d8562439a43b9db  marketing-psychology.tar.gz

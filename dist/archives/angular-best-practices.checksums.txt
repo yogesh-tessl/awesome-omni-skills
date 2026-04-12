@@ -1,0 +1,2 @@
+436fa95f92ab98a7a9b7aea4a159ab6c0a9f3127ac2e5276c252ef0ec3c55d09  angular-best-practices.zip
+ea3d19f0473abaccd48c4c167d07b0313f2f88485862cbeed190431aa2a667a4  angular-best-practices.tar.gz

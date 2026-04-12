@@ -1,0 +1,2 @@
+4d34f9fe0013a101b5827be6eedf2b93bca944f2b9031043eed5fe84b170b8c1  team-collaboration-standup-notes.zip
+d8c987ffbd53261fe70303c075d747928335eb23965621312e8038858bebb75c  team-collaboration-standup-notes.tar.gz

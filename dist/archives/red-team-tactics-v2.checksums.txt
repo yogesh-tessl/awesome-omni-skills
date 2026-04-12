@@ -1,0 +1,2 @@
+d5c46ca83f0da41d818a48df25124e56dbc339a4587267913bee3867631ab8ee  red-team-tactics-v2.zip
+cccd4ec97141bf98e8c562dc4fbcf85f2d684bc7a6897d6d7c66ab1667c9f98a  red-team-tactics-v2.tar.gz

@@ -1,0 +1,2 @@
+1931cb4e32a146abc376e66cb01d41f2d7bf6751104861fd50aebdb5e7f8f0ce  jira-automation-v2.zip
+b69542c4c740823cdb6c431647541506f2ee42575f2a4790f5c0defbf1af86f6  jira-automation-v2.tar.gz

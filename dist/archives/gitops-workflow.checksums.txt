@@ -1,0 +1,2 @@
+43ea6c36e9422934bf4d6f03551bc6978c03d413818be211fc0e32ad69391fc1  gitops-workflow.zip
+a00ff6df83743a470167a379a3d2f55b8b0633dcba00cafc69d9dfdff8c7c57c  gitops-workflow.tar.gz

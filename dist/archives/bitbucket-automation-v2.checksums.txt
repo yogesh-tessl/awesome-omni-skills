@@ -1,0 +1,2 @@
+c5a866ab58eeedae9e8b69ad36856856288386ca23427594640528931aa58b65  bitbucket-automation-v2.zip
+fc7a68df2f0e2d66a7f03f3cab7e70586ae8728d21a71043cdb8140e5c5f7bdc  bitbucket-automation-v2.tar.gz

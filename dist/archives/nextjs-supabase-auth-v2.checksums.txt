@@ -1,0 +1,2 @@
+4af5d6ee03d6bfda61fad3da16c846f78ccb7523fdefc57726b7f9daad23b141  nextjs-supabase-auth-v2.zip
+50197d314a4746421e9998cf24a795446dcaaa59aad04fdad25a58c2501e6732  nextjs-supabase-auth-v2.tar.gz

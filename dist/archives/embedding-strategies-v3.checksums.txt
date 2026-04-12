@@ -1,0 +1,2 @@
+abd8bcc4f2434970ccc3ba606f29aa65bd259e93e8e9450762fdb634661c5ae6  embedding-strategies-v3.zip
+2a42e4b3ffb8132c9778b3eadb877220691847fdbe633b8d06289188c6b8152c  embedding-strategies-v3.tar.gz

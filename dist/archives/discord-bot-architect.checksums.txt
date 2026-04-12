@@ -1,0 +1,2 @@
+cf8dc7d6db1009185bfbf4ad0542819a0f906b127d77e255eb88c73505fd5a25  discord-bot-architect.zip
+7cc440e34aea06bc1438fa11d3aa0d18cb4b37b6708f08d265e4c622bf540b09  discord-bot-architect.tar.gz

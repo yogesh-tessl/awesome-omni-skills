@@ -1,0 +1,2 @@
+0966e9d28569992e853b6ae9f516311abc7b37c2942e9a05d9725ac6f59e4e7a  browser-automation-v3.zip
+3fb34bceca89d099e0499fbfe79267eb160c9033673113ff2f3c3d367f1ec77f  browser-automation-v3.tar.gz

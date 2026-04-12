@@ -1,0 +1,2 @@
+c67a1c5fa26d5291b4f01845306e9c6f1b94f7f7bd3b437391a5ddaffbe60084  azure-mgmt-fabric-dotnet-v2.zip
+67a3138353750a210b588933484cc9ac0b2ee70f6011217653e8f3ee14416fbf  azure-mgmt-fabric-dotnet-v2.tar.gz

@@ -1,0 +1,2 @@
+71c564167bac328c280448b71a7ebb193be1d76f61c9374c5b17a530b636c3c4  makepad-reference.zip
+2d15b11de1a775817c1865d90a44a11e27491b6ab4d871d7d0e1f6e83ba192b2  makepad-reference.tar.gz

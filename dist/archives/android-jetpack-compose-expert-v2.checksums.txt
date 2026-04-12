@@ -1,0 +1,2 @@
+e0698cb257f1860e5a8c94e6253c38210b79f7be056b46a71e26eb44695512f9  android-jetpack-compose-expert-v2.zip
+52f2f9e93da20e88bd8d71e0e3ea5c14452983b4ed3f5d746767bbc58c7d562f  android-jetpack-compose-expert-v2.tar.gz

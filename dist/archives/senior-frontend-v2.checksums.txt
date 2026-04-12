@@ -1,0 +1,2 @@
+0b755c5a813f9dc7e91fbed2ab58b20b173cc702b7bcd35706f2f992117310ec  senior-frontend-v2.zip
+e34e73bbf75a643cd6fe28be80f6139083e70c37591e03cad6771b2e6f040f9b  senior-frontend-v2.tar.gz

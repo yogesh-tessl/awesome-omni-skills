@@ -1,0 +1,2 @@
+79c59f34ac98b5f86fc30672e47ad2b3b200ef08ab5453abfbecf1587f75056a  customs-trade-compliance-v2.zip
+efd59540920dfb057bb194a2259fdc4bdc33e1752852794fc67f043db940dc99  customs-trade-compliance-v2.tar.gz

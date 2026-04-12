@@ -1,0 +1,2 @@
+ebb9684d0d86fda5196278138feb672ea06482983aeede4a44070ed891d1192c  azure-ai-document-intelligence-dotnet.zip
+2d14ed8b5536aa166ed0f32fd2a3a723e39f3e77f1c6ea5db70e2cfb495b9548  azure-ai-document-intelligence-dotnet.tar.gz

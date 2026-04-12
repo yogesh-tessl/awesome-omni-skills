@@ -1,0 +1,2 @@
+71e75b4d9bebc54f9cd846138a27445af254080a357a2e1102d92bb4b2226102  azure-ai-textanalytics-py.zip
+4e87c176f15da7ee43fa9d24ae0bbdce01d4731c7bbba37a250867854e2feaac  azure-ai-textanalytics-py.tar.gz

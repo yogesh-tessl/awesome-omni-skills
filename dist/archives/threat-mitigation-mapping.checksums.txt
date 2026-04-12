@@ -1,0 +1,2 @@
+ec4aeba86577e76d7389584b2efdd480a107c7c73d1302f4d2ce54728f386512  threat-mitigation-mapping.zip
+76595dab298e1c842b4516a4de8a59962760faae651ed657ea67481860802b1f  threat-mitigation-mapping.tar.gz

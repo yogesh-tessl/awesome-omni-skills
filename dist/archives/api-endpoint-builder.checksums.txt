@@ -1,0 +1,2 @@
+f3b7dabd14b99c5b59b78bc8270deafc6bbefb139f3589b874b8ddead696e2c0  api-endpoint-builder.zip
+125547b2f260bc32004d445267c3804342f3c6b838a863e22ab79a816b271733  api-endpoint-builder.tar.gz

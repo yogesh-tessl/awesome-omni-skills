@@ -1,0 +1,2 @@
+174b0c469022749abc1c17db3723f7063ee8f1627eca5c57bd58d5fc7a4c3868  sentry-automation-v2.zip
+7704fcdf92f4d1369bbd22643549a3b77d910f320e734f8e13873a35fc6b9fb1  sentry-automation-v2.tar.gz

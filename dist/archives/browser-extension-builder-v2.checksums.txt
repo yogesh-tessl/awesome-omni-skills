@@ -1,0 +1,2 @@
+f186f9ff95000ff315d7f1b872ec4e553701d04600c7714049adf3c8b316e074  browser-extension-builder-v2.zip
+14d9d3d508be1a99988ce5f1e901b7bee1b91cd0d7944dc7d857c137e3017094  browser-extension-builder-v2.tar.gz

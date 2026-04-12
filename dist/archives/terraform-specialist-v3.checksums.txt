@@ -1,0 +1,2 @@
+d6e2de49f0937365c2461dd4a2f708047c4a8570f93c4a198e6af144a9b07380  terraform-specialist-v3.zip
+371c5261a4db1d35f387b2cc79ffecf0b6a5c3bc39517b5c226caae03f352949  terraform-specialist-v3.tar.gz

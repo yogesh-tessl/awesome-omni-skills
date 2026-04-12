@@ -1,0 +1,2 @@
+678d51d712b9d5a31f3fa2ba461b880ee0c92593aee7b4b17e943f2cccc0bd1a  pptx-official-v2.zip
+8222c6ce5b53ec58991c64ff2f746168d384425927e96476d0c4eb4fec9c9b4d  pptx-official-v2.tar.gz

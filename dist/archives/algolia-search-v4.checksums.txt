@@ -1,0 +1,2 @@
+389896083df21ca072043a0b6f29f1163c2bc02185352dbf14ce1767ffc5179b  algolia-search-v4.zip
+fa1ad7bda992870f57d8abd1e6a29940d1adcc67416b0ad206f417e2dc0ed175  algolia-search-v4.tar.gz

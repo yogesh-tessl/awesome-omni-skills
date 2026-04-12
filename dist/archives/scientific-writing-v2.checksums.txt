@@ -1,0 +1,2 @@
+3e2cc5d685443ab6f9214bd9fd2b8d6f77afd6910be867366a6d5b6eb3239d7c  scientific-writing-v2.zip
+ccdd07c2fbb33feeffd8a9780717b40696ee6747273170599ee96a0d69a84979  scientific-writing-v2.tar.gz

@@ -1,0 +1,2 @@
+371ffaf1d4349c8682df4b092cba3ef8eec05761551614b5ec23ae55e4d2d991  api-security-best-practices-v2.zip
+cb3de34ceae335c030b9523b0018cc49f6a4d6974322112d0cda042a490d9679  api-security-best-practices-v2.tar.gz

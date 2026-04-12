@@ -1,0 +1,2 @@
+29e5fbfc8f147f7c44c58edcec15ad409a0c4559225aff1cf7afb5345f72c686  n8n-node-configuration-v2.zip
+f1596638fd4d89b50433cdc19e7ed13c20e4f98f1251581a9b02ef04c0749750  n8n-node-configuration-v2.tar.gz

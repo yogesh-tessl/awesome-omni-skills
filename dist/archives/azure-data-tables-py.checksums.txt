@@ -1,0 +1,2 @@
+0ac066a9944b00f7ca2d75a8f631852ce3c83f4c0385f4841923b02630c1114d  azure-data-tables-py.zip
+9871be3e8f82b2d4d8453d2dac328b2c638b3b3c15eb9c46783710ae78f26906  azure-data-tables-py.tar.gz

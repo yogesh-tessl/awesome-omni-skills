@@ -1,0 +1,2 @@
+c9a2dc3ad6e0cadb0923f438aa869f1bf72470f23e147e4d039c5417c75c0c88  stripe-integration.zip
+688f64b894035a0f7d096e888bee67e33be5db153e262a6cf9808074fc09d46d  stripe-integration.tar.gz

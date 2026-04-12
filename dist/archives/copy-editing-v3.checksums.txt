@@ -1,0 +1,2 @@
+40bf9c7beab435ec2fd68de87c450da511cccab7181387defa88cd6ad36d826e  copy-editing-v3.zip
+aae245c586447fb390cea69469669f04accc8113d0e85e8c54a1c6eae6331678  copy-editing-v3.tar.gz

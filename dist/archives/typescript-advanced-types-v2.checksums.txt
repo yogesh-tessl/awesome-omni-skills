@@ -1,0 +1,2 @@
+6ca5c84ab89a0596443efea740346d954d3d73cb00547b83dd42e5b798076fc0  typescript-advanced-types-v2.zip
+73a48edd9f52bab145dd76bfb72bc64189d7eeb629e53e90492673f7102f19bb  typescript-advanced-types-v2.tar.gz

@@ -1,0 +1,2 @@
+0a4f54f6d1adadc1fed170fe140695430661c888debd07453dcbbcb704c60b87  skill-router-v2.zip
+229c4678c304e94e65c04d158d5ab26e86f5b337c3d2960adfdd9d82a85a4001  skill-router-v2.tar.gz

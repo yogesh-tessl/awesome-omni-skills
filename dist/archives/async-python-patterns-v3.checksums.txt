@@ -1,0 +1,2 @@
+cd43bac58718576a62e5795dae1e58df4825cb4affd310260bada06123885453  async-python-patterns-v3.zip
+57645a5c29fc001a76a37bcb3be26d0ea3833b2cef43b32e981af93c7ddb4994  async-python-patterns-v3.tar.gz

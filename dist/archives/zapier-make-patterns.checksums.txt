@@ -1,0 +1,2 @@
+18451d3c52260c5a9848420fc02138238a20202235436dfb0124bb6b5f54c1ab  zapier-make-patterns.zip
+58cf7f2ed6f946989b76c15ebcbc5303fc727c5b72e96d3c9383c625b86e7ee9  zapier-make-patterns.tar.gz

@@ -1,0 +1,2 @@
+69be538983e967ae5166726291fa05e86f9e993ef6145cf85ab7922845549341  expo-tailwind-setup-v3.zip
+2def5193eb30ed7a88caedc14491aebd616f3bb8db660a366dabef5ee4cfef9d  expo-tailwind-setup-v3.tar.gz

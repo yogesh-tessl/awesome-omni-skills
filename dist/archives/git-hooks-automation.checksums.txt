@@ -1,0 +1,2 @@
+b7488ec315d9e9fb92626c5372f3c18799f51ab01419d9d539bf8dc6b3c87463  git-hooks-automation.zip
+3e9ca0336875d08003b391e070a1cae5bbe658f1ad5032cb5db22902b4d050fc  git-hooks-automation.tar.gz

@@ -1,0 +1,2 @@
+1027dc04cb6ea0db49fedb28c6511ff03384f3c6cc53c68224c64d0cfe3849ce  saga-orchestration.zip
+c7ef544ff9b838f7543979f2c897f95dc1857fec85f80600a237bb065afb1c97  saga-orchestration.tar.gz

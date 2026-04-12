@@ -1,0 +1,2 @@
+2e95250dff699ced25ec77e8ef44d8f2fed8f049251b61d6180de218f9372566  zapier-make-patterns-v2.zip
+0891c5944fca3041767c9616a9f2bc33cf5592ee3c16d0efae4e1d83fbeb4d25  zapier-make-patterns-v2.tar.gz

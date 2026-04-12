@@ -1,0 +1,2 @@
+887ef58967b9e4a590c96d8305f3c45a97384d2a77edb0c3e24685f9b9b41190  dbt-transformation-patterns-v2.zip
+c20120eb66897d564dbab907dc8a532782ff7d177ebc03bf43f814be0718b415  dbt-transformation-patterns-v2.tar.gz

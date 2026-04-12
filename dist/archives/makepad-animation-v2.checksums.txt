@@ -1,0 +1,2 @@
+8898dcf6717a3b9b11bd54783791a7a039e9e404cd4c1a6cc99d8336c6071b43  makepad-animation-v2.zip
+0e0d8723d5b6c3bb1b1341d8ff4d8ad0e5f7307188d3c09a3324b4aac5e89816  makepad-animation-v2.tar.gz

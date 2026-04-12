@@ -1,0 +1,2 @@
+cc7ee9ca79279a3749162d39cae9ce139c05dc09b35faad2d511a091dbc11c89  apify-trend-analysis.zip
+cc4d973c812fa5feb2dcbd338770234dcb62f493386c6b6e943bdc6ce38fa141  apify-trend-analysis.tar.gz

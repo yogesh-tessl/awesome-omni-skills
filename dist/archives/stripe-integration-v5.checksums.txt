@@ -1,0 +1,2 @@
+bbf1ff80d2620c3ac86bccc063b7cd5fa89d42cb2450403078ab4f9114879432  stripe-integration-v5.zip
+7cd49a3472248faec93e5e07e4ae596732c09fcf19d06aad4d240b2461e716e9  stripe-integration-v5.tar.gz

@@ -1,0 +1,2 @@
+83d1f5d93ea00d0a536e6d5fbc5755459256ac6eeaba7e4ad78761ec64758052  fastapi-pro-v2.zip
+795b24f95d7017cd3b3595cbfb7344894db313a549f5baae569808ebbcbb8876  fastapi-pro-v2.tar.gz

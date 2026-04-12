@@ -1,0 +1,2 @@
+6e39350fc4ebf732496113763a142da6ba250979ed6b61fbb9ad5bc982e83d75  python-pptx-generator-v2.zip
+d417701bd5bccfe88a896decbca540b9f71de299e7c1e2efb1556463371e42e9  python-pptx-generator-v2.tar.gz

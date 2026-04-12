@@ -1,0 +1,2 @@
+08d081f3a2415ce403009f9d5abf42276fcbee4294b63797a762944e02a93bcd  google-docs-automation.zip
+a440db75e87b0e3be43e021d05cefced70f70097a1a3eb546d4a1b2f5ce2240b  google-docs-automation.tar.gz

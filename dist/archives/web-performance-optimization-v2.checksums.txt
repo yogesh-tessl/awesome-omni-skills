@@ -1,0 +1,2 @@
+fb0b495fad3b3117a0255a0cc9d170f32bce2450d7e6e8a7ccb96ff8c3a14991  web-performance-optimization-v2.zip
+acdb68d5cc18821295fe880f3f1effb37194fb3af17dcafc256f8020fadcc49c  web-performance-optimization-v2.tar.gz

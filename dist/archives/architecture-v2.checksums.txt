@@ -1,0 +1,2 @@
+e70fe217250181978e8031197e515c5d6d200d1fdc2d7cc48352f7c2c9aa3df6  architecture-v2.zip
+0aa60137d5e64f5b44219c2fa49db08eb5bf0bb1634542c475c3c47d07dbfd5a  architecture-v2.tar.gz

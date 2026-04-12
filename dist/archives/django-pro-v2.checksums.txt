@@ -1,0 +1,2 @@
+865b70201072b0dda9527dbb087dde05bdf4b067a1ff1b4a069f66807a350984  django-pro-v2.zip
+8ae3fbf4081e56cde367990730cdb72a182ba507cbac5e381e026efca9596a6f  django-pro-v2.tar.gz

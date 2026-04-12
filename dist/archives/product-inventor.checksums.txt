@@ -1,0 +1,2 @@
+1e379ff364066ed479b211cc56bcffff648829f3709d1c7a6076e2cf264292f6  product-inventor.zip
+0800160e33dbca78481169f7f9a28ffcd67e7dcacb9924274a314bef1c972863  product-inventor.tar.gz

@@ -1,0 +1,2 @@
+5f4e1437cee61a0e47092558da07ccea02bb627d573203a46775d90fc880f3e0  workflow-patterns.zip
+869123bdd0b62fdd0d18105ee2ddd2e6d38f315760f6c9713cb38e19f89a98bd  workflow-patterns.tar.gz

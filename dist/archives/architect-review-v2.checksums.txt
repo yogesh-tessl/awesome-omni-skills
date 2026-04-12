@@ -1,0 +1,2 @@
+6c4601941b1d601cefddff0fadc146720549730502362071bcbe32ae5b0c9c8f  architect-review-v2.zip
+1ed3b6bfc4c57e8e95293b0e47af22329e444df19b0d750d13b169e8fdd482f7  architect-review-v2.tar.gz

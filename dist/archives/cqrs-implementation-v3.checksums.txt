@@ -1,0 +1,2 @@
+ef6d8574e5b8953d0de51ae965338a2a12887182fae050106ed41c98ba5e0bd3  cqrs-implementation-v3.zip
+259843560588a29f8b195015e07e9bce57072ea9f9b5759adc7235dc793c0747  cqrs-implementation-v3.tar.gz

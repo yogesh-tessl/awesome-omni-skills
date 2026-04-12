@@ -1,0 +1,2 @@
+c351bb242d45287950076635b1af922bef72e0863721feb6b8e0944ce0a95204  aws-serverless.zip
+603daa4c5a292d5c2223cfb3340112e304aabd27726ab9f2dd39fd6d0d5cd05c  aws-serverless.tar.gz

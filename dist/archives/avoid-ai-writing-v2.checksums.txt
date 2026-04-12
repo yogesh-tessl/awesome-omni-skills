@@ -1,0 +1,2 @@
+dd2e2513041f95262a37d3d88e0c00382ff56fe411ddeb8e03a72aa1a770006a  avoid-ai-writing-v2.zip
+25aa8b67855afc12892b630efa1322b5f47d411fcae14929ce59a5c2662c701f  avoid-ai-writing-v2.tar.gz

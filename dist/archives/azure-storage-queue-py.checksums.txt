@@ -1,0 +1,2 @@
+e801021547a66c4f0a1ee2e5325669af457632ce125f60c02277a1463c2cbd39  azure-storage-queue-py.zip
+77beade9ff85ffba09f261f25e2fb315fe135248a307f0a85d39f27670421c25  azure-storage-queue-py.tar.gz

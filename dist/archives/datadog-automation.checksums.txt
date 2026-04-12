@@ -1,0 +1,2 @@
+d50c4c2fb2730153491511bc110aa18b91a5fff3c2a48d48a34f8d2ac79f3596  datadog-automation.zip
+1b178503fe3d46b394c8b0233e3ed6dba7dad47beb27fa817c27625d24b01a11  datadog-automation.tar.gz

@@ -1,0 +1,2 @@
+19a7c955b9002234fd7cd9c9704ce77df0eb1ff1143f0f75ce19036e9701e482  framework-migration-code-migrate-v2.zip
+fbd85f3566ae0c807514e20b4eaea8ae70945a77b55b26e66fb48b4c21fe57c0  framework-migration-code-migrate-v2.tar.gz

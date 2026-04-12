@@ -1,0 +1,2 @@
+4398d1e8e52604c463faa023823f96d5c6c24f777b5e928e2092fb4c0c4f4b4f  citation-management-v2.zip
+fbd8d90e7a0be6788084f7b04d5ec67ab1b3d46c31625b141088132c6e1beb0e  citation-management-v2.tar.gz

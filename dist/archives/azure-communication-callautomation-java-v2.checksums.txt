@@ -1,0 +1,2 @@
+8973ddaab44b4f8cbf4108b29d2c6892c481f82cd91055879436808842d7d4c7  azure-communication-callautomation-java-v2.zip
+066a01376bd3f3b11149958280c7728588753a4af503e6422ff124e238f21e71  azure-communication-callautomation-java-v2.tar.gz

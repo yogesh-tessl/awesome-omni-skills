@@ -1,0 +1,2 @@
+630a6d5c7ede284b8992576a937b290aaa9dd15b42d095f1a0b89ed7f055609a  llm-application-dev-ai-assistant-v2.zip
+22ced0e53e9035c503beb7d5af1254023acaa582a725ba71fbd03dd7322c85f5  llm-application-dev-ai-assistant-v2.tar.gz

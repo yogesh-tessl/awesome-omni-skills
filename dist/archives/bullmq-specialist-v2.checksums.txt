@@ -1,0 +1,2 @@
+f93f49fadeb2cc00736900511fe5a94140646d98a1ca58d4a6d2166b2bbf5744  bullmq-specialist-v2.zip
+76ca5fc6d0dec55c4efb80c012a3126a23dae1e6cd637f021595b40c1f9e41a7  bullmq-specialist-v2.tar.gz

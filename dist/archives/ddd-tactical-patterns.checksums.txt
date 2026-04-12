@@ -1,0 +1,2 @@
+3385783ec7532b8cc6ff450f0e85bc449d109d28c2d363cb13ff17198b1fd235  ddd-tactical-patterns.zip
+3e796a7846ea72cfb4cb28fc010b6adf0f4b32db84203d0dc28da3903a692ca9  ddd-tactical-patterns.tar.gz

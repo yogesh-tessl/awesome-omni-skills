@@ -1,0 +1,2 @@
+144bf9b8b73cb23cba5875173e65d47e4c91aa63a5c73ac2212e669e9e05b89b  leiloeiro-ia.zip
+8ffc4ff30b477432f4d0d81cbe4e3ccfa3a6d7309133f160edea1ce4f0ef9890  leiloeiro-ia.tar.gz

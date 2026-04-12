@@ -1,0 +1,2 @@
+8819dfe5b0eeebe11ea2595689ea2c7aed996725314e8a6b900afa0569105aac  odoo-xml-views-builder-v2.zip
+b2384154aef275a2086021f85cd2d61b56d602036fb8dc089d2093ce2b6e5b95  odoo-xml-views-builder-v2.tar.gz

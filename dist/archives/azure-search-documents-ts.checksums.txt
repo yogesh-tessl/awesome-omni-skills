@@ -1,0 +1,2 @@
+ff23b46761e6402f2028e7d0a3e4769c5e99f6866d43e85e78e4ad00f5652b86  azure-search-documents-ts.zip
+11fd287b4dc586d3de4d5ffb8d0a9f8b32874759c84bf25dfe272e43f17a1a87  azure-search-documents-ts.tar.gz

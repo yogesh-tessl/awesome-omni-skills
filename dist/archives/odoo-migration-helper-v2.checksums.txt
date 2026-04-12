@@ -1,0 +1,2 @@
+c1f67f63f368f65d2929f68f9db3614e9f64c2a747108e646b402e15c8ea7fff  odoo-migration-helper-v2.zip
+0b0389f202b8caef47c5adad5129b9697fd6095d6c633da475a57fa1af2d8f3c  odoo-migration-helper-v2.tar.gz

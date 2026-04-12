@@ -1,0 +1,2 @@
+3414a3cf4ae3079a20713e2e7380146aae0fa1ec964fb74b86324c8ea0694f68  database-cloud-optimization-cost-optimize-v2.zip
+16e559663b7865461260ec2d96cdd8ec8ceb81a9c81a1d2ed9fb9bc10809efc7  database-cloud-optimization-cost-optimize-v2.tar.gz

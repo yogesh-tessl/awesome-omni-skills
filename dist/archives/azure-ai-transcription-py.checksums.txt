@@ -1,0 +1,2 @@
+bee07a361bcd914acaf95b43b97231ff4f8b4bb859affaad442072ae5299fb30  azure-ai-transcription-py.zip
+9c1db5ac36843a4486eedab4c68328c34c08fff3591f34d8544c3dee0c905718  azure-ai-transcription-py.tar.gz

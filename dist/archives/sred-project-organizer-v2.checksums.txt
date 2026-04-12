@@ -1,0 +1,2 @@
+15e4b0fc5585012153f268791b892f80b5ef1379e3c4e425a424ecdc2c8d7769  sred-project-organizer-v2.zip
+73b8649c02530f6d5c6101089c4677de722f9a7fbc121d269d4b9a2f8431d5f0  sred-project-organizer-v2.tar.gz

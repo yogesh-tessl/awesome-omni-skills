@@ -1,0 +1,2 @@
+7f13a1d244456d0f334aa4cd069f4dd36ae608d6401846da7d75327c1dee238f  new-rails-project.zip
+ef84864ba1e9228f72fe35625392e43528dada109cde9fb8291a749eb4b9165c  new-rails-project.tar.gz

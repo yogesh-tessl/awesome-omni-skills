@@ -1,0 +1,2 @@
+0759044ccef9e705307a7842f5e63d0d228cc08b26bf1583ffba26440093dd82  odoo-manufacturing-advisor.zip
+cbb0cc215bc3aa45b8eefe922b1afd12b02d931b4ab42ba9ffbcc9fd026940a6  odoo-manufacturing-advisor.tar.gz

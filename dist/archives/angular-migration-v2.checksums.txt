@@ -1,0 +1,2 @@
+a1ffd2f5964a807e5e91397638d03d15dfa35a25d6bf81f443c0fc0548610f59  angular-migration-v2.zip
+1f996fa1b6caf62c4279a4f0a4292129c63a948bdddc425eaa62561c900f1815  angular-migration-v2.tar.gz

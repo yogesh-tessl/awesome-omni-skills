@@ -1,0 +1,2 @@
+cbce5cc2d876c738d9a182ecf3ea5f6ebe7ebf0a82ddf7f9602867fad550ef59  electron-development-v2.zip
+3840b762eb7aa792377068dcb7d775482960f387aa3b8d4409c58184bceb0849  electron-development-v2.tar.gz

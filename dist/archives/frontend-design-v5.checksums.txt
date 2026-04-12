@@ -1,0 +1,2 @@
+0e2f7cf648a5fe85731d89ccd35864087bf79fed2902b38e928e78fd46273065  frontend-design-v5.zip
+390e9f7352c9a959db7a1930faa8a3f3dd78e79bf117f2cb5cdb07f578b77670  frontend-design-v5.tar.gz

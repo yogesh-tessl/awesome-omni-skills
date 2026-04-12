@@ -1,0 +1,2 @@
+d80c3a8a5ef063ce5fddba5a3e3a2fd14463e8523527259be97e26e2e7674dcc  ios-developer.zip
+0fe9dba2bb84d02c55f6ea9fd258bcdc28a57b1632593112cd623eb7ec8b9778  ios-developer.tar.gz

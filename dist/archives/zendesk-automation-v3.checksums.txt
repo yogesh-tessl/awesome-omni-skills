@@ -1,0 +1,2 @@
+8260e8b820ffb128551b326082988b6c5d956b55ba22f1cbb5c33a9d590dfa70  zendesk-automation-v3.zip
+45486061d27dba4e2961743d22aa1ebb5670291bee57f2b49a6e54bdbb8ebec8  zendesk-automation-v3.tar.gz

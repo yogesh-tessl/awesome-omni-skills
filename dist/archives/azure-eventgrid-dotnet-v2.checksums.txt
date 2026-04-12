@@ -1,0 +1,2 @@
+a3c343fb816cfc1ebada0d0db586d7d6a3e5a69cece464c347469c0b2248a22a  azure-eventgrid-dotnet-v2.zip
+f052ba06520ffd69c663b43d39d0314cfab87f3e65c7b562e952c8b77bba9b46  azure-eventgrid-dotnet-v2.tar.gz

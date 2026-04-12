@@ -1,0 +1,2 @@
+6fa4838bfd7405c464523c04bdcb08186627fb700a9ad6f88066a52c7f58cf14  leiloeiro-avaliacao.zip
+b2a38cae934a1809e4ff3438ed8ca88820731e8bc0091018b293f68163ead294  leiloeiro-avaliacao.tar.gz

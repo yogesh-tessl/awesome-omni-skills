@@ -1,0 +1,2 @@
+20b2c046eece0a7d5d59edca023e76e8c55aecee09b16e7535588463208626fe  code-simplifier-v2.zip
+296e9c7535cdbc6bbeedc17a810fde0ade1114b1001bfc19ed4194c8cf150dbe  code-simplifier-v2.tar.gz

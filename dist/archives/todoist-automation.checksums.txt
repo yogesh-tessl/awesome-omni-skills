@@ -1,0 +1,2 @@
+1377a4c806906bf54fb23b309de5ac7eb68d58efb9b7b004880ddc0ce4da989f  todoist-automation.zip
+b3bcad0f4fb0a1757504d849110bd2b2479a269bb8905d0687603c8fd117764b  todoist-automation.tar.gz

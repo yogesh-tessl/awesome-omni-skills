@@ -1,0 +1,2 @@
+c60141bc1c87b26ee375057812f499b271f50633aefdfa80da402c48f5dd6bd7  claude-speed-reader.zip
+b11d9e2bcb364246bd0b0078c447cc46973507d15b06e0c61b7f0449de66605d  claude-speed-reader.tar.gz

@@ -1,0 +1,2 @@
+ac2297f0282e167346c44657ef2a8232e467ba88c8adb82387c28e3514ddf6a4  local-legal-seo-audit-v2.zip
+8a4dc934b64f1ac165c67c6698f6b4f62415bcad4146301b34e50ccaf9c5abd2  local-legal-seo-audit-v2.tar.gz

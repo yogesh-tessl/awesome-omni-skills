@@ -1,0 +1,2 @@
+8ddc2b7741ed3b09d15610e9edb316ffff601539c8d19f9f2236c17eb336eb78  react-patterns.zip
+199b451ddf0a27994bcf0067d7510a5e0a31b15829f994017bf4fb53b57d67bc  react-patterns.tar.gz

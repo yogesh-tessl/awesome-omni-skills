@@ -1,0 +1,2 @@
+cf0b5ea7cb722f50d20ebb31e302cad823617d568642f4e48b73f5116c3f9ebb  bamboohr-automation-v2.zip
+ff4f95fcd49525fcbbddca519f69740265040f6d6215610bfa7df28a4468798f  bamboohr-automation-v2.tar.gz

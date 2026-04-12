@@ -1,0 +1,2 @@
+af4ef1d9898b745b639ea2f9c7528f21f0ea749e833c56c8696df21230e5bf21  n8n-workflow-patterns.zip
+66e003254b79e14465ab79f78bc6090a9e4e338b8cf574620f0fe517792ce9c8  n8n-workflow-patterns.tar.gz

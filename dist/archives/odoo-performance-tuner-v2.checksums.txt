@@ -1,0 +1,2 @@
+a1709cfdf6ec641ec19feab882a32b284abdc7f7c2d262a123ae372e5f0413eb  odoo-performance-tuner-v2.zip
+d48abe539148a3813b9d45feba417014bca84573838cc86fe1b6ffcb64879e62  odoo-performance-tuner-v2.tar.gz

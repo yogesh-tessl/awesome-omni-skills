@@ -1,0 +1,2 @@
+6abe5f249ff9bff6f4dccc06e263aaf27fdfc574cca2046ad98d0f94f19a8547  hig-components-menus-v2.zip
+ed83b092240e985439ab1c458c329bb36fa8c35deb156fff0554aae2712345de  hig-components-menus-v2.tar.gz

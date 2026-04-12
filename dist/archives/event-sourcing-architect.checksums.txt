@@ -1,0 +1,2 @@
+a7a0cc603a8242930b52f6248568eb2ab1f845cd557e4091a20f7a3a42b78e93  event-sourcing-architect.zip
+ebc264f416c4c52fe573430d0dd20a26da842e2951d763f1b6a33a8af08569d6  event-sourcing-architect.tar.gz

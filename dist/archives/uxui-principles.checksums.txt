@@ -1,0 +1,2 @@
+c04c8b20eb721ec57752711008f9950a37559ab8c475d8aa6e6bee3fbb5a3fd4  uxui-principles.zip
+bd69d84e8f1b291c5be4be5dc95242f34eda19c8c15cf1dcc4752e391549234d  uxui-principles.tar.gz

@@ -1,0 +1,2 @@
+f603e1166975e201439f8a79eb4dd62e8c16827f840b1a2fa503e0878ec08557  powershell-windows.zip
+3251376da52745b24af4196bab25202d1972cd72784cd1cb8c0e92ca6e3f1cfe  powershell-windows.tar.gz

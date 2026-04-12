@@ -1,0 +1,2 @@
+5baed7bc09a75018fd4cdd458ec42176efaaabfa3dd03535c0a13f94d982147f  go-concurrency-patterns-v2.zip
+e449437d1a2f5164b05d997c7d65b78ed38a1647d2b0985a083502bcf37d0590  go-concurrency-patterns-v2.tar.gz

@@ -1,0 +1,2 @@
+f4d5809a1ddbe709e0da25ef8dbdf69af2d1301ff694d50bab75ccb32fbddd0a  wcag-audit-patterns.zip
+0b05181ff2f1b14526a6e91f3e0078e5268d9e451101c8d10e50b8ffc61b0c34  wcag-audit-patterns.tar.gz

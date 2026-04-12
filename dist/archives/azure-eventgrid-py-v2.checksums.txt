@@ -1,0 +1,2 @@
+be1d0cf70922a45c3fc5a719d830f209a9422167e1cefafbaf75f498360c7bb0  azure-eventgrid-py-v2.zip
+8978667f016b33797bdf3a4b0ccd0aed438da4f0d427b0b4258fcca4668a93f1  azure-eventgrid-py-v2.tar.gz

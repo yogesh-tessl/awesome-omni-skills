@@ -1,0 +1,2 @@
+9af52cbed7673dca0d5831946c9b86439cf2e60fde89a1aabcf37aac0afc160f  alpha-vantage.zip
+94702497603efe222ce887958a88522c07995dae2f9eafd53f567f54e8e25a5b  alpha-vantage.tar.gz

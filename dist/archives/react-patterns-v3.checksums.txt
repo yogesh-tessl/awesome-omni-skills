@@ -1,0 +1,2 @@
+45d566396331dacfef40242357f011c4b1899f181eb1b6d61fc3983746a7ff5a  react-patterns-v3.zip
+3ef6c8b71b7167b2af880faf2f5e83f4ac50050abb08501628a47f09338eefca  react-patterns-v3.tar.gz

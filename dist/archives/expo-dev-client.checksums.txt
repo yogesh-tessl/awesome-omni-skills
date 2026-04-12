@@ -1,0 +1,2 @@
+ddaddbaaead770e66b536d61640ede725329ad0d81421d96d451901b801e81ed  expo-dev-client.zip
+7d5b32a39d4d95be223ede2889e2b49fec126529fdb415b3571f42882e96e634  expo-dev-client.tar.gz

@@ -1,0 +1,2 @@
+c088fcef65f4192ca71bf135409f7c7084fadcaf33bea26b3aa9f2fbb39ce8d1  ruby-pro-v2.zip
+c98e0a5143e8b64d06b17d499d80136485b17a35d5ca19ed4dabc87e1337e766  ruby-pro-v2.tar.gz

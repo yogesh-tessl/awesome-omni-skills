@@ -1,0 +1,2 @@
+234cdf8f80faf4a8ceb7a95ae29768556cfdf4bcb06552351ce2e3d6e1c275e6  ios-debugger-agent.zip
+4eae55f780df19d5fe6956f06346009debe41ece1d344c1d2593202a34816046  ios-debugger-agent.tar.gz

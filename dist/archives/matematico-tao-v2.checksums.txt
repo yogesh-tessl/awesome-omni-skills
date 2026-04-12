@@ -1,0 +1,2 @@
+fc6fd0857c8ba0ec10fc2a4bffd91afe9a58c61f62d80ad92ef8d666a16e9a33  matematico-tao-v2.zip
+f8f96dad706b19f25f9fe91a5756e994daaf857e26cdfd06533ff511d0c7fbf1  matematico-tao-v2.tar.gz

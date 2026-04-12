@@ -1,0 +1,2 @@
+096dd212c3d47d9d3763f2f6b0608f530d7d46f4999da07ba34d92c73a6f8475  azure-eventgrid-java-v2.zip
+85f4d38b865df21735691dd35df7f0283231feeb8beebd26b350b47acf1f3796  azure-eventgrid-java-v2.tar.gz

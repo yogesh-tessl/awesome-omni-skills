@@ -1,0 +1,2 @@
+793d2697bab4743459546203f59dd3f5afa8ffc7c8d338f58e22e3fba839d6fc  weightloss-analyzer.zip
+6b3bbd749e6673e61a6b3dec976f7945673baccb1a5c0226a3ffb20e3cc76c43  weightloss-analyzer.tar.gz

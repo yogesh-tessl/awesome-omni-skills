@@ -1,0 +1,2 @@
+687131974267dddc7759bafa4bb102b9c4b11615e7f2ad034c3b4865ff23e94d  architecture-patterns.zip
+fa0c7abcb659537299091e33205c2851dd1f31beab2dc8142dbcf2736b4f97e5  architecture-patterns.tar.gz

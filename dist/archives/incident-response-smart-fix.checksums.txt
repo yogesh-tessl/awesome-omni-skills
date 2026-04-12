@@ -1,0 +1,2 @@
+a8bffa0691f5be56946df297a3111a6b6e0214000dc423543c3bdfb030f98f1e  incident-response-smart-fix.zip
+97a79a4db83d490dfe15ecfbc15e832f07e8cf7c9713092b63360cb907f27134  incident-response-smart-fix.tar.gz

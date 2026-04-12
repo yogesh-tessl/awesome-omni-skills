@@ -1,0 +1,2 @@
+73aa21caac7a2858da494527f06afcc3a93d6789508e8941fb2bd65b5df8d1ad  product-manager-v2.zip
+2d74f67f4b5aa6f9d08d0343ee2195cf01f936cf0313a355b46b5ef9f5c96a1f  product-manager-v2.tar.gz

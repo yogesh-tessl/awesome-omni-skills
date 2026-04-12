@@ -1,0 +1,2 @@
+f531b1b807a6dc92d1c2ab6b618c02b99cf08c9b2ab16ee711150a468d2877e9  scala-pro-v2.zip
+8ceb0c01b4cfeda1aef9c1f090f81c758eb5c119003d11e4bf7684cf300c0005  scala-pro-v2.tar.gz

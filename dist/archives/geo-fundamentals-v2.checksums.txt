@@ -1,0 +1,2 @@
+de3b6bd1c5f519db34c6ea70e22f167915bd404eb6bd86be0a1084703e4fff6c  geo-fundamentals-v2.zip
+1affcb7ee4d1ad97f13eefcd85aef00c9711ae2250b64892715d608ef7681b1c  geo-fundamentals-v2.tar.gz

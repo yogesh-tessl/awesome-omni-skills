@@ -1,0 +1,2 @@
+e9a06e838918c37ee45e4ea02b5e2580174a41f14d5a384aa127f1b6cebb12a3  uxui-principles-v2.zip
+797cb61afec20c6fd858d8dc316c5c02a7df6b20deb70c089104a4c734520dfe  uxui-principles-v2.tar.gz

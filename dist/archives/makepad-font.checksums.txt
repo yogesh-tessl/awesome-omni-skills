@@ -1,0 +1,2 @@
+e09ae009276a384003f44cde019e6b0b4bcf181dba92c46bacd6af71292f377f  makepad-font.zip
+adb22b9c5d225da6bbe32fb48ef0ee06bc52536b3c5dee994050c66f19dc07d1  makepad-font.tar.gz

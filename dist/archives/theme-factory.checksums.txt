@@ -1,0 +1,2 @@
+295a2a3e9ca27dbc60c98af75067f62cd17ccb18c70738d0190a58394c77f6fa  theme-factory.zip
+50c652223904669d01b42bfa876e468afb85bfdcdf5d69af8c687aad4b74176e  theme-factory.tar.gz

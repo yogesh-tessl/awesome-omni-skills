@@ -1,0 +1,2 @@
+d091a6a4ef1ba0a60293926d65e815aac52f0bd558357a7fe727dc6b93fc79b7  conductor-revert-v2.zip
+67476cb0dabc76005192ecb527887e9c069e9ba49a039598c815c85b32348bed  conductor-revert-v2.tar.gz

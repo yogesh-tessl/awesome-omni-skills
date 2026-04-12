@@ -1,0 +1,2 @@
+4f0af1851cbfcd1b66cd30f249d4ff39b15260e3471dd740908878d2834af308  bash-defensive-patterns-v2.zip
+1c16c16ae15c518f261240830e5c0b156e0a38d724ff9083c5f29a724ad99038  bash-defensive-patterns-v2.tar.gz

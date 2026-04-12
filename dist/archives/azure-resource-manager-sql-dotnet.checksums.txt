@@ -1,0 +1,2 @@
+2a7f32b89f5331315008874a7470703e12b36740d5baf30fac3f7794ab958078  azure-resource-manager-sql-dotnet.zip
+5cc659e128f3a1dd077e3b012d7afdce11cae87975ab5b0b12c98577b7b1f86b  azure-resource-manager-sql-dotnet.tar.gz

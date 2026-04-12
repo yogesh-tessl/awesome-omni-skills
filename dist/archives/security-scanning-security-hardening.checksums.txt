@@ -1,0 +1,2 @@
+309b85967c7840bfbefa135cfff25870601b749831453d51ff5805eddc7a0178  security-scanning-security-hardening.zip
+d389e89114231f932e172329f5baf6b0a8917fc28b52a77b4e2689bfcf7bdfb0  security-scanning-security-hardening.tar.gz

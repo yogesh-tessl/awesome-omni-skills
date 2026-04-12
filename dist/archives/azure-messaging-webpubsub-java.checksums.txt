@@ -1,0 +1,2 @@
+602ba880adcb761ebaa5e6a5831b5b1f4344e8cf9286d7d225ebc91d5787f215  azure-messaging-webpubsub-java.zip
+c55ac2e07535442c6e3b72e0bf6b44f8ae8f38c1252224b7d06b8d42671c3823  azure-messaging-webpubsub-java.tar.gz

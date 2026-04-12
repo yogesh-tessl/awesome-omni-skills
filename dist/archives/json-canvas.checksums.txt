@@ -1,0 +1,2 @@
+0c8ca420c7308f90c29de1b8aae68d56da0b109df616769824563715f9c4ef93  json-canvas.zip
+b5e27b6f052e348eed2c88a10a0993b51cce07bfc6c59a36eacd4ab0d3223b9e  json-canvas.tar.gz

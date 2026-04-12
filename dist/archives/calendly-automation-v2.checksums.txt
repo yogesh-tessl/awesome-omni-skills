@@ -1,0 +1,2 @@
+828e67819f745d3c88bdcddd6d26e74dcb237c23ec9b4c5cef1aa41589de3dac  calendly-automation-v2.zip
+924479627bb05941e3396a8dbea03f891df520614d186eb2ac60750584c44646  calendly-automation-v2.tar.gz

@@ -1,0 +1,2 @@
+924d52c7c748983d6a26b696ecaec1593c8b6a06622ae2c6cd9d06cb4f48342e  stitch-ui-design-v2.zip
+569ae30e782b8fd1fb61a5a379cb4512e407fdf86e259b25eacfb85a93e5cf9e  stitch-ui-design-v2.tar.gz

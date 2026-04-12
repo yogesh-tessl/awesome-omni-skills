@@ -1,0 +1,2 @@
+bf4cb392b3336cc6d165bfd56a8b1a482433cd7efe6762ad88ae1e973e51bb3c  templates.zip
+31938301afed9d9af734555f86ddfc1b0df94471a1e49d2c19f06790a963ded8  templates.tar.gz

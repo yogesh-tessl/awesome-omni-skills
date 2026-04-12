@@ -1,0 +1,2 @@
+8bd9a009900cb73b07bce7a75525f775e33917f384af1c5a1c3508cbb06afdac  c4-architecture-c4-architecture-v2.zip
+3add42079484672c232abe5bac43f42f69850d0f9504ac5ba723651f734d0e44  c4-architecture-c4-architecture-v2.tar.gz

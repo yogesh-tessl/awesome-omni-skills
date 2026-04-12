@@ -1,0 +1,2 @@
+1344b9cbc9969fd3c9c5c198dd0f53635e61b72233f409c2e613a5fd8882db30  azure-ai-agents-persistent-java.zip
+50c877ad36a9a73ec2feabe88e75ce2d50ae5823151e1f183af4fc7fb39e6c20  azure-ai-agents-persistent-java.tar.gz

@@ -1,0 +1,2 @@
+7c67719a44d5e765b5cec6739da422ec8692e621568995445abb31e315974a63  helm-chart-scaffolding-v2.zip
+9cc3d6200f673b332a45ab2b500e8cb6c1e3b0bbba30557aee0d0cb14f66a4e4  helm-chart-scaffolding-v2.tar.gz

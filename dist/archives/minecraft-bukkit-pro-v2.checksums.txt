@@ -1,0 +1,2 @@
+de8fa99b2a9a1519a66bee9770a1267478aa1a0e060ed27a335ff71187abfbc4  minecraft-bukkit-pro-v2.zip
+4a826f2ffa30d82d33248712246f88f1b7a64b5518384cf92797d69668740c9f  minecraft-bukkit-pro-v2.tar.gz

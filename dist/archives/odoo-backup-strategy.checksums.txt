@@ -1,0 +1,2 @@
+cfc16c2f455a8db36f52230a6d9bdf103a519135ea54adeb7376b32e5301f28d  odoo-backup-strategy.zip
+0893dae093772175bd82ac578b11dc24b5b63ae2783b53c804220ce8e27b1d00  odoo-backup-strategy.tar.gz

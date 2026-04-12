@@ -1,0 +1,2 @@
+633a8a55ee3bdf5bc9d51158662e3a20edde9fb79ccfffebadeb6384d0439736  ffuf-claude-skill-v2.zip
+e83020720bc9e11525d94d7fa6502949b25ee74ce854e9ceb80416c5b6e971b6  ffuf-claude-skill-v2.tar.gz

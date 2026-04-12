@@ -1,0 +1,2 @@
+a0af3d8f742e89c6d0f0853e20a97d591a74a4d00309cdee670b15260424f583  monday-automation-v2.zip
+cd9135f3528396dc4d9c956cea629618a46e3631f444708f2acf8ac93fa774c7  monday-automation-v2.tar.gz

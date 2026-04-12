@@ -1,0 +1,2 @@
+fab712f23be65bc684101aa05911ff9e3750fcaade34067c7e51d953bbe7b424  odoo-shopify-integration-v2.zip
+6588e3cbb4f6b8f3d911b23592ba1d3b8aa140f609a782518d2f9f5630c22f0d  odoo-shopify-integration-v2.tar.gz

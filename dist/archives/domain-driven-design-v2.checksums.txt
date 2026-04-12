@@ -1,0 +1,2 @@
+3f3807b872b7dd5ef64f0c54eaa28be238960122b33a83cfb39b7fe416986842  domain-driven-design-v2.zip
+0c70862abb688616deb9caf06a10df8006b1baaeefcf1bcddb66e3a7685f03f1  domain-driven-design-v2.tar.gz

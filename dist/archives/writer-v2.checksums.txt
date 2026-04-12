@@ -1,0 +1,2 @@
+fa7ee313d247811634ebcb4b8c9a6cd498fbe431ac5188d077af45bbaba4da0e  writer-v2.zip
+45ec8ca03050e90721b75e132d61584822d1b836d8dc1bf56b980fc2c5f0b9da  writer-v2.tar.gz

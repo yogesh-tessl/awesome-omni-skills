@@ -1,0 +1,2 @@
+d892247e4317f131ca29dee8da3ad56bdd6f074830f58aab60a5739b413159d8  ios-debugger-agent-v2.zip
+29c92e67dceedbb7efc4094551aba886d3c45f7f0a10ba385fc8dec00c239e8b  ios-debugger-agent-v2.tar.gz

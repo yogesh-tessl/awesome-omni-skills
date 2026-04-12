@@ -1,0 +1,2 @@
+218187675bdcff543c96a09e170456ad1dec0c3b6055d023784914640d415c06  azure-ai-ml-py-v2.zip
+c8d919d863c4d1e06bfc7aafe671ccad69ac49fd6f0891fc00ad69569d63ccf6  azure-ai-ml-py-v2.tar.gz

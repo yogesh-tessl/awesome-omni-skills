@@ -1,0 +1,2 @@
+3dc028afab6fe4b83f1a1399996996d9e25c5452d625465f6d4754c31398247e  tcm-constitution-analyzer-v2.zip
+a049c78cc950d16269c318601e114dff8827fa06bdab84692083696ea76c0a19  tcm-constitution-analyzer-v2.tar.gz

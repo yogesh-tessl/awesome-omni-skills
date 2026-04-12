@@ -1,0 +1,2 @@
+423c0cd4d0ade965c6a985b57dcb5727607bd24f3fb623afb54a478d31d17fe8  slack-automation-v2.zip
+9d89f830b8a94e9c76effa840e75bfb0b88e50776200585165e0533c34ad3639  slack-automation-v2.tar.gz

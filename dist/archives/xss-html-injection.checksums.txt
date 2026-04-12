@@ -1,0 +1,2 @@
+d79542b4060dbeb8c1b8a9ca6f18efcf5f997b3442e15b1c15cf1a9ea03529c0  xss-html-injection.zip
+bd93da017660ea0c7632aa69a8322b8362f91918ba532bddbfc75454eeea8fbb  xss-html-injection.tar.gz

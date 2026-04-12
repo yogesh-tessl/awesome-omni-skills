@@ -1,0 +1,2 @@
+ac5c0f4af35cc8aa3451eabdf44ecf9a66d290e51cf7d5e168addb5702556e23  seaborn-v2.zip
+fcb2dc2612d5ffa5b47e0e40e85bc1e141e9663ce43aac22942e4e033cec65c6  seaborn-v2.tar.gz

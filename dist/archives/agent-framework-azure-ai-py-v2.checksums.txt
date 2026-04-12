@@ -1,0 +1,2 @@
+5642fcad2793651a89af6e2909523b986884ae343f6dbd605ecaf1974cb85034  agent-framework-azure-ai-py-v2.zip
+8c28f0e056841733ba05f997bdea209f94c267ec418f2dca3fff692fcddfe4f0  agent-framework-azure-ai-py-v2.tar.gz

@@ -1,0 +1,2 @@
+958ac0b168503c67f7acac50e32a786ebdd42e6ca9ace2394ecf6f56c1d178df  nosql-expert-v2.zip
+e886e2dacb6973f40c0949ba78e3b5b30e08f5ff565a87cdbee97a3f16d6c3cc  nosql-expert-v2.tar.gz

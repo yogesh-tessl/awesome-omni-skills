@@ -1,0 +1,2 @@
+f7ed05a472d3b2c2f5ad05b0aef0840d56621958abaf882a4b2c6ad33cd33134  zendesk-automation.zip
+7acad863a91b5a4b5b9dd1cfd31bb6abb423ff2af3fddbbafbb657dbd1e76f7d  zendesk-automation.tar.gz

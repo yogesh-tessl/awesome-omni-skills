@@ -1,0 +1,2 @@
+d27918afd3a09b2aad2bf1a113563dda359b928de67d8f621c1daf3074d78be7  git-advanced-workflows.zip
+d46360f8c6fb4d01f84e9baa256e555a041a36b9851fe1a3afe78b7d973114e9  git-advanced-workflows.tar.gz

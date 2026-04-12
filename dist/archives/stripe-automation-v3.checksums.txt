@@ -1,0 +1,2 @@
+5b0edf6f719e0bec8cd6042b2e8a57714a84d6d835c3aed29cea0008ea779f35  stripe-automation-v3.zip
+bcdde837b80d42d29dbf6734d0146a125f212fc74910b5124d561b5d50faf000  stripe-automation-v3.tar.gz

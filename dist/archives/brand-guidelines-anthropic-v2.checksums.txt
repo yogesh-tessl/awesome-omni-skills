@@ -1,0 +1,2 @@
+8e2e304d9a3ef5944e6bcad5e518c33875d640c7328c4d6044e33aab0cb63833  brand-guidelines-anthropic-v2.zip
+0816866629985c76446d41ee0712072f7cffd3f8cc7fba2b06acf3f203e6b3fa  brand-guidelines-anthropic-v2.tar.gz

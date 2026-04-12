@@ -1,0 +1,2 @@
+f5ace652a242f336c4591a4e2793f5ecefcb5ab332be9a62cf4ed06e56964727  azure-cosmos-ts.zip
+3cc0d159fe96f9e6ffe4ddf0f50d2016bf316f24888e96bac597e2ec69929492  azure-cosmos-ts.tar.gz

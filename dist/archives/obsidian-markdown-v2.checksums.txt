@@ -1,0 +1,2 @@
+4dcc19c8c5843fcf2c9fafc392a0f9728bd3cab9c1c119994515b540f9ed0471  obsidian-markdown-v2.zip
+fe7878caafdab188d23a81cf390914318a822d460bd39a10a9b894893df7f05c  obsidian-markdown-v2.tar.gz

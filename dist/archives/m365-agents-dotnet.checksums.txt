@@ -1,0 +1,2 @@
+351e63275a3df6dbe0df53b24c4b317d57618557f5f7a0b5bf3ef75cb1fcac01  m365-agents-dotnet.zip
+633ddfdda485173cc7ab763b85c033bc2dd4ae3ee9b649ce9c714507c9a44407  m365-agents-dotnet.tar.gz

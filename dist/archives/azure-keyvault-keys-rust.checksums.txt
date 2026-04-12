@@ -1,0 +1,2 @@
+05f3e8647d72b8476f4dbabefb29a5be563e608c8401d75e901b955a1eb445ba  azure-keyvault-keys-rust.zip
+8da945c88c03b787572270353079edfd9271fafd4c1dca4e271be35776c11239  azure-keyvault-keys-rust.tar.gz

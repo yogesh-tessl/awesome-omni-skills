@@ -1,0 +1,2 @@
+90af2703d993f4596f5e0818b9bb1ecaf673edc2b740d3b03a31b6f20805d29d  terraform-specialist-v2.zip
+0228a101ef58bbfb144e742f8115c38d2ac9fff6cb7e617ea4f92c3096b0b242  terraform-specialist-v2.tar.gz

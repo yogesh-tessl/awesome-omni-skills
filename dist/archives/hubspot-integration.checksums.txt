@@ -1,0 +1,2 @@
+4ec420943b5147d99b8a63d640c8af3abfe43a42e8c0005024fe15b6886b0f6b  hubspot-integration.zip
+9b26d7a997aac3b3f0277cf48bf232741853a96e8c315b5dfa6b3f052b1ef491  hubspot-integration.tar.gz

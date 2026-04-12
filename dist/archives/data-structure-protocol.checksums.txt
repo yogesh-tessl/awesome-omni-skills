@@ -1,0 +1,2 @@
+6fddd0d074dc6e17bcecba748001a8eb9b8da874dfa28ce59a6e7e05e73ff4e2  data-structure-protocol.zip
+0bc36deb5889f6f56043a6a4e65b95e80ab993abc7541d5b9028fa3f3008302c  data-structure-protocol.tar.gz

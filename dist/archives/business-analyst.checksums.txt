@@ -1,0 +1,2 @@
+5859d862f7c85cd54cadf22d28d0f23e37ab2b82cf8206ed1909c8fb229ee7b9  business-analyst.zip
+e064937af1ba50722ab37ce1753497308470d36dcbe62187a7dd63767f030831  business-analyst.tar.gz

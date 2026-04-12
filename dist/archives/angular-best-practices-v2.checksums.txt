@@ -1,0 +1,2 @@
+0f2129b3cba4fef122701c8fea536d1ac3ec9eb0f865ceaef5df0f565e3fe889  angular-best-practices-v2.zip
+2bdeb59130f94f74b70e3471e8414064a9ff0c44ad65ca30c7c4b48b06895e32  angular-best-practices-v2.tar.gz

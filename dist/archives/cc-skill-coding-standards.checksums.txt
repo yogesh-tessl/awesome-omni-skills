@@ -1,0 +1,2 @@
+60d168d0a4e864e12e86f5bc1b86ce8f268230d8123192d70357460b0efa2c0b  cc-skill-coding-standards.zip
+3edea2cd4839697c4a0618c83b22163b4e7665959b27a875554f8073fa41d4cb  cc-skill-coding-standards.tar.gz

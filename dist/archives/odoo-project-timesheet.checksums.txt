@@ -1,0 +1,2 @@
+9ed70d16a86bd41cfb9bf05a7d4e9a29b5e4ba84065f9552c80dcca4cc89c754  odoo-project-timesheet.zip
+2402b2bad8598ffde5354df7820bd2a014f10d375e4605b459c1f6dcbeab8e17  odoo-project-timesheet.tar.gz

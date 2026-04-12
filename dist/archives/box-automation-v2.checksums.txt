@@ -1,0 +1,2 @@
+d2e6ab13e46197158b5d717d1acb33d4f235bc2cf393ab2b29178c38483f9b94  box-automation-v2.zip
+9f800be7b5355aa0bd5edb6e5f7917b755c67ca7194a025afc65338508d6f245  box-automation-v2.tar.gz

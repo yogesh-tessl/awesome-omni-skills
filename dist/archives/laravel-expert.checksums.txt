@@ -1,0 +1,2 @@
+3012e879ef58d811379ad2fceadb65b4b484e19545315b982b13735e472bcb14  laravel-expert.zip
+c9fb37fc8926c5d880d19338a0a46816518dab490f35b4aeae3da39dc755ef74  laravel-expert.tar.gz

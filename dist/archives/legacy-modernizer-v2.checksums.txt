@@ -1,0 +1,2 @@
+c67524511bbd6cce0f81e9ad2db1b77421514588c8d5d23db30cf229a477584c  legacy-modernizer-v2.zip
+337510c3500efeadb38a0303ce57309befa46263ca69a92b5e7601abb8e29fd9  legacy-modernizer-v2.tar.gz

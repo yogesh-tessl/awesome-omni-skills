@@ -1,0 +1,2 @@
+bbfe4b48a064de5ca1561f1747c93a153f749c18296c0bee8b760cc3785b0a79  freshdesk-automation.zip
+02ef6f97d29676bb90f6ce585945d91b68957e520b8625f134717d16c6fcf245  freshdesk-automation.tar.gz

@@ -1,0 +1,2 @@
+aafb1a9c04b26bd6049b7f5c6a5b9c089d1e29914e1b6f62b4b975e13eed2a12  context-manager-v2.zip
+67fe08aa65eb188a534788e79e2d4006c5e439792d6a6337c1dee4f4301f8144  context-manager-v2.tar.gz

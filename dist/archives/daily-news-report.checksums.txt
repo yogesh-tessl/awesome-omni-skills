@@ -1,0 +1,2 @@
+01018d93884bc6e8a66db3408fa6d801581be852f0d3d42fba450373fc4def82  daily-news-report.zip
+d2bdcbac1c5624b773ebf64570999e400f7aa414b11dc0d95c45ebe7876fdff5  daily-news-report.tar.gz

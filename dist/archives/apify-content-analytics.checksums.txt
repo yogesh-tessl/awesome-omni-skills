@@ -1,0 +1,2 @@
+19314e45ae559fc096fada566f4c05648d0e26f986f79aeda45c56f951c118b8  apify-content-analytics.zip
+7ba80a123468322c8d4c31d07a5855df25b4d1c3871cde362f2d11d1bbfdc818  apify-content-analytics.tar.gz

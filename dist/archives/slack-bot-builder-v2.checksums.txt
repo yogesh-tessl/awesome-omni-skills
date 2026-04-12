@@ -1,0 +1,2 @@
+494a0343d7802660ebf9b847dfb46cd0b3c9c3923e4bd378b9839a3b9ad93cfb  slack-bot-builder-v2.zip
+7151f14ed27f9faf3c3814871891202744d355460bbcbe0a38fe8988d8916e53  slack-bot-builder-v2.tar.gz

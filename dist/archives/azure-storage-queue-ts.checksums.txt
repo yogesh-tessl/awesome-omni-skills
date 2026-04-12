@@ -1,0 +1,2 @@
+3f7fe613ba7932e65c2843d32daeb1f14d4bf5574150e205dd908ac3291d1d9d  azure-storage-queue-ts.zip
+82d61f9405370adabaf7adb2a8fd5abf2b465cd6c47ae605a822a57494dd696b  azure-storage-queue-ts.tar.gz

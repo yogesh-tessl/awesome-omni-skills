@@ -1,0 +1,2 @@
+8f47cff8c068cfb96b7e767c0c50a5d67fecf00804172112b57582bfb0cfdb84  telegram-automation-v2.zip
+135ee8d8c4f2090b754643611d2a5ebfac91c45049514b27d42b03ce8026f841  telegram-automation-v2.tar.gz

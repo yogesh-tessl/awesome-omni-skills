@@ -1,0 +1,2 @@
+d4c664754354e9ae1b4c50ecad0d7cc0a9945ca65d8ab9f9b3defd6b7f3ac377  pci-compliance.zip
+15fdcc362819c4f5e3eaeab8cc1df7631f5e716207961d948e1bc3d21c59c8f4  pci-compliance.tar.gz

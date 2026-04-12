@@ -1,0 +1,2 @@
+2c5031e7d80681c60d2520604576653653749a0e554336ab6577902c30674f05  frontend-security-coder.zip
+99fd183d8eccf3bad73c5b10308d239c4deea7947f535eaefdd78614b8e05749  frontend-security-coder.tar.gz

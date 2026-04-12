@@ -1,0 +1,2 @@
+ec2402cab2b6f19ef76303a5add6147d4c4aa48f06f4345abc475a229b78e3f9  makepad-skills-v2.zip
+a835b38fa8e112553e9a43beac03ad2ed16b03737eba4eb398af3537cbe2d21e  makepad-skills-v2.tar.gz

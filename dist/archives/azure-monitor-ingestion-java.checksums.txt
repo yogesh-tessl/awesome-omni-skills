@@ -1,0 +1,2 @@
+7845fb0ce41b2b584922fa63ef2ec524769f71276832d8fd96c0de99deed874a  azure-monitor-ingestion-java.zip
+e13810b31d29e6b9347fd8d924a502ed0a67e2d8b025da8b43d12ccee1ba89b6  azure-monitor-ingestion-java.tar.gz

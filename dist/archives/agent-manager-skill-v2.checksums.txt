@@ -1,0 +1,2 @@
+53129e57d487b0d49ba3ce94deeba9f17bb09fec2fa8ee3b55b733aad22dba5a  agent-manager-skill-v2.zip
+0319c8f3e12de9ebc6d650a799a8441f3534e08074dd39071c7bddef2c262f34  agent-manager-skill-v2.tar.gz

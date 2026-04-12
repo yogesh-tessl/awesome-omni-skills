@@ -1,0 +1,2 @@
+593ca3a729fa11977622aab1ddd8112c26c1a13be763089fd001bbf47e5dc8c1  javascript-typescript-typescript-scaffold.zip
+fb1d794f416c8f71d1b4c07d3b0197e058d77f06bad1f76e1486ca6fefa1ef2b  javascript-typescript-typescript-scaffold.tar.gz

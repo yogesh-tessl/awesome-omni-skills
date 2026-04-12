@@ -1,0 +1,2 @@
+2c2dad5c500d7a9d7c30542184f986d6cde8eeba602583b7c23612143779645b  azure-ai-voicelive-java-v2.zip
+821c09e818d586c3a592d80b707f4fee75fc3f826fe515f43808951b52aaf366  azure-ai-voicelive-java-v2.tar.gz

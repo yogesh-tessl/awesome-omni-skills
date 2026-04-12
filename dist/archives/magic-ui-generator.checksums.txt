@@ -1,0 +1,2 @@
+7acae79916b24ad6d9ffe94eee0d75b91aeb4e8d25846f706334dc7911e28e77  magic-ui-generator.zip
+bf5e0e34b1cf6664143704df1dd2fc3112d323ce2741cd0c2f878d0542da3814  magic-ui-generator.tar.gz

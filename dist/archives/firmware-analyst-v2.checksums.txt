@@ -1,0 +1,2 @@
+41cbb479c55c65493447acbfb3c03da50a39174c472790de4650dd0cf39897b1  firmware-analyst-v2.zip
+4c3459af416676af6ab0dc6a23729edbb14e59f97ba6ac3881abde95ec1ba00f  firmware-analyst-v2.tar.gz

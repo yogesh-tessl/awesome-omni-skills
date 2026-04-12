@@ -1,0 +1,2 @@
+4fa12b8eace5e184f16c40f6a9552ed2529762b9ead3d7ff73dd67b7f4924f8e  saas-mvp-launcher.zip
+16a35d279fd4ab5a09bbcd9705f0e93ea6a19462a4212ac0bf79efad0d1a7d78  saas-mvp-launcher.tar.gz

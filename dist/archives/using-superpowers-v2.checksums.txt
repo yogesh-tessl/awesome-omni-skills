@@ -1,0 +1,2 @@
+71e4515ef7f66c504284bb3af228530b1c96887733e946cb1f6c6b9d61a0d03c  using-superpowers-v2.zip
+f40c37d4a423774806e0496cce910ac60bb82779224d77b4fd05bb5f10e8d2f9  using-superpowers-v2.tar.gz

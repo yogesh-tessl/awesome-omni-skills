@@ -1,0 +1,2 @@
+474c04cce4d761e50ab09e77d5e58857eeaf3ba0d1c802890012180e5fdb61f6  odoo-l10n-compliance-v2.zip
+dcadcdd1445ac1102c23372ab7863ebc9ca3565ea3fde2a3305f781e6e5af81d  odoo-l10n-compliance-v2.tar.gz

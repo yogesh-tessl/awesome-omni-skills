@@ -1,0 +1,2 @@
+e560b0b653b35bcfa53d586ad13b66ac20d4f6d285ba90397646dfc366fb7821  copilot-sdk-v2.zip
+4ccf434d41bdfa2094e1b9757f66405f391857eb5acc80e72d521b163e5c4e3b  copilot-sdk-v2.tar.gz

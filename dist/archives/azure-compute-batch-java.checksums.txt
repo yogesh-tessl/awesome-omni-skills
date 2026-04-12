@@ -1,0 +1,2 @@
+e16a6ebc2d3144f87aa867d94793fccdcdac2be92c1ef93231b21a18b62104ff  azure-compute-batch-java.zip
+84d9613ebab6e5c2401ba27559ae8d3d387a29d37ed8b923a03f19636e400636  azure-compute-batch-java.tar.gz

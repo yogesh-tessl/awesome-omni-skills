@@ -1,0 +1,2 @@
+dac75b86a95ce3b4227393b6cf3fbac686d8c3897bcb838efd5bb0f5ab8fdaae  security-bluebook-builder.zip
+42f244a10b003cee37697d02cf142775a57666b9fecc5013a0810cec57d9ee21  security-bluebook-builder.tar.gz

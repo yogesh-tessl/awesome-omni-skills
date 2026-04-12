@@ -1,0 +1,2 @@
+5ebbf8bc025cde5818e74a98747822fc5aea9c3f1e2dbb9fdfba912f9c9a482c  paid-ads-v2.zip
+dcc8578be0b908f91202b32cd65fb1b9c9f2fa173bc386e950e64bcb5459b189  paid-ads-v2.tar.gz

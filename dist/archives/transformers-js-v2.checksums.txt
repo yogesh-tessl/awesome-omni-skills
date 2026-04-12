@@ -1,0 +1,2 @@
+e9d1a859cf5d7fff0fa534659b656ff3f2147f43297143f60fa254198df9cd63  transformers-js-v2.zip
+f4257b7e2cefbb714ef197b5202526a79288f42c61f9c9a49acf2bbbe7086f20  transformers-js-v2.tar.gz

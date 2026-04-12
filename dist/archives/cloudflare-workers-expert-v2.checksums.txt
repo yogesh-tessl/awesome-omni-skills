@@ -1,0 +1,2 @@
+0a04e4dc2e3304352b987e8945877df6aec11ecf922b58a0edff01bef0599edd  cloudflare-workers-expert-v2.zip
+3b63c9f8e372bde422c73367c45dc53cadcdebce38d9bae1b92878d0c293f4f3  cloudflare-workers-expert-v2.tar.gz

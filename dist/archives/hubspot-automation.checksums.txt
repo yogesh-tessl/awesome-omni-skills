@@ -1,0 +1,2 @@
+079377377ebbe2b0b7bbc0aa1efdf42c70aeb5c01dea67d9e61480fe345a20ad  hubspot-automation.zip
+530a6996a5e77466c1ab23011a32accaf29d5acf5cb17236ba292cff4d2f6f46  hubspot-automation.tar.gz

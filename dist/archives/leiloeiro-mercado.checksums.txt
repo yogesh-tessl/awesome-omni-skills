@@ -1,0 +1,2 @@
+27cc87b821f1ba26d56025e392859f6c010a65341c7f72b0ab1415ce6cdf1e2b  leiloeiro-mercado.zip
+b8da3b680a836eb495c5fe1753d014cb2e2968c3f1ae9b02dcaf6130ddf8654d  leiloeiro-mercado.tar.gz

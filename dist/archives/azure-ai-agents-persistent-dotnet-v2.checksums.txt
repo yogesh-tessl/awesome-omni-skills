@@ -1,0 +1,2 @@
+e2c040c76549d93d3f70817ab641c90785136b112249fd750b969829fb4d0c16  azure-ai-agents-persistent-dotnet-v2.zip
+26af24d695998b0c62675026e2768c0311321d2b0a84cd41cf675dadb939fc1f  azure-ai-agents-persistent-dotnet-v2.tar.gz

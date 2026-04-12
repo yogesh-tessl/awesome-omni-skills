@@ -1,0 +1,2 @@
+ffd405a84a02855266ac54abb3a8b9a6d3645b5f6df9039f559d08c64c6568d8  interactive-portfolio-v2.zip
+fa570543795b94f6c449982f5d2167642dced4448248effd002d05997eb7378a  interactive-portfolio-v2.tar.gz

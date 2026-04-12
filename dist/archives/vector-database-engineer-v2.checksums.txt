@@ -1,0 +1,2 @@
+6c7a2ecde490ad3f0e63564725cedb9f12b44e4da73d64dcb685beae5611869c  vector-database-engineer-v2.zip
+60d54f1d636b1ded89127e918393b9d9f85f821d7d7d2bc5519776770ca57da7  vector-database-engineer-v2.tar.gz

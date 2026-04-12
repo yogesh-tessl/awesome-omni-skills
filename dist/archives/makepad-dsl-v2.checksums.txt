@@ -1,0 +1,2 @@
+6bf450a4545c32066170dbe143b59ba2408cd8a7fe673e37ac231d379b552dd6  makepad-dsl-v2.zip
+776948d06144b8c600e6fea5ad6bbe8a260accfdebcbd5baf984692105d23567  makepad-dsl-v2.tar.gz

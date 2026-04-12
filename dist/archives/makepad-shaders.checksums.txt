@@ -1,0 +1,2 @@
+2044d8c5d4be33b224c06d7973cb384f8b7d31934daeb2c352b7d38e9510130c  makepad-shaders.zip
+e051d8db29a4e96aa04a223882de94b836b3011b1e5ab4e521a251ef9ce87821  makepad-shaders.tar.gz

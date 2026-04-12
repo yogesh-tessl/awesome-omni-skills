@@ -1,0 +1,2 @@
+68d149f6dc4662e7945e9a48dfea1324cfbea4bf9cd7237750f95a767bd9c28d  angular-ui-patterns.zip
+896893190e8c99bdb5f190f7206569eccd551f686fa39554172514e094eae884  angular-ui-patterns.tar.gz

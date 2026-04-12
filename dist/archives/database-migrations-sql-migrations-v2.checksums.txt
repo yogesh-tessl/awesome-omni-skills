@@ -1,0 +1,2 @@
+af78367d5f5af22b032154fd18368e77cc65eef656204803c35d600aaa998c64  database-migrations-sql-migrations-v2.zip
+d9ec1e926b7b5097cc6048d119b515bd7d5d022925959c50fff07f33f5ba5b2b  database-migrations-sql-migrations-v2.tar.gz

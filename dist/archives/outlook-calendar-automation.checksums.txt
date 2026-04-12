@@ -1,0 +1,2 @@
+b4efae1c93c049f957db5883e52c6b29919e715503c5c5765d7708772e910934  outlook-calendar-automation.zip
+7c8ed49141f490f6ffd496dbb0b20a7e818144bfd9ec2424badff1124097411a  outlook-calendar-automation.tar.gz

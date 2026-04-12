@@ -1,0 +1,2 @@
+e4d5f63a776d378fd83b6969c9e9be7198443830061baf350ece885574037e87  wordpress-penetration-testing-v2.zip
+938eb3daddf0e2d1782d635c3dcd514b0ea60069845decabe40110e33c5d2092  wordpress-penetration-testing-v2.tar.gz

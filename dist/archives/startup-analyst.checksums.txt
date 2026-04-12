@@ -1,0 +1,2 @@
+5fd85a401d5edc7bdbfa234dd03797b183f07ed3c994ffec7349a7df5cad0be9  startup-analyst.zip
+c16a4b4642ff0c42db4120ae00d4dbf2e3afb67452ee3a29f06bd4d3312886e4  startup-analyst.tar.gz

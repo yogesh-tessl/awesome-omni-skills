@@ -1,0 +1,2 @@
+a4c0551bbd17424319f8aadaeea2017a81e643aad18c4da682f2cefec2332a7b  astropy.zip
+5fa8750c4c029e53a2823863259171fc8d2c8b5f1e5e873ceac299aaf4e96dcc  astropy.tar.gz

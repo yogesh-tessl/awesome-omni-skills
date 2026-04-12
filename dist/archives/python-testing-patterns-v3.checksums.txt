@@ -1,0 +1,2 @@
+d3f448106ee9132736b22e1e7737a18571364f52510f519310c67a62baa536dd  python-testing-patterns-v3.zip
+86cc1a672f80797cf220fc9833c87ed54ea8600d39364d8d2e6a96897f45c191  python-testing-patterns-v3.tar.gz

@@ -1,0 +1,2 @@
+f18eebc2d2b4af9a8e583e6fb47e3cc6045cf65bebd8cda60794b617146498cb  openapi-spec-generation.zip
+b14c1a944d5033afec8c862b0ecb0ff3309de9c50c77c92b23e660d0d9a8a63f  openapi-spec-generation.tar.gz

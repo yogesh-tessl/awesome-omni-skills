@@ -1,0 +1,2 @@
+9c085940c37e35c8c2cecc403155230ad89df5e88b13a9b128172c47536d9f27  azure-storage-file-share-ts.zip
+20224cbd07bbb870d7f9df1730772b8e65eb8d3cafe5cb99da123649371f3e4f  azure-storage-file-share-ts.tar.gz

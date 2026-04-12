@@ -1,0 +1,2 @@
+442316b9de77bfd806f56f6cb37cfb54337be6e84841cbdc31e78f5c5bf70d8f  chat-widget.zip
+e7fee8d6fff7741f4940d846ee0df6939a26dc1f3c1a0de843fbb9ab3607bbe7  chat-widget.tar.gz

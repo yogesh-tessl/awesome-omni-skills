@@ -1,0 +1,2 @@
+457ec3ad5e055f6164867def7fdc41daa93a623de727e2b084e59808f8368d04  postmark-automation-v2.zip
+debea7186c125e7ad664b8e6c3c985b698d8ed687d8ddea2d83e06711e92754c  postmark-automation-v2.tar.gz

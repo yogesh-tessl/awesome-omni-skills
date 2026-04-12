@@ -1,0 +1,2 @@
+86bf630cef08e3f58b0447a1f853c45b2ec871feb1daa43baec5e8551051bfa7  canva-automation.zip
+02fcb7452aac8e7ca203428562baecf77e0c06623dbab558059d6cd6a024d503  canva-automation.tar.gz

@@ -1,0 +1,2 @@
+7d02170c923ec7679632bbceb7eb69974f73fb6f743fc15be92d599107a3b830  algorithmic-art-v2.zip
+10dca9827f3c01369fe6719a2a9e7e73e043d423a7be90c050f3a07ab1ec6753  algorithmic-art-v2.tar.gz

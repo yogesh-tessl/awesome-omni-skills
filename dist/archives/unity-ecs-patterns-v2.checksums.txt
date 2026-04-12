@@ -1,0 +1,2 @@
+a92a4c7fef45629a916a48b84db48c13cce3e5fcaa4ad6a722f649f35ea221ae  unity-ecs-patterns-v2.zip
+dcacf6d415fbb2918f7e37d44235a5df9c126619a80f16dcfd5ead7995488b97  unity-ecs-patterns-v2.tar.gz

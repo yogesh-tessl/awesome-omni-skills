@@ -1,0 +1,2 @@
+0e3e737017adb6aee3c2b53c2f5ccfe632590ecec25f2c60d03e61e52384dbbe  hig-components-system.zip
+d36dc6e4a3075e0be4a8f5e783e3490d9fc4f742f895813f16d7286a2162a593  hig-components-system.tar.gz

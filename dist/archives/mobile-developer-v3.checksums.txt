@@ -1,0 +1,2 @@
+f58c955caeaca4801a1b067f4b1ce5b10c5afdc12392ae39fceeefec9da9db41  mobile-developer-v3.zip
+8c02e833d3d9b485a5619cd5b070049cc92880a316cd2d6858071491a2bb4773  mobile-developer-v3.tar.gz

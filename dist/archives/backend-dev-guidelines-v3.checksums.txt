@@ -1,0 +1,2 @@
+c6b7c7a7372be28c922e88fd41eab72e973c6ef1e37284abbd5fde22b3407b55  backend-dev-guidelines-v3.zip
+d0b245d4927f3410c86ffdeba9242bf4719f3b9ccc757f098cdcde23c11fd49f  backend-dev-guidelines-v3.tar.gz

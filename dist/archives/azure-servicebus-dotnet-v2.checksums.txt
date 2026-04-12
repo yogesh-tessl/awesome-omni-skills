@@ -1,0 +1,2 @@
+6cfdb378a5b7528c22329021c956ddcf2f58c618fa5e722f881cecc448ea4e98  azure-servicebus-dotnet-v2.zip
+1faeab1d453574e5f1c65ed80dcea5ced0380c20e854a80fd7b00d963cd66f27  azure-servicebus-dotnet-v2.tar.gz

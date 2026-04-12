@@ -1,0 +1,2 @@
+18c6d10bd8e1aa7aa6f103df11541427f582268694b326ae81b638b36e0e6675  azure-eventhub-dotnet-v2.zip
+3228d3805ad900de2882a9ba56ead037f7c37273bceb80797f8165f5a85d2b68  azure-eventhub-dotnet-v2.tar.gz

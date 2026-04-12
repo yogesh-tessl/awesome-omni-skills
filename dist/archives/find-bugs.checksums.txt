@@ -1,0 +1,2 @@
+1b3536bb3a4430af8f311f20fcef3b978e4aca41ba42ddaca04753cbdcc014d2  find-bugs.zip
+47523a8842729aff8e4cf5f9b566f617aad41ee456cb630fbed89a449940c89d  find-bugs.tar.gz

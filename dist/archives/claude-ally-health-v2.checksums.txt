@@ -1,0 +1,2 @@
+880548247b5b5dfdefdb8d88b8f64ca62b36bb116927b95cfb8f45374f3d6b1a  claude-ally-health-v2.zip
+ff7d856d80b94b4df9ff11660623f199c48c441ebc62218727adfdd49bb59c15  claude-ally-health-v2.tar.gz

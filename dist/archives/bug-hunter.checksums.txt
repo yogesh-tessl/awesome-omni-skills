@@ -1,0 +1,2 @@
+545f09788ee0efda201d0ca4e5a0a036663e3506f49fc4357b6dad9c08eb6850  bug-hunter.zip
+845aad22665d9d4e4acffd0385f8da6d7e40f236bab7aaa11bf38969296260e5  bug-hunter.tar.gz

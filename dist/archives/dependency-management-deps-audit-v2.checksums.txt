@@ -1,0 +1,2 @@
+8c0e49a95c0bd32c97b95d7f26e9e81010731e48a738197143b18915a502a3fb  dependency-management-deps-audit-v2.zip
+1a1040fc6974cf5154b7daf75364afff3e7d804263872eb86f5d95c2f2421708  dependency-management-deps-audit-v2.tar.gz

@@ -1,0 +1,2 @@
+265548ff163d4ef7f48f345c36694e5a40befd2e7e7102b52fe303e6a37a8a5e  closed-loop-delivery-v2.zip
+f5013f94a253824134ffd70fe46a3d5b3070faa9c88aba6b73175f0872d8e56b  closed-loop-delivery-v2.tar.gz

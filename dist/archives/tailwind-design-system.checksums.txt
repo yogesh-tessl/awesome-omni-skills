@@ -1,0 +1,2 @@
+d22443227edcbcbaca4a028df553ceef0cda2eb26664ab6dc89d853c4092df02  tailwind-design-system.zip
+c8d8ba7ef39a9a299f6e12fbc220f4e0076757c750ee71afbd575565f0c98ae7  tailwind-design-system.tar.gz

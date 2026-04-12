@@ -1,0 +1,2 @@
+1dc8b4b29babfc918f21937ebd1579259859048087afc24f90748d25597e45cf  skill-writer.zip
+b24a5b78e2efd7e234f8ac3070443323d8b9fdabbcd4f42ea789fdc17866ae4b  skill-writer.tar.gz

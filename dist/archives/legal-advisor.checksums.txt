@@ -1,0 +1,2 @@
+a10f1aae586e1bc7d4fc324f67eeae0a4b411df1af992b0c02927224e5c63c21  legal-advisor.zip
+eb7fe7e0c5755ef4882d68ffbcc22149a6bb0b191e6ec5a19c58933216ba588f  legal-advisor.tar.gz

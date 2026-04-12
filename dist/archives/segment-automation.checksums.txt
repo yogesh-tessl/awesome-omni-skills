@@ -1,0 +1,2 @@
+f294f20d8fa4ca0086511454d607c56e75cd4ddf4d9580aba19599aa346481e1  segment-automation.zip
+f6ab1f050d17ddcb1f2af06e39893baaf26384fc913050e37465cce0de97c086  segment-automation.tar.gz

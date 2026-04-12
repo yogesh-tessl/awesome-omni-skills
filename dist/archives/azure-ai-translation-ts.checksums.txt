@@ -1,0 +1,2 @@
+564c8c72d645462528672bd047c5d2b3e9cc4774ee2729119d7305f8d24986dc  azure-ai-translation-ts.zip
+cbec4c5d897be3e94e2737cabce588f6b70fd83c727910b4dd18ea52e1253dbb  azure-ai-translation-ts.tar.gz

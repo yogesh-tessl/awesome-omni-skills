@@ -1,0 +1,2 @@
+dba95ff5ce2986bae7e8389f438fd4c8dc933f3bf9e4ab0f796248a7993c06d6  database-architect-v2.zip
+e037625ce0d5c0a24b3c635fe0ca3559ab350d8c74e16bfc2cfcea097507ffb7  database-architect-v2.tar.gz

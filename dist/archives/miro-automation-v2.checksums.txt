@@ -1,0 +1,2 @@
+5bec46593dbc894d6175f6d94f34cd124a53893120006466c4ffbde19cd699d9  miro-automation-v2.zip
+6f6c80781aed4d50ada15030e63d6dda755c3fa83f9a90e484bade217cf69f6e  miro-automation-v2.tar.gz

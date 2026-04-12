@@ -1,0 +1,2 @@
+352ab27961cc09400bd39a7d8e3257a915c48c4394d6dca09c436d6f75e5d0f0  verification-before-completion-v2.zip
+29eb932e6558f33d8f1f08f6339f832fd9e1f90e60ed39d80769ea96241f60f4  verification-before-completion-v2.tar.gz

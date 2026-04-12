@@ -1,0 +1,2 @@
+ae5ec3779ee760d31b3b5aa5c5797f802bd8fba8572a5e43a11fcc918a3656e5  hig-patterns.zip
+6ee523a1deb3b3ba761b6a6826c49d0ed1f39db2fc9c3a23b2daff48ae8250f2  hig-patterns.tar.gz

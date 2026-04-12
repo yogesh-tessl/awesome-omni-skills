@@ -1,0 +1,2 @@
+ee0a39be68b41dfddea2466f78342a01637b3e71a8a8ac0569e12f9ba1e8d7ea  graphql-architect-v2.zip
+eaa58ea8fd2e77db0f8bcd89e52521c723ed8ab0a7ef06a8abc1bf01c246758e  graphql-architect-v2.tar.gz

@@ -1,0 +1,2 @@
+71723fef30fb98190a7e5e70fac1d2e3d81ca3ab8efa062ff5605c2b3a578914  burp-suite-testing-v3.zip
+f6d8e842faa92d672414628ce90df1c020d303a6874997182667d4c3214f83eb  burp-suite-testing-v3.tar.gz

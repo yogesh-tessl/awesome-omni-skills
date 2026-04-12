@@ -1,0 +1,2 @@
+58d1585bf18baac81b737e493feb740a0bb33b27b87c9363963b3a71ba4e9e7e  changelog-automation-v3.zip
+e4dbc73438128b5a49bd53789958a263827381e56d71c2c2749ed42d6e0a0da9  changelog-automation-v3.tar.gz

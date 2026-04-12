@@ -1,0 +1,2 @@
+4b0ea67dafa115533ed29d2ae67071e119f8262681e5e60f3ba70381ae07b862  basecamp-automation.zip
+77108c67b8af5380dcb5bd41c189acb0db6dab073b2fa908eb96fdb9bd7aaf7b  basecamp-automation.tar.gz

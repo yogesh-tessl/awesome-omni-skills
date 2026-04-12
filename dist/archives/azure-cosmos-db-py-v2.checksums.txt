@@ -1,0 +1,2 @@
+a72e7841c965452e328ac31811e9e56eedeef32921ff62b6d060f041e68668f8  azure-cosmos-db-py-v2.zip
+d9bd6b5dcf2da08628e8fa264febb02c547cec410cd6eb4fdf2a8b1c4194cf0f  azure-cosmos-db-py-v2.tar.gz

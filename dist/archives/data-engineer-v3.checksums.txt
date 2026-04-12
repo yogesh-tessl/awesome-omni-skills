@@ -1,0 +1,2 @@
+a0f1ca63c37467adc4f78ada5a746c38746ea8564ba0d77e1c7ede5a1c3522e0  data-engineer-v3.zip
+ac0009c7e15dfdd3772b53849bfc374e3f060f4673aa7052d08fd111464a1f47  data-engineer-v3.tar.gz

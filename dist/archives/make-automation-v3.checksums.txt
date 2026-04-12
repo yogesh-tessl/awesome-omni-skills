@@ -1,0 +1,2 @@
+ac799fe373a54a6a402adff21968e61b98a25c419d5b13c07c5fef78b1846c2a  make-automation-v3.zip
+7a0ae946bf5c816c6a7a3b07da8a3c57602bdc8834d28fae40a2b3cda1b7cc8b  make-automation-v3.tar.gz

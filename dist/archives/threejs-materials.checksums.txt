@@ -1,0 +1,2 @@
+b89d03692504fb61347e9dcfe6b34b10d094f1e5be0d07c6e8532a037567b7f4  threejs-materials.zip
+f52a1dc191f64ee65c2606452bfe5f1e8276cdd5ec1b5a8369f70a827edb4b1c  threejs-materials.tar.gz

@@ -1,0 +1,2 @@
+b94e5252c6fb2c2687b3b114e7d9ec4afd062231a73f8b3d6af5695bf5b9cd42  angular.zip
+83bf092e6fa329ee0819ce4036dca8c2584abacd88f6af7559e8638d300af7d8  angular.tar.gz

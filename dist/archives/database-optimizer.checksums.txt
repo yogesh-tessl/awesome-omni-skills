@@ -1,0 +1,2 @@
+fd011b7208f9687ea1a914ea5b6824c700b351779f8f5bcdb71381abe9735026  database-optimizer.zip
+441175f8cf667d282c3583147e6b051e67e2c0e23479d1e957af2a6df5d5eb8b  database-optimizer.tar.gz

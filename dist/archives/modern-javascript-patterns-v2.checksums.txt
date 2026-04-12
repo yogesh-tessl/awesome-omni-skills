@@ -1,0 +1,2 @@
+5f9f13ea586e66a6d7603a74dc096fe2355a46aa69ddf1aeac0dc38c59b03496  modern-javascript-patterns-v2.zip
+9f3d623432563cb1748c24edc1216127ddfd28193d84ad01786e3476e7365dfc  modern-javascript-patterns-v2.tar.gz

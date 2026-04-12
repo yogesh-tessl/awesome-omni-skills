@@ -1,0 +1,2 @@
+aa979b9eeb3b49604f73d01053b658006744c4386a35edc82cd4f40877ea3400  superpowers-lab.zip
+1ddd5ac7cf6d326f00a4ed4963a31a1c28c28185282d3f9addc4268e55041a8f  superpowers-lab.tar.gz

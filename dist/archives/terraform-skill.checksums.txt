@@ -1,0 +1,2 @@
+54a0b9a051c0f9855ec0d03f52733a0368f51fde597897d82b0b3360149a99d0  terraform-skill.zip
+fadd4f0fcaf0d5a8036c2eae31b8316bd2ae6f19e056266f1c26b59466afe0e1  terraform-skill.tar.gz

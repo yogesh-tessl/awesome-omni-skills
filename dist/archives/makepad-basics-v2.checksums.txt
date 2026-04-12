@@ -1,0 +1,2 @@
+11b69d64960a97f0662dd59fa81cf3d21b089f11bd49b342176cab6be761b9df  makepad-basics-v2.zip
+662225bfb34d2c8dc4e45ddd64c127c5831740e58015d86dfc5c5e18181249e0  makepad-basics-v2.tar.gz

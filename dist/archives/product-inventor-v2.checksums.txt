@@ -1,0 +1,2 @@
+fb763ae297a3664e90808eb182cb9f9cf5ef57755509afede1ff8894eb702d4b  product-inventor-v2.zip
+c84a151ce0261029a4c300d46621bfe3996a60bf4005a4d4f9d6c0e49c549c9c  product-inventor-v2.tar.gz

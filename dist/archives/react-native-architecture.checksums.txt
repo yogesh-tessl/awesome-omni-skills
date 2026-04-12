@@ -1,0 +1,2 @@
+f0293aa7777bcd341711e97d55148527b617f0bd19e8a25b1c58c01c81275ee5  react-native-architecture.zip
+6833e2128a174b28cbbe0fdb24a2d63846361a6bfe410b3a4bf297d25ab9cb15  react-native-architecture.tar.gz

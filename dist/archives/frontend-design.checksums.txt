@@ -1,0 +1,2 @@
+2bc15d1f0cbcd9c8aa6c1509fd270bca99abfc861a9fc729692186f3e00c9928  frontend-design.zip
+c8c74b38b7d06328810b25a449cafd5db09a3eacf4d5dc538a653e99cfb03209  frontend-design.tar.gz

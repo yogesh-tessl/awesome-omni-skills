@@ -1,0 +1,2 @@
+2811cd6d7676be9e34d34749db40c02e5d2125aa9e2758ecbc3227ff945ecbf5  cal-com-automation.zip
+e76c1eb21a0cac6ae00e8a9827c7913c19119bb7a51173e20f9f2066b5d4b3bd  cal-com-automation.tar.gz

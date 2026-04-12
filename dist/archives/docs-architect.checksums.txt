@@ -1,0 +1,2 @@
+cb570d086a1de237a74eb720e24f2e7f126eefa6a73fcd31906ccaa04b9ccf5e  docs-architect.zip
+02966e06a3915daac6317d4f35244e4be566ae6d378d231becabc9437666a1ee  docs-architect.tar.gz

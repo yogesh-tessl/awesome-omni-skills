@@ -1,0 +1,2 @@
+057bd52abcf1c6a0b00d2aff30fb714715ffa311af8b31e87dc4100a5268b8db  product-design.zip
+522d932cf56c3a9f53be1d3d2ba03e682a2053969fc7f0a148c1e4da34f60b99  product-design.tar.gz

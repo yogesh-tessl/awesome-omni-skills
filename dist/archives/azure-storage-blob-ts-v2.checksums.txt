@@ -1,0 +1,2 @@
+aaff89d67f1cd9b436a27a57a9f35996e9d7094247beeb90b2914adbc13e858b  azure-storage-blob-ts-v2.zip
+bfd203f895f7086679fc685f2b2f46d06a9c6d9b77eda884425eeae8560f7848  azure-storage-blob-ts-v2.tar.gz

@@ -1,0 +1,2 @@
+3f1220ce5139dfe8e7e5ae8d9893ac281a8434f05f33785d1dc007e9904b80bc  azure-mgmt-fabric-dotnet.zip
+1c20adeddd12513260b3daf6996bf4906edbe82b828b63af50e8d9950deb9385  azure-mgmt-fabric-dotnet.tar.gz

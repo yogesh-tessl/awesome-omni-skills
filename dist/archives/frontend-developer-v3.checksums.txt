@@ -1,0 +1,2 @@
+571ad6dbf484a7e06ea12d2b8f85fc0807e205bb743d371990fa3e13bbf2da2e  frontend-developer-v3.zip
+e7a7e1e2f55e7835edecaeb108794362f60fff61063f3c70e504fb968f185c37  frontend-developer-v3.tar.gz

@@ -1,0 +1,2 @@
+adb1200836fe2ccdc9350c9194ff58bb92b998fa27fe9bebbdcab329f9ed5a61  shopify-development-v2.zip
+c2cc0d5477725527809924de6b3ed2ad6a9263d9e89c83e56fe26a4b6c0dbb2f  shopify-development-v2.tar.gz

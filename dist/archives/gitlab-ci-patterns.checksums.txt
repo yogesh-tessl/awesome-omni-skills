@@ -1,0 +1,2 @@
+0cfd424375def1a79b1af613d218bf4788b8f9fcff6da1c6e427e6328b51337e  gitlab-ci-patterns.zip
+eae1f9cbd432fe2a951d00bd3cb4cea905f69001b68bd26df9857c02d4d46720  gitlab-ci-patterns.tar.gz

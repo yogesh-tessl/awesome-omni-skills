@@ -1,0 +1,2 @@
+b5b8559b80fe03b61fe80ded01402856ca794f879ef35b5f51e57b19d3c1cc6a  azure-resource-manager-cosmosdb-dotnet.zip
+a2fd72b6c5dbd8014488c5f5ccdd6f7eacccc44b05aa4ff8582d907f34fcb42a  azure-resource-manager-cosmosdb-dotnet.tar.gz

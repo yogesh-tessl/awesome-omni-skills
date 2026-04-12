@@ -1,0 +1,2 @@
+434fa3f82dd311d7c77e0d06995bc705eb93b3a923818f3925f2963fda732360  busybox-on-windows-v2.zip
+1e9ea84b6d5f90a2c79457174564bb717b4e2889c34e020151e4fafce70f3ba3  busybox-on-windows-v2.tar.gz

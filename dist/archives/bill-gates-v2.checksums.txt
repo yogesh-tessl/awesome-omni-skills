@@ -1,0 +1,2 @@
+d35c86c091f946955b6f1c47d4daa47f249ade79da78b3d0b581f3dc24eb9923  bill-gates-v2.zip
+2fefb63d92d48e0d4b1c4830693b0ede6013f81d8ae45d7a9c071cca8c1e2a42  bill-gates-v2.tar.gz

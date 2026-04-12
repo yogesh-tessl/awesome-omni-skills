@@ -1,0 +1,2 @@
+d0d622ef12f018ff7e15c4accaa87db86192e7ac5cc89b21e1f794f96c88a08b  avalonia-layout-zafiro.zip
+8f2b90b6966ac19bf89db6380c7d0bf87de569413464434933e5dfa9b27357a1  avalonia-layout-zafiro.tar.gz

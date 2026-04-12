@@ -1,0 +1,2 @@
+dfed4e7e84affc5957060fb5c829d3267f6dc26ffd6a0bb18b1ecd33598ae384  semgrep-rule-creator.zip
+524f33852b22c144b5513492fcf1bc56f927e368604c5b52d5dbe02b5bffdf14  semgrep-rule-creator.tar.gz

@@ -1,0 +1,2 @@
+4103a4a150fa8464cb84db9af20a137e1b21163d27c3286bb9ab479ba1e6eb8d  microsoft-azure-webjobs-extensions-authentication-events-dotnet-v2.zip
+03a7af3bbf33e902b7447469ee7cba23d600c24e5449cdb1a415a657aff3cd9d  microsoft-azure-webjobs-extensions-authentication-events-dotnet-v2.tar.gz

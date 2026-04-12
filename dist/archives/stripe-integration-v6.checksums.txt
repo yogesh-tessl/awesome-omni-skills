@@ -1,0 +1,2 @@
+94e7fb02c587d8a8cd4e1870302e02c925ee32f2c9a39ae251a83556dba6eb5d  stripe-integration-v6.zip
+7edd8f369d2840abba032e06fd69bf1d61b8481ba0cdea23c1de3ff79d465f61  stripe-integration-v6.tar.gz

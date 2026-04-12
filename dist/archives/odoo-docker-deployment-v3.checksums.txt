@@ -1,0 +1,2 @@
+379dce69f1b21700df5515cced7aa28a4407290fbfc768ab5d194a2c13cfef88  odoo-docker-deployment-v3.zip
+d465235413b2a5ad383de7bd45ecc6ee085952a9a1e53290a7ce08fbce1cfea8  odoo-docker-deployment-v3.tar.gz

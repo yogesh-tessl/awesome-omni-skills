@@ -1,0 +1,2 @@
+4a897347ba82fa2dcb423ffd9a53924175bd791b1f3a9e1769d784dcebc403cd  langchain-architecture-v2.zip
+c839df325d03d4aeaed626dc8679ac1061d8d171e150dc1cc6796766321fe507  langchain-architecture-v2.tar.gz

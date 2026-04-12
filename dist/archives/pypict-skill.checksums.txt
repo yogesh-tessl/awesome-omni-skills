@@ -1,0 +1,2 @@
+9ee463bbcb14e99fa7fca647245459b82ea43d3a4ba381c97ff1fd18f1fff552  pypict-skill.zip
+bdaf104f1adffe34c6a4ae0c397d87b02d821bde54e9d23a2d76f31f37045607  pypict-skill.tar.gz

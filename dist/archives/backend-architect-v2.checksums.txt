@@ -1,0 +1,2 @@
+dfa638efe42381eec746b762afcaa65b64b0fb8e153d1abf7782951b36a38c22  backend-architect-v2.zip
+eadc209595206e5000001e9e39da8f3ae6ddfa94f58a4411e5463beaa39a1962  backend-architect-v2.tar.gz

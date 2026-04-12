@@ -1,0 +1,2 @@
+11c70c6ebd6446b629aa9dfdfc2c4c708f31044750d2e2715559a2ad62f28a77  macos-menubar-tuist-app-v2.zip
+ca6e7c754f628470d24c08086a2cd2e4abb0acebc2052b463b7f2e09ce895440  macos-menubar-tuist-app-v2.tar.gz

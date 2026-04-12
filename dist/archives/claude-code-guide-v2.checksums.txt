@@ -1,0 +1,2 @@
+f29bb7e9780fb35f068f44c678a219229e3d6606aa127ee0398102ebf2ab6c59  claude-code-guide-v2.zip
+a04c902e8351f0ee9f526abf390e492fb7b7c48f846a4628528ef6a606a558ce  claude-code-guide-v2.tar.gz

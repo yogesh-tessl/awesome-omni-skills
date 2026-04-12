@@ -1,0 +1,2 @@
+d6fde726bef1aebd3139a13b98a05cabd01e99ac35370b8ed118f4c20ff4c727  k8s-manifest-generator-v2.zip
+17ae758807ab19d71144fadf32d175e9d81adaa8db0e3c8ee70d36afedc25c27  k8s-manifest-generator-v2.tar.gz

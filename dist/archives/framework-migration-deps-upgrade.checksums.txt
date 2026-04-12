@@ -1,0 +1,2 @@
+acf0c05cee5d086b314f238b8d9bb3f8e98664d792e5bd79e13660291979750c  framework-migration-deps-upgrade.zip
+a4ff3a98d6be7ffa0980828b41dc201b1ae82a80f2cee5fa36dd0b44af5726b3  framework-migration-deps-upgrade.tar.gz

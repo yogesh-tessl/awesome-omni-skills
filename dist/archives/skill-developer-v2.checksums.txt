@@ -1,0 +1,2 @@
+374b77298b53613859577f2bf72791d80d2c11b5acecc3a8bd6874de5de04325  skill-developer-v2.zip
+b3f3ac44ec30c4d62031d76ea8b1a2859af91a4e12a512853c2cea1b4a22fb2b  skill-developer-v2.tar.gz

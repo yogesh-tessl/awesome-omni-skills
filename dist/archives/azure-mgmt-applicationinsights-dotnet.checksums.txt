@@ -1,0 +1,2 @@
+b0f50566b623403377a504636ee8fba4ce0bd31e413e32468d40dbd8e78d3469  azure-mgmt-applicationinsights-dotnet.zip
+9c4a26f73a4cfe4325445d2c4d0dce3fa19f4a2e856e91306dff0134ed1cfb26  azure-mgmt-applicationinsights-dotnet.tar.gz

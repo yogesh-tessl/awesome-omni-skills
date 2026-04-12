@@ -1,0 +1,2 @@
+acbd1ccd0fee18badf1ed678226b822a46be83283ea45618a15123dabfe1c1c9  nodejs-backend-patterns.zip
+9c59b380d5db317ba568e48688475b71df72cc84779322fbe08dc15211859431  nodejs-backend-patterns.tar.gz

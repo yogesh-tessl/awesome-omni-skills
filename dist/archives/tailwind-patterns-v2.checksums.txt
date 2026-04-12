@@ -1,0 +1,2 @@
+2e88bcb6dd7db89a6701c0e89bb1fd19884dfd07e2d3b23d3d4c1fbc66ee5943  tailwind-patterns-v2.zip
+85857a7cf64885142fe9a0642aafa0354c1a8236a9193a407513f580cf16568c  tailwind-patterns-v2.tar.gz

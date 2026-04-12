@@ -1,0 +1,2 @@
+c6aa3ecfebd5924b20ca75d014c6ecb77cd47f65e1caaa38c859a1548023d022  simplify-code-v2.zip
+d557bbe933d7a508c9ca7ea6628ee8b8ebdb3534268ed9f83ae9ae265286e133  simplify-code-v2.tar.gz

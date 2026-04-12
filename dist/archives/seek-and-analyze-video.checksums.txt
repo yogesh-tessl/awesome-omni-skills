@@ -1,0 +1,2 @@
+7a1393ab79616c6bc26c439b318c79ec05562add124eb0f094de7038d7b0eb9a  seek-and-analyze-video.zip
+9c9dde4495866990934cdfc628cda5b95601d73bc0a9f04b3f3ac022315b0954  seek-and-analyze-video.tar.gz

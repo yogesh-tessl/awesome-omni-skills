@@ -1,0 +1,2 @@
+8316ba880fca8b92f4b7ea728a0eab2ed2bb8f1d3d55f1298640462217bfa79d  hugging-face-jobs.zip
+a73dac7a20b6600224eee17208085fd13da3c39a5de939518546b012ad3b7c8c  hugging-face-jobs.tar.gz

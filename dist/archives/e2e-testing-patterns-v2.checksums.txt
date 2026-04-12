@@ -1,0 +1,2 @@
+4ebd7f2e3446c2ad03c6341696d592251e5ddacfe75fb49e86658c890b25f4e5  e2e-testing-patterns-v2.zip
+da05be0da2be9be5458b400fc2d5cb317afa69f48426f04e6c613977d560616a  e2e-testing-patterns-v2.tar.gz

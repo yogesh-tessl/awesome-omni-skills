@@ -1,0 +1,2 @@
+2e6f169c288fcf7429accce1cdac6ee06ec86c5a69441279ebb0e5207e3f47a0  product-design-v2.zip
+cc451767e2e600377f93180bd55e76b5fc6128e654ade7a930397fb2f08f7a79  product-design-v2.tar.gz

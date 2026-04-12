@@ -1,0 +1,2 @@
+1ccd820304edbffb4feb607a9d674257a35a881addd252b423284fe0a856a6ea  google-analytics-automation.zip
+afb8fee0b46556ff15cc0feedf75313eae7aaf699ce4ce0a6b15c7be5d195016  google-analytics-automation.tar.gz

@@ -1,0 +1,2 @@
+3686ed005a315f4c1791633e60ca69f3970359f9daccacf31c1a9717419fa74a  solidity-security-v2.zip
+9a1190e753ebbd3487dd1081cd7bb4ac44d2e09bfcc931b91bf50606494a5d4b  solidity-security-v2.tar.gz

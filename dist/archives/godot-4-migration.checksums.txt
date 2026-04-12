@@ -1,0 +1,2 @@
+c9c2bda2a4dae33ec5fcb2a262a946d2a5555b58ada4b0f9297d26f9a58c961c  godot-4-migration.zip
+cfd1d07c011ec9faae7a094d3f3f8b54a38e104ed859e5b438e7096c5bb41a2b  godot-4-migration.tar.gz

@@ -1,0 +1,2 @@
+d301f26f67a3454bdb1b3f58e2505fd6e66b3e26fa676ef7099a325633ee0d1f  api-documentation-generator-v2.zip
+c47aac6a507b06b6355f71c6e062540585e915d216795d7bf7dd07092b065f8b  api-documentation-generator-v2.tar.gz

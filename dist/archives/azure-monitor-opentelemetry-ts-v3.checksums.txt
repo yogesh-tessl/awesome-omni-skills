@@ -1,0 +1,2 @@
+406170cc221e21c4ac8ee7a1dc6b9dff07d789db6e7107db6407f18676521ae0  azure-monitor-opentelemetry-ts-v3.zip
+2b2416174a85c9a49d9c463162eaf4fcefd05ea0afc589ca1af1c377fcd63118  azure-monitor-opentelemetry-ts-v3.tar.gz

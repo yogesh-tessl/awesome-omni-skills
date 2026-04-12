@@ -1,0 +1,2 @@
+8891c8e4487bd171d0f6f58e3c651ea1b68fa5be87d87f81138eeed6eaa23a98  akf-trust-metadata-v2.zip
+4959b38da5a199329a06433474a4064cfb8f70618d91a43a2c62dedb87ca975f  akf-trust-metadata-v2.tar.gz

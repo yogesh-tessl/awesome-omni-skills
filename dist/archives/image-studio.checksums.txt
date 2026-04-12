@@ -1,0 +1,2 @@
+49cd8b5bb6199f1a529d865feacc2e567e2e3430f526c1ae38be3dce41e0920f  image-studio.zip
+d3c00999b4fcb66d915594ef74ce654290a02955f8a320580f3fcbf72da45a93  image-studio.tar.gz

@@ -1,0 +1,2 @@
+08c1895a443fd895b507b03265f3fc7d4d33971c9982e1d4b59e1fcef25128f8  hugging-face-tool-builder-v2.zip
+358e4046d6b877aba0c3708f8c11917daa00c69c670f3e36e7bd31336546f4c3  hugging-face-tool-builder-v2.tar.gz

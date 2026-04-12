@@ -1,0 +1,2 @@
+429b1a20c01aec4a918b95c742cb03445061748e59a32408db53b9d68c0f9edf  kotlin-coroutines-expert-v2.zip
+5866a5f290921c5e67b6b3b338e06e95af33cd436f3bf204847b6bf3a345ccb7  kotlin-coroutines-expert-v2.tar.gz

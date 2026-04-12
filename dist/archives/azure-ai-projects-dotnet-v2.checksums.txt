@@ -1,0 +1,2 @@
+27d9066c7959cffdbf789924178f126cd45b088fe68640abd47b53254aa5108f  azure-ai-projects-dotnet-v2.zip
+ea2a39adf00fe295f238d14fa720639c2021647cc254eb8d454b2154c7e81530  azure-ai-projects-dotnet-v2.tar.gz

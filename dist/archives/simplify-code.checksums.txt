@@ -1,0 +1,2 @@
+208e220f547a86c9822d1640047dc34fcdeda7ae14065d6c37fbe4022d5d02fd  simplify-code.zip
+65fc8ff65c7d58bb50b7453e48fc1350c3de68f5618e7b77f9b21e17276f96e0  simplify-code.tar.gz

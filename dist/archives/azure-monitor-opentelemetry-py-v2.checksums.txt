@@ -1,0 +1,2 @@
+07766df152b83b65782e057e04d08c68b107df548f734c5fec2196bf6181d26f  azure-monitor-opentelemetry-py-v2.zip
+6c28939187b44780de4430c0be8f26f60695af3b29a2b9fdab5065fb730b742b  azure-monitor-opentelemetry-py-v2.tar.gz

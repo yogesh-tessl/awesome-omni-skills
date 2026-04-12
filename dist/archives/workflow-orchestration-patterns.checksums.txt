@@ -1,0 +1,2 @@
+637ec39bc52cc8e127136a9b3e05d664db2bbba83f37b1c7aef85eaff993e5bf  workflow-orchestration-patterns.zip
+b96c773e1b20e8e810f6fec587a770b1fc588ee4dec02776d0a249110e87bef1  workflow-orchestration-patterns.tar.gz

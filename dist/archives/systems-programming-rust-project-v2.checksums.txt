@@ -1,0 +1,2 @@
+412ddb319fcbbaeee75a66395c041b9bf71e0d998b8ba8ce7b0bf616f20281b6  systems-programming-rust-project-v2.zip
+8495d6c84458be582a678f76f3eed09439d6a803a5453277d23f6abfbc078331  systems-programming-rust-project-v2.tar.gz

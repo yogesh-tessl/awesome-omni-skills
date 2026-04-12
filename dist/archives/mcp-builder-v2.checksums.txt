@@ -1,0 +1,2 @@
+a24309fc06b9b837d569f7108fa22205af25cdc7a10dcf3a5a5ca9b0bc7e0d86  mcp-builder-v2.zip
+856b2249eb9b73dae90077a8cd171b6902e9e2a10bf2c6101ce358a981bf1ae7  mcp-builder-v2.tar.gz

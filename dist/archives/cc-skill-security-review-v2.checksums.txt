@@ -1,0 +1,2 @@
+77da9e628ff2f60e08d646d559d6d8ebc0fe2d3c95de1a304e8d7d69b9d3cd28  cc-skill-security-review-v2.zip
+54beea80f9fb649389f377019ee4bce5d65d05ecb2396911f17cda5e13c49421  cc-skill-security-review-v2.tar.gz

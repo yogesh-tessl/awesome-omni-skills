@@ -1,0 +1,2 @@
+3090f5b410e6105f3a7a8c2d303e7163306dd3144fa8c17f7849d428898a21f0  macos-spm-app-packaging-v2.zip
+9e0eaaa11117f91f23df33eaab5b1c9af0990da8914edb98e6660c49ff9b2e58  macos-spm-app-packaging-v2.tar.gz

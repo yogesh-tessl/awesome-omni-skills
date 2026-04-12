@@ -1,0 +1,2 @@
+c74dfcadfe4bcaff7de78e898709582c37bbb236ace86a08176aceb3a6bba3e6  native-data-fetching.zip
+8bc883336f97ec1c7291f8879eacfc7eaa5591c546fa88587dc2413b6b721172  native-data-fetching.tar.gz

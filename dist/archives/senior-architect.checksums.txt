@@ -1,0 +1,2 @@
+4a15331102b6a8efdd3a0f01172bb52eee592970604accb7c2f89adc0974d142  senior-architect.zip
+730334dcbd03442edda40596a266becb7852616e5cef7f7d0e76a09ce5e2e23c  senior-architect.tar.gz

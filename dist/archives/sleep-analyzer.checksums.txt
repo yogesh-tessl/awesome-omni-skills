@@ -1,0 +1,2 @@
+373e0a28b94efa96c605850485853bea6c75e9592999a687edc8bddc712ea49d  sleep-analyzer.zip
+78d8943620be44a8500c28af2e4d9b8b6daba5b1d860be82e6d591d8f9c1bbaa  sleep-analyzer.tar.gz

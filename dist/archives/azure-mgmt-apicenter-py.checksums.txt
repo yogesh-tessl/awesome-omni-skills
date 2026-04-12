@@ -1,0 +1,2 @@
+d6542b3be02936770f6d0aa9ac4cb8d4e8aef834af9c762d3b155969c2a830fb  azure-mgmt-apicenter-py.zip
+f42d18611aaa1713d2220a05226871d148da55c0a47e11a9e25f787e396a4d53  azure-mgmt-apicenter-py.tar.gz

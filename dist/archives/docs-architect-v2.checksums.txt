@@ -1,0 +1,2 @@
+ab616f8e9b5b4bc77ef206d1875f795e0eab49f4d5c3022ace59afce92e5cce5  docs-architect-v2.zip
+e16ac15dd55223beca76ad864a5162f4acdcc24fa829168b8964ffe928365faa  docs-architect-v2.tar.gz

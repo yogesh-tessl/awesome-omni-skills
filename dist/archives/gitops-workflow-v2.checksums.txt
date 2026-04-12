@@ -1,0 +1,2 @@
+2955f63e820c2adabc071ac282ad473250702a4f4bfa4daeb3e02cecc29605a0  gitops-workflow-v2.zip
+b55774bfe6f0bccc506e3fde6f5f68eb920ffd5748025e95bcafd73f73e09821  gitops-workflow-v2.tar.gz

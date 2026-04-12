@@ -1,0 +1,2 @@
+5e7a600651921bac1bbac6a18d2859d2904b3c5bdb9669b0c06073ac479e3bfe  launch-strategy-v3.zip
+fb5e72ab87d964100d54ae0667c0287fb22d72bc1a85022f23f185977bb32abd  launch-strategy-v3.tar.gz

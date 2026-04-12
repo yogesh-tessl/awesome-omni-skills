@@ -1,0 +1,2 @@
+b53a645b035ec8bbc4916643bf73b810942231fc0c2a430bfe1c8366a42e42d6  speckit-updater-v2.zip
+58c4bd0df0a5986895313990ca11aecc352a9edc25ea7b0ea0dfb313741c8465  speckit-updater-v2.tar.gz

@@ -1,0 +1,2 @@
+e0be1a2919acb9218e167c51a8235fa44cfc78d4bdeeedfbd88926a4977fa1c6  odoo-edi-connector.zip
+656a58ea410e9393af55d5577545994abb29b577b46d8d7c72ed239e1213aa4c  odoo-edi-connector.tar.gz

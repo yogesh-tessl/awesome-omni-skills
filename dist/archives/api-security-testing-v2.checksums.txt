@@ -1,0 +1,2 @@
+6f4937491ed8efc1273ff6401df6a2da357bb951825c236c1d778f299c3aa877  api-security-testing-v2.zip
+579d0417879ac2e212192e84bf15a1999d8c8615fbb4abc69743fae26e59ce49  api-security-testing-v2.tar.gz

@@ -1,0 +1,2 @@
+849a873d495d61b69170a0d9cc451ef60beeff80a0722ac108d618a33187f029  humanize-chinese-v2.zip
+a6eb5cfb69f80cd3d5adfc53a1979e84d4a905839ca68fe4ea32a50de2addc31  humanize-chinese-v2.tar.gz

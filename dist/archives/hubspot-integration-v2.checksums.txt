@@ -1,0 +1,2 @@
+e0b34ea65cfcbfb5a035a05383e1844d764320ee310876d1db13bb96cb070220  hubspot-integration-v2.zip
+b99f87867978572f06f260101809b4c3555d5928b585bcbd8e843bff8bb461f3  hubspot-integration-v2.tar.gz

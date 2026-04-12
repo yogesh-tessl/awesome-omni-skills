@@ -1,0 +1,2 @@
+4993d123e581a004491b356e755f03a74ab366ade80e82be6cfcf84462b4f74e  hig-components-controls-v2.zip
+3a9cf88b420759028a9fa503851c749b9146c612bc69713a5b7a22ce5356dbd3  hig-components-controls-v2.tar.gz

@@ -1,0 +1,2 @@
+623abf7777d4e51e01a3edf88787455b98cb8db5aa0bf64c57c15c690573d9dc  azure-monitor-ingestion-py-v2.zip
+025d22299fe4b80929b7b202dfe4f52103a1dfa2d9eea3ea9fda980a08b6eeb2  azure-monitor-ingestion-py-v2.tar.gz

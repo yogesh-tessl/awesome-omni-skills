@@ -1,0 +1,2 @@
+e82483b2c7ff49d2caf06885bd28779e6b0dac6bf7dfae404bf40cd3d06910ed  salesforce-development-v2.zip
+20727028a3d06fcdee1a9772aa857acfdd2598395a0c2279d3aaf86a07860fae  salesforce-development-v2.tar.gz

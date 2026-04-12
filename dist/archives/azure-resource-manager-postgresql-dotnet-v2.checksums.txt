@@ -1,0 +1,2 @@
+c84ee6c29cf04d6cf31f455fcd34496fabfbc6ee462809073da84d552be27e60  azure-resource-manager-postgresql-dotnet-v2.zip
+f613af8552d79c1eff582c0722d656c5025521b13b35a96f765ef57a36545b90  azure-resource-manager-postgresql-dotnet-v2.tar.gz

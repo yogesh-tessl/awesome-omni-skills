@@ -1,0 +1,2 @@
+75e3bf587abf5f5c2073b6a21ed508667c8d2d8fa637f822de28c28e72efc1d4  wordpress-v2.zip
+bfa267f126bd196bc9f2301ad7cacc97bed7ce848fd7e1042f291f9064d11526  wordpress-v2.tar.gz

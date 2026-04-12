@@ -1,0 +1,2 @@
+f6925828db4aef01aa3ca192e5b5ed05c57f7c5a66b1d1aefebf9a926a439d91  whatsapp-automation.zip
+4d16b8e0d68d4f5c6dcd297db759608d46c32f824f3afedd0b28de2945b78fb2  whatsapp-automation.tar.gz

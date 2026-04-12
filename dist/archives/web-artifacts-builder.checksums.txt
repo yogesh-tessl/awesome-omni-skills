@@ -1,0 +1,2 @@
+445be10f5ca1492299e0a2aa0c910c0e75fe6ac43b3dec1ec55f95d07d9d499b  web-artifacts-builder.zip
+a19dffeb4fa3342da9c50196157a356be10877bcfe53f4d4fa4ed6a3b5879897  web-artifacts-builder.tar.gz

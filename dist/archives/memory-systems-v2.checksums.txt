@@ -1,0 +1,2 @@
+f676e38f368bc3d45a763c6f675f5ca3cbbcac2a4c0c39c66f37daf8e957f760  memory-systems-v2.zip
+a635130f01ec6c78930eedc094f4ceeb3404deb1de752b4e74f9a15333abb896  memory-systems-v2.tar.gz

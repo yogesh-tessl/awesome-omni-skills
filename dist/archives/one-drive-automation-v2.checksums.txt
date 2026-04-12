@@ -1,0 +1,2 @@
+16598854c617f48beaeb5fa9f7a239e5e9043de2e5c9406974506586abd7f1fb  one-drive-automation-v2.zip
+b70d0cab709873da926b9dd82e275ca81d32bf2536cb681c8b577a031d2a9a5e  one-drive-automation-v2.tar.gz

@@ -1,0 +1,2 @@
+4dda3dcd80eda5d84f4f4fdd8d89d857439cd42833bf122c80f826c94727c5f9  azure-cosmos-rust-v2.zip
+0911af18f4911ad059d2516a0b8155ac147cabe2a997d181b9e3480bc4fed907  azure-cosmos-rust-v2.tar.gz

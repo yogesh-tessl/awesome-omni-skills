@@ -1,0 +1,2 @@
+8ac8a81f4e3143d91a4c17a1b4012c8c981e16d1f9411aebfcfe12cc07de3b65  schema-markup-v3.zip
+75046856cada0b6b5023aabafff0ab011f555848652196e5073b8f576b157da3  schema-markup-v3.tar.gz

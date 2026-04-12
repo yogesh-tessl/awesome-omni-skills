@@ -1,0 +1,2 @@
+21a0ade96a0787128a8a9c7a94f5e35d9b9d40042fd3a50d0db28a49e1ad8bec  azure-ai-vision-imageanalysis-java.zip
+b33c0a22ff9f2e0ef52300b5295573573a4e4b7f4d6caa388ba41b81d6710f2b  azure-ai-vision-imageanalysis-java.tar.gz

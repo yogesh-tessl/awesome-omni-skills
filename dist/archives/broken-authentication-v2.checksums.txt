@@ -1,0 +1,2 @@
+03896b9d92368ccaf6477ef9315986221b25cc2a49896685f59f30d090893240  broken-authentication-v2.zip
+9b96eb5f5bb8be9f114f3a76af1c934930ad1eebbab89c779841216281c10a65  broken-authentication-v2.tar.gz

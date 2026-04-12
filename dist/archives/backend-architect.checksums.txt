@@ -1,0 +1,2 @@
+852b1cea30deed7b7894d1bcf59c2270d90dbb1b692d8bd482c740f9c9529820  backend-architect.zip
+d77041d81d91efbbc8fd0e6c6337a82a7a2d2bc67bc073fd5cd053489a7dea60  backend-architect.tar.gz

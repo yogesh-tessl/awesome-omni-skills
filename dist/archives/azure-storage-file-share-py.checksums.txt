@@ -1,0 +1,2 @@
+d0569f5ecc5c96a3163f8501b11fae49c22c83b7297811d1d50a41d00647c038  azure-storage-file-share-py.zip
+9a67cfa3740771436c86c0e3ba7ae5a6b9a6ee85413a3e92ab0e729bae466703  azure-storage-file-share-py.tar.gz

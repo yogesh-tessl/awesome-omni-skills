@@ -1,0 +1,2 @@
+f33c13f2b8482f59894599b1ead4c0f9701ddc29ab05a5135d3e845e33535f0b  python-development-python-scaffold.zip
+80229bccd32989b7300f1d25f43bc7e3192d08ee0efe3666a97485995e20b3d4  python-development-python-scaffold.tar.gz

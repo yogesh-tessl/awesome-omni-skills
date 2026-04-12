@@ -1,0 +1,2 @@
+a9a84a127d41a11920269fcb30085c0dea74ccd71ae38ad810d1b0ed1e4bd3ff  azure-identity-py.zip
+600e0726950daddea39c104f51474ea12df401ae384dbedc8511748b22a534b9  azure-identity-py.tar.gz

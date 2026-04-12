@@ -1,0 +1,2 @@
+29843ed772845459821b978dfc61908f05ec314ac084b84bea3ce945fdc702ef  mobile-developer.zip
+7321dba962637e188609ff9856579acc017fa20fc6ac3fa3eb4da386ec3a4e3a  mobile-developer.tar.gz

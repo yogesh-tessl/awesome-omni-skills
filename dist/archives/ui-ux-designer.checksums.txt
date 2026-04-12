@@ -1,0 +1,2 @@
+8080c1a305b07ae82d1e577a1607af9c4768dd6df558a86ad9cafb4da77af5dc  ui-ux-designer.zip
+86e34462266a799bbb292e39f1f0fcd90e7446502b57c0b54e921caaad00cf5d  ui-ux-designer.tar.gz

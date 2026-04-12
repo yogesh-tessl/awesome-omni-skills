@@ -1,0 +1,2 @@
+8862014c4275b850657a8eeb907c3b2bde40bb0663edd9a2f9a9e4d98e755b0c  istio-traffic-management-v2.zip
+03b35432fccdcba6c4c0be16bd7a267562550a23758eea819fe356d43cf255a9  istio-traffic-management-v2.tar.gz

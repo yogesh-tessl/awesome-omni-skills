@@ -1,0 +1,2 @@
+79833c66260d30f03da50f47494a0a0a2fb94fbc6ad9da412a82f2d4bb73fc8e  google-slides-automation.zip
+b6a3c3cf39f7985d7d057ff2dcd6b5f5f7647226da4370bbfe409de84301297d  google-slides-automation.tar.gz

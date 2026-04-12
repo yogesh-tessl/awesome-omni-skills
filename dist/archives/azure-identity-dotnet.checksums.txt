@@ -1,0 +1,2 @@
+a5ab89d791a89904d839ab999581446f554c53b76ca34e286d07c5ed6d5cfa45  azure-identity-dotnet.zip
+d7566812c700a5fc9c630ce59d0b1d4a09438c0399fe8036c27949f6cbf23a5b  azure-identity-dotnet.tar.gz

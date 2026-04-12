@@ -1,0 +1,2 @@
+efe81b0ae0f3f1be9877de38c249031415c15df4f7d54d7fd6c75ca10ebd35bf  docx-official.zip
+9ab41f1f03e02bee94b90d1acd9d0fc01b29fcdd62d80c67e8ab76da5cff69b7  docx-official.tar.gz

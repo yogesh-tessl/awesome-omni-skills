@@ -1,0 +1,2 @@
+ac6f869bb3363ae7be32f5e1889874c5915a9b834c0bd786cce4d04823f02712  frontend-developer-v2.zip
+33ca94a1aee5b4fda83a3df5dd87259997f73a561cf81e4687732eac996c5c92  frontend-developer-v2.tar.gz

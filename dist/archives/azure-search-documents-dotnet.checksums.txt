@@ -1,0 +1,2 @@
+009ee9845cd8d27e82d1f6483c4a4a6ac451e45e6434b1db3c814710c8d1eb41  azure-search-documents-dotnet.zip
+1e06da82dc5ada464b0a2fdaff893d847a4365c8582fe3d619a4e991f657a685  azure-search-documents-dotnet.tar.gz

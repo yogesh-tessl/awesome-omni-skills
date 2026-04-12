@@ -1,0 +1,2 @@
+c0e72c71a81585f21661ba88b6b6ac43935b07d7cfc34471dab64a8af5543343  hig-components-status-v2.zip
+53e11e5d729fd7188ec0696f315d749f90209e1c6ddb3a49b1f1b76a7409c365  hig-components-status-v2.tar.gz

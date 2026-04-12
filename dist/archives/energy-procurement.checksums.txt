@@ -1,0 +1,2 @@
+4f56f2d3b9cad90df23c1b7d3c1d660c3cc4bcee1b3447d9b93df7b4b50a560d  energy-procurement.zip
+6580124719bad97a642c567f1f13f89d9d7f9e4ec01be371ecab5ef212311aaa  energy-procurement.tar.gz

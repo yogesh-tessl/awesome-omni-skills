@@ -1,0 +1,2 @@
+9a2ccbc2394aef3e495afa36b3c285f8c8aa01a6249358ba7c947aab32873d11  fastapi-templates-v2.zip
+b55f8fecd72d8c18eff5164e3e0d45af2c3f025de2c1edc1e75bea4087ddbd82  fastapi-templates-v2.tar.gz

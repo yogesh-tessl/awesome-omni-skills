@@ -1,0 +1,2 @@
+48f803c02fd93d8b3da09b2167de0b624cfd2796c0c6b4f4db5f19c19e789eab  gmail-automation-v2.zip
+c7fe1e3f025b116d6a379a3efeb9d9f69ad94bb2b69a913c39035273df4c09cb  gmail-automation-v2.tar.gz

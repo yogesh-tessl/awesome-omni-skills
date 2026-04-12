@@ -1,0 +1,2 @@
+de1dfe8eed51ba8d66364c7e243389841f1e1bc30f7e039aeaa1f21b2ba5b246  azure-security-keyvault-keys-java-v2.zip
+4a47dd0c6faa0bc3b11b34c8a252cfe976b5e146ecb664970ccfa8d09b5cb796  azure-security-keyvault-keys-java-v2.tar.gz

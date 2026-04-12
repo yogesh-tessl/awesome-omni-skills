@@ -1,0 +1,2 @@
+2cd4c1993bff6ba4bf3bbbbe2b3438b2811e57b493807dfb785e49b7182aba78  make-automation-v2.zip
+67dd9cca4c75f5e8d99b03861fb9dd45e3b02b8d8eadef8d0b264fd15eb46f2b  make-automation-v2.tar.gz

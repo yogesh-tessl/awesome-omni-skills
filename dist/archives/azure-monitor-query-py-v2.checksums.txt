@@ -1,0 +1,2 @@
+8e30ea68bf26fcc180a6ecce6a932285bac4b1c85ba554358cd845eee0f5850a  azure-monitor-query-py-v2.zip
+8ffb240673008f3b840841f02311c9a12e6e4325c5ff072a1f480d06376f37eb  azure-monitor-query-py-v2.tar.gz

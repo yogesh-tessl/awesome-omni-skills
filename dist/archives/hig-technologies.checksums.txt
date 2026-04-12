@@ -1,0 +1,2 @@
+6d9dc4bddb90b2223b71ece81523d08427c89c09a407442281f7a1f416d29d6c  hig-technologies.zip
+812dcf8e4e8d3f28db857f99af6596a5d06943dc8410379461e37be524de013e  hig-technologies.tar.gz

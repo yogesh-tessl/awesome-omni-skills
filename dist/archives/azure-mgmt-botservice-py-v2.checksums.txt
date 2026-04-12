@@ -1,0 +1,2 @@
+4ab81522eb550322b0600d37fd25725d3a9c40ceb832ecd54799af32a847cbec  azure-mgmt-botservice-py-v2.zip
+ba235202b63931adb3bf85d1084c76918301eb79b4d12ea57cbb9833a955df08  azure-mgmt-botservice-py-v2.tar.gz

@@ -1,0 +1,2 @@
+2046cbf90b1ee5b5c8ebcc0ec91a78aadd3e41c9995bf8058563fce227ff3430  seo-aeo-meta-description-generator-v2.zip
+9120a5efd8ce4ba912e7cdcb2d1640edb61c85f7a1f7c4d4f8f4fc6d75eef846  seo-aeo-meta-description-generator-v2.tar.gz

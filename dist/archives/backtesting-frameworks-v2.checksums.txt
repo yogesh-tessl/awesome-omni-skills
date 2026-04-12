@@ -1,0 +1,2 @@
+86068be02f665889be6896e18c2f131f4f4723625de16d92b6158e80d8d826a1  backtesting-frameworks-v2.zip
+67959d04495ad317349ea4d389258972c1b135aebd6e6cd8947a3edb209eff21  backtesting-frameworks-v2.tar.gz

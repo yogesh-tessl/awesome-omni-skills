@@ -1,0 +1,2 @@
+21d8329a8bc30d41bcf0c2d558b34adcccc6648461220731da510ab157728df4  makepad-widgets.zip
+db09aa8b5b02ec5bce0056bca68b64ef9b673542d9080f1e0fd1eafe57820faa  makepad-widgets.tar.gz

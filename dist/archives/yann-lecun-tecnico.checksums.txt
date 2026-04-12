@@ -1,0 +1,2 @@
+f82d75a592a071f468338a98295eef4b79246b6e7e4a968324d9caf319282fee  yann-lecun-tecnico.zip
+fb8bf874726f026433a0b7baf5aa025472ce9ae15da1809c79f3eb3ede012501  yann-lecun-tecnico.tar.gz

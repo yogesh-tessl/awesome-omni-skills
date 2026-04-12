@@ -1,0 +1,2 @@
+0a00b547ddbce4b4018c8a36ecb3b0b48c3fe93c29d53a33d500abb5c49f483a  makepad-splash-v2.zip
+b077a7145cc21760141111c49db949fb9ecbd28657a8ba7c91694c9a7ab88705  makepad-splash-v2.tar.gz

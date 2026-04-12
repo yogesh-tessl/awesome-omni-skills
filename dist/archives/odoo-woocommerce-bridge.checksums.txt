@@ -1,0 +1,2 @@
+1fd8855efa40bb0801b01a044246d7253bf71a575c5036fcc5fe6f16640b7069  odoo-woocommerce-bridge.zip
+bc6bc2f79e089d86ae3116989e6f2f8bd66ee1619ae0d588eb4ff7c1464f8b5a  odoo-woocommerce-bridge.tar.gz

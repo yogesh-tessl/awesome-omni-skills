@@ -1,0 +1,2 @@
+d9a41eaf68afb27ab374bc099bb4dcc82b1a653a4c528769a040deca2ea399d3  react-native-architecture-v3.zip
+6ad1a61d1783e1643e046f39388d1a76d2ba3388d58183c87f361d97f600304d  react-native-architecture-v3.tar.gz

@@ -1,0 +1,2 @@
+40b3ebd139ddaa8bf5ffe26cffcbf40981f5710b86eb8161ac539aa270dc4b68  personal-tool-builder.zip
+060aacaf1f0a672424fa9ae1fa33f3135549a8cbc621b015b3fbd9daf9900fa6  personal-tool-builder.tar.gz

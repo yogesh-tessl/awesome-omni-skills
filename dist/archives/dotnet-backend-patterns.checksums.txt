@@ -1,0 +1,2 @@
+38cc6b1e521146d67eae4d68d28ad170ba8ee83ebc28828c6d5e312068078981  dotnet-backend-patterns.zip
+c0b709d7acf6c6467bcd7c28dea4cd9bbfdc02fc746492550197e6607c6f3fc7  dotnet-backend-patterns.tar.gz

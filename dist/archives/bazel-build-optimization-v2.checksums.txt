@@ -1,0 +1,2 @@
+d8b1b21962c669580a2ecde95501409914cf08674e44c835b4e89219a1453703  bazel-build-optimization-v2.zip
+962d48d1463c72c21c0e05545f3202496c21d6b7171b5efb6fbb40b025b7457d  bazel-build-optimization-v2.tar.gz

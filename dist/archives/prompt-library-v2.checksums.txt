@@ -1,0 +1,2 @@
+a40ed7cfa6e0a10a0ff972601b91131ee81e1ca66d58b962ac0852b40d2fa14b  prompt-library-v2.zip
+ad5f821bb25d3030de0c82ef28afe6b6b99e55db4378058ec8b08b210b195e8a  prompt-library-v2.tar.gz

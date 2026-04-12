@@ -1,0 +1,2 @@
+646ef7a314f9b2e668a052927dd9ea064a576ee411004dd4b09da6d2dcfed914  go-playwright.zip
+cf057b96cf33ed0b1bb7108f2bebbd7deb37caab699701c288f2638ed16353de  go-playwright.tar.gz

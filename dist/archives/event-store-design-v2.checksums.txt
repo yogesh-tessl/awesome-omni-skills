@@ -1,0 +1,2 @@
+97dc5a764b8a2bb2d5403d1287947bd310dbfbb8a09ce0663c3a87273a19d69e  event-store-design-v2.zip
+b861b65009dcdf2500d79be5ec1ff23c6e5be3072716bf7983d23ef6ed3fdc6b  event-store-design-v2.tar.gz

@@ -1,0 +1,2 @@
+7e0601b71eead569910bf70c87521a1000f4ef19ed21bed63f1382dddd6f9d58  terraform-module-library-v2.zip
+bc302d6599bf2b9ca7f75e8029735cc5a534626a865eb21403b24c04389a3bf4  terraform-module-library-v2.tar.gz

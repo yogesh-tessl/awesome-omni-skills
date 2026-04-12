@@ -1,0 +1,2 @@
+7b7dcf8d2258e32e16c36a41781bbcc7468a2cfa6759cb98382a5224c26b772c  render-automation.zip
+1f32d88be2c7b5504e1a1584b5e98d245b70844d17db20a7d7e4c7c3e0a48e22  render-automation.tar.gz

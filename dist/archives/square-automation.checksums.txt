@@ -1,0 +1,2 @@
+0d1b31ee0439ccf7da0f2330bf55d73f952523ee4de08b8d20cc7bcad272d32e  square-automation.zip
+8c508288c6da17c4120113fe67fa5489d3a6d71342acf4b13724ab05c85fd73f  square-automation.tar.gz

@@ -1,0 +1,2 @@
+d3b2c3a67394bc1b445ce1b643f5318406cc963741617d1c6235717cb7492a26  odoo-ecommerce-configurator.zip
+e4f5b82974464f585512bc55581fe9e876349ca501879938f48957df983e2c9f  odoo-ecommerce-configurator.tar.gz

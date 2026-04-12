@@ -1,0 +1,2 @@
+e74529500bfffb5a7b44839484a131b814ad10f80d07eac72a1b401270aeae1c  progressive-web-app-v2.zip
+df573c7dcd08326f68270d4c14aea0edf3eb0215a08ab0781f74654bad3e79c3  progressive-web-app-v2.tar.gz

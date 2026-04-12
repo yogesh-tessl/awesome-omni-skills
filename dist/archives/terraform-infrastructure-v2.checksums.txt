@@ -1,0 +1,2 @@
+a448c70bc33fe83d9e880d5e7c2f695cb4705d7d3bdb3b6f38b27e3dfc15cf29  terraform-infrastructure-v2.zip
+29323e16c1419235facb8084719c5772862ee669801cd9589c27d3825cae9cb5  terraform-infrastructure-v2.tar.gz

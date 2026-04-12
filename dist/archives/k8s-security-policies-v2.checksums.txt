@@ -1,0 +1,2 @@
+d5a15e56e38587bf4193b6ec66a03a5d432ca77d0593dfcf215a4e37eada10da  k8s-security-policies-v2.zip
+e4c03f48bfca0bc465d622e5682e6b10bae1dcf558b309d00bb86e0dd35a9b9e  k8s-security-policies-v2.tar.gz

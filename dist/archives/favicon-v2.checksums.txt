@@ -1,0 +1,2 @@
+76f23e89dcbcc146bc5306f2a398ab43c61b3ccae676f05adeb9340c158cad72  favicon-v2.zip
+3aedb8a4108b929c417cfc2efe357fcca9ccab84d2cd1bf2ba824fde22e20164  favicon-v2.tar.gz

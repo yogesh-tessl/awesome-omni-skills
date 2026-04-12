@@ -1,0 +1,2 @@
+469cac75691b06c8dd348954ab344981bc25d4f502cca28a886212a31e071ebd  obsidian-clipper-template-creator.zip
+f8d3370f97d8d1baa2d2c86d368489dccd8dafcd1451be0641956c13b078ad75  obsidian-clipper-template-creator.tar.gz

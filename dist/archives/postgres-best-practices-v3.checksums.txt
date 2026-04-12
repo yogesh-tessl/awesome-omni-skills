@@ -1,0 +1,2 @@
+b471c4b91f375b821f3936be01d1ff91d225ae30b6d0c0f839a2dc7e48197389  postgres-best-practices-v3.zip
+038bbec7d67cb8c99ef4ef608cf6987bd3ff8880a68278ba134ec90fe162eeb9  postgres-best-practices-v3.tar.gz

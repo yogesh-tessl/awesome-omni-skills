@@ -1,0 +1,2 @@
+59568f807ad7927b1d630c9755caba7b8d5981f6cd75129a9f813936ef16aebe  uncle-bob-craft.zip
+305ab71bd846f17b1e072667a1519cbde451e316fc47e05d6eedb01dd0ca2460  uncle-bob-craft.tar.gz

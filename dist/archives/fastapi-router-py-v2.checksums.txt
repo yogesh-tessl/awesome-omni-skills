@@ -1,0 +1,2 @@
+6a9ec0f1438a0bbe70f1a668e20e908b1e17b8c7797734070860e9c92c542e73  fastapi-router-py-v2.zip
+0b1908f9ef931729b6391bd70a1e8f5725ebfa29a7d965d241ca8b52d69d2a12  fastapi-router-py-v2.tar.gz

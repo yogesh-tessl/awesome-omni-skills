@@ -1,0 +1,2 @@
+d2514df30208dfec64f555b1bb34c2d922f77664b189b780d3b333a02b70b944  seo-aeo-schema-generator-v2.zip
+2435f3502c3079a1d244bf16389f08999e7cf9511e79fa0d9f91e6b391df1787  seo-aeo-schema-generator-v2.tar.gz

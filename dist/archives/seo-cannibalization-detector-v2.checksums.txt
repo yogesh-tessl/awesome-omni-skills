@@ -1,0 +1,2 @@
+a6c69e38771299a994f1064245f63f6bac9aed24f8aed74a60de9487deedba77  seo-cannibalization-detector-v2.zip
+b4f3804dd30d2f2c1e6857d9775dcf21bc84a56f8b510507851e9a82612d2722  seo-cannibalization-detector-v2.tar.gz

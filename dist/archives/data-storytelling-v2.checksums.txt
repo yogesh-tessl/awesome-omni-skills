@@ -1,0 +1,2 @@
+b7e5982b349e664d042bdb71f023b822ead47dc1cdd1276cea50f90cde262b4a  data-storytelling-v2.zip
+19dcc6b91dbb2135f4bd6a345851cefe6dc50b771ac0dc7ec29cdd72d8eb39e1  data-storytelling-v2.tar.gz

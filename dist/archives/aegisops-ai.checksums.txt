@@ -1,0 +1,2 @@
+1af4aca1aa5cd95d998ddaa3528540c29c9c0063e021989d1abcc44c00fcc093  aegisops-ai.zip
+3a298358e6092cd57d4d9a7aeddc69537065de787d55e7fcfe475ba9fc1bbeb2  aegisops-ai.tar.gz

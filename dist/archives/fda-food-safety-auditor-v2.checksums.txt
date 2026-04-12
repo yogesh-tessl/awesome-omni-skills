@@ -1,0 +1,2 @@
+a9ae39240f869dd8cb8f0fa2f163c73190266b2faceeece9925b1ac1ead6cd26  fda-food-safety-auditor-v2.zip
+f02a12478ee3031855a2f921b92fe26026ea32039e9c1c693ba15627237f1522  fda-food-safety-auditor-v2.tar.gz

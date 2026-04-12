@@ -1,0 +1,2 @@
+bc5a527e498599c7fdf888b1c089973dc433d532de99be5087cd8c33d16c08b6  crypto-bd-agent-v2.zip
+d1caa67ebb751fa1c656ea798304df913745d6ffcefc96e58de7173b5ad2357b  crypto-bd-agent-v2.tar.gz

@@ -1,0 +1,2 @@
+ffc4fe957bb6828b1eca18c066b51849bd5c8364db08e9fd7500a7fa8461dfaf  web-security-testing-v2.zip
+241fa9964f18285152475e880aba68feb7ccb3b3524033a711f9e7d9a75583e6  web-security-testing-v2.tar.gz

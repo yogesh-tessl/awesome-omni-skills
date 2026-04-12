@@ -1,0 +1,2 @@
+5a26faa5311d0d07a2a4d6ccab80efafb6277242b5e3fa2a4aefc0ddf313a15f  gitlab-automation.zip
+25b8eba03bb6d9b25e7e2342828d28582b38427f8d0ad4d0f9cad72063252271  gitlab-automation.tar.gz

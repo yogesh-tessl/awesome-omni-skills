@@ -1,0 +1,2 @@
+db4258d2998b2052a27a79b353b031cd6992fd522ba54672553f32f511a65150  memory-safety-patterns-v2.zip
+b9c291b69ff019183a68dd09943befe7b7a05f07338fc7194f1f92125edcad27  memory-safety-patterns-v2.tar.gz

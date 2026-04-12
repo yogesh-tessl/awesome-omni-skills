@@ -1,0 +1,2 @@
+b66f68513ac51d7a544fc909f157d207fe1c1b9d4d1966bcf5c45b1d3f45f9bd  odoo-module-developer-v2.zip
+b1049231c109ae71af100f3c179650d228dd083f57191a12040c63e39a9623e0  odoo-module-developer-v2.tar.gz

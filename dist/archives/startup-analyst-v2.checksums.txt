@@ -1,0 +1,2 @@
+6300cc5adc16a57c187e4869134fa4ceed978c718279763dfbfe23c285c7edd9  startup-analyst-v2.zip
+1932e6b47d3e891dce8b5133c70c82c2628cf652e671c38f9c112c6ac05e523c  startup-analyst-v2.tar.gz

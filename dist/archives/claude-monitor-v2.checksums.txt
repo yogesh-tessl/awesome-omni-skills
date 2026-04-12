@@ -1,0 +1,2 @@
+720a348f28b5ab11153d15ce291b1a6c51ec6fa3b67383a131cb8bda240ade6f  claude-monitor-v2.zip
+a48596c96f583aeaa9ea0090de44415b30040dd2464be0c0c6b9b4ef511cd47e  claude-monitor-v2.tar.gz

@@ -1,0 +1,2 @@
+bf25207bf955d112301573c9b7ccff86a25ea1c9457ecb78bc5f7a33219d2358  makepad-deployment-v2.zip
+bd2f530950485a6ba6286698e1cb92b94acee9d9bc421a6cc7b4c258be23a390  makepad-deployment-v2.tar.gz

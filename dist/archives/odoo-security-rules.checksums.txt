@@ -1,0 +1,2 @@
+66fb41e046d66b895a309f0a59061ef11ab2d0c4d1e59128e33a6f860cdd8550  odoo-security-rules.zip
+c3b7a376e6154083899421818c3043db203bdddbbe869f3897d803f36d12a77a  odoo-security-rules.tar.gz

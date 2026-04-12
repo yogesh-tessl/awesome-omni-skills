@@ -1,0 +1,2 @@
+46f5ab6399b30e1a723265e576c6155749e3518106390d8cb2f2b4b6c1cb5a4d  laravel-security-audit.zip
+c114a0811dfbe5d63f011eaf39ebfad841e4f7b72f1e3aed17ac58efe03a0cd1  laravel-security-audit.tar.gz

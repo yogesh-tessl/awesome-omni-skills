@@ -1,0 +1,2 @@
+f1932aadc0c8ae2ebedd33d51fa60270cf3e4525863115879515af9895ca8323  frontend-slides-v2.zip
+4558aa812a27e5d09ea15d4dde06c37c0cefa484e9220ae5f1319b9d777da0ff  frontend-slides-v2.tar.gz

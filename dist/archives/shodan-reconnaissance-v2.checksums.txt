@@ -1,0 +1,2 @@
+f7a1941ec0db1cd888aab49fe949099b121accdb92a89ceb340d9948dc57b775  shodan-reconnaissance-v2.zip
+f277a3fd52950b7d00d18a7226da7d5932b4243acf170cbe174e72084c172dfb  shodan-reconnaissance-v2.tar.gz

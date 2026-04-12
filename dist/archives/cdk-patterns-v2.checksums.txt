@@ -1,0 +1,2 @@
+7081415f7eab71ebc87611935a84a4fc33cb1df8a17ab09ef0b813f4301e07e0  cdk-patterns-v2.zip
+7c2a0788f8ac9f8448befd125802623a643d8bd285bf38e0e983bce4b5ab884c  cdk-patterns-v2.tar.gz

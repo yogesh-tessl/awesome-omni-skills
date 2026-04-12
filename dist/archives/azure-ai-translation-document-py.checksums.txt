@@ -1,0 +1,2 @@
+b6f986bc2455bd1cda5ea19474e6935969c05a3f48b41e4ce6cdf4ed56ba3f71  azure-ai-translation-document-py.zip
+aceb32e2d226a0985a0e1e0ab84578bb139966c1f2f107638d142de68a824185  azure-ai-translation-document-py.tar.gz

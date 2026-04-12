@@ -1,0 +1,2 @@
+dfae3b7a227ab8389b0aa6e1aac47ddee5d301d3349a08b6a961377108886b7f  azure-identity-java-v2.zip
+ea252503248f6c1be27016655ae25df6b12665ccc721ab29dcc947ea48e0921c  azure-identity-java-v2.tar.gz

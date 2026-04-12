@@ -1,0 +1,2 @@
+d7334be3b657e9b478a21cd8bf11bb1f4b6391fd3dc95b68f8b546087d547c35  temporal-python-testing.zip
+906c7b32e800ea2997fe3cd1bb86e6943538d69ae8b0b680ad235684dbfc24cf  temporal-python-testing.tar.gz

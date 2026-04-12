@@ -1,0 +1,2 @@
+75e3190c0916e716320cb8fcfbe98577c1ae577983f9064a4e7b513cd17e1235  azure-storage-blob-rust-v2.zip
+10d89f5c829c0728b2a2696a2f822cef7f82f6160bc21725aa0930860af61363  azure-storage-blob-rust-v2.tar.gz

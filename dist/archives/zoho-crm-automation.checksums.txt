@@ -1,0 +1,2 @@
+b4815de1523dc34f04e2c870470832320aac27de57210bc60dbf85c0c959ede3  zoho-crm-automation.zip
+db2d06ddad9aeb7f1e793d1d323adb24f754016dbfb0f56bff2a465c3fc579ca  zoho-crm-automation.tar.gz

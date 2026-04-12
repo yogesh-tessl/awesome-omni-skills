@@ -1,0 +1,2 @@
+ba0f17e2e129ad6b30f3f3ea59f3c85e7874ed586ddff10380d7dbae77e653bd  wellally-tech-v2.zip
+3bf65461ff1f0dbde84173f93985e162a2776759e000c4cfebaae9383db84136  wellally-tech-v2.tar.gz

@@ -1,0 +1,2 @@
+20d05c14105a65bf533f5ba4d4e41e7d5d97ec96a5bb4607241ff8eaceb4d86a  error-detective.zip
+675da09a575792b327d448bbfe528ee99a299ba58671cf1b2ee57245f7a7181d  error-detective.tar.gz

@@ -1,0 +1,2 @@
+fc0a04499d06ff3244f12c34d292c0a54833f449916476426b3e39378ee43572  computer-vision-expert.zip
+bcd47c32956939891dfe1cea7fdb9233e857f16abf7c413d34f4b0220ace1d7b  computer-vision-expert.tar.gz

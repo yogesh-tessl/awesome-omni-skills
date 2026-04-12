@@ -1,0 +1,2 @@
+2aa02030e79fb34b822ede5c5d123464fc40ff8de81405a8e0e3d57ea64c731a  security-scanning-security-dependencies-v2.zip
+7925bf8f3128a842e1f36f0c10d2340add1af01c1aeedc340fa9a7a88ac1013f  security-scanning-security-dependencies-v2.tar.gz

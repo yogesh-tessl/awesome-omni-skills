@@ -1,0 +1,2 @@
+f4e0ffb92eaf51e4173a00239e5ed27e4c5556dbae64e70454b31d06e18fca66  amazon-alexa.zip
+3ec30d2aa4fb3b4a84d819a9d7505db8200d201495c045cef6c2e19dc424d6a7  amazon-alexa.tar.gz

@@ -1,0 +1,2 @@
+cc8b80f2cf07e34b05536aa6dbe7fbf4d710de738d07aa96ea6fbe53c2ed2b1f  sveltekit.zip
+09249ec43c9c1519d477b323c17da766734f9699846f6a33d230c3fcb89f641d  sveltekit.tar.gz

@@ -1,0 +1,2 @@
+4a7e4ae297a79534942a68fc8e384ea1108b8de90c37ea0a184dd58a78d63f4e  claude-d3js-skill-v2.zip
+b6dc0f4b608567c6cd933032d9662ed5ed61ef77d55a917a6f155deb9988fadc  claude-d3js-skill-v2.tar.gz

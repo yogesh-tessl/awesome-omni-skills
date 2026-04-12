@@ -1,0 +1,2 @@
+f028021f8546bbbb579d10e8d61eaaefdf72259d0311f5dc70b38389c6778c07  database-design-v2.zip
+2807454764e567e31b48dbed61251d4e8fcdb5ae572866f5acdcc9033c1e0b08  database-design-v2.tar.gz

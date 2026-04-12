@@ -1,0 +1,2 @@
+028af790bd0d40f70a4ea15611197ff17f3b0cc5e3a88141227e7ac7ab488b39  conductor-setup-v2.zip
+e0c8ba37ec7eed83fc8e9257224592ff63b510a60092fdb9efb263cfba5ac455  conductor-setup-v2.tar.gz

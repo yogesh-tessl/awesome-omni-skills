@@ -1,0 +1,2 @@
+13fd8e703ce674dec987ce940941eca3b929dd4969d8a19eaedf76d58dd100a0  i18n-localization-v2.zip
+9d7750d4ccc3b9d4c6aead23cb011f7895f852f04727f503e286944856a4b908  i18n-localization-v2.tar.gz

@@ -1,0 +1,2 @@
+54d57ca97e14878fa769f233923ced62a0fdd42afa0440dcd78f82c669d62182  cost-optimization-v2.zip
+7e287ce6f29d05d72a4c25fb243fe1d625550572f5ea86967e1187db011e8f17  cost-optimization-v2.tar.gz

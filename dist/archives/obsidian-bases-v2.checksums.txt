@@ -1,0 +1,2 @@
+0495e021f82f436e2a66269117b60641bd373fd5e49f3c2dcc0c7a67b6c8fc0a  obsidian-bases-v2.zip
+f0dd0e2fa63a2903d7b4fb7ac58720df111be47b71dbd4dd20793c5580081ad4  obsidian-bases-v2.tar.gz

@@ -1,0 +1,2 @@
+357b02c9ae0cb9446cde6b078d8d09cbbb8661cefa353133ffced1f46cf805a6  frontend-developer.zip
+30a0517a333eccfb28bf96ecc7f7a4169db4336264509cc514b04256fefd78cf  frontend-developer.tar.gz

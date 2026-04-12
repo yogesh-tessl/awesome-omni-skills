@@ -1,0 +1,2 @@
+b1268521ee2f91f932733bb8c9c20c137e134798988e84baaa74f8ae1c690259  logistics-exception-management.zip
+4c86b20472ac90471343ffe8be15245ac7f77cbab9fca7d41e8bc56eb0f5d576  logistics-exception-management.tar.gz

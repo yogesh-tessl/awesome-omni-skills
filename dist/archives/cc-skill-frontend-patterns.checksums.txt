@@ -1,0 +1,2 @@
+b9361679b5b46cbfbb53302e22d709712f79f7098717bfaee0e3e6ae2c8f9f8b  cc-skill-frontend-patterns.zip
+9b74795f1254b2b59026752351a9a02694adc3fef25d2b880d1d31372feff392  cc-skill-frontend-patterns.tar.gz

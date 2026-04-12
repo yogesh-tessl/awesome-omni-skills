@@ -1,0 +1,2 @@
+36f9f3e1649a2219309f0634246b1e60894386add65abc1bfad4e3cb71f34b48  fastapi-pro-v3.zip
+edd7f2de5e4e9553dbf0ac56dd7f70cde86bfa71e8a441917202fc068724a68f  fastapi-pro-v3.tar.gz

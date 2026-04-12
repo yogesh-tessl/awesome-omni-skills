@@ -1,0 +1,2 @@
+538e12e2d63eeb53e6213fe87d275e6cc8a703ab2de9a6c6dc3e918fc9efe18b  defi-protocol-templates.zip
+129db38e710a9ab9e07a464e51490c8258d14cda4c4faf04f20e81f287b621ff  defi-protocol-templates.tar.gz

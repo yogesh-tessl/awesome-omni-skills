@@ -1,0 +1,2 @@
+7520608993a46983be4ffd783b3c73ca393e9c09c87e86c334c3d2126f607260  vercel-deployment-v2.zip
+7247a801da5ca189232c352fde48fc00d2e0b7f0b9b5e4b966d5426ebfc24a08  vercel-deployment-v2.tar.gz

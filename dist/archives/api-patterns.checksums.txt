@@ -1,0 +1,2 @@
+a0eb6c5dcf380d30fcb84a872ceb630910329d1a718e9cd676c166e882d5d6a3  api-patterns.zip
+e6539400a29f37163143571a1ba89e43d984c45be2fce48f370efdb7d7a9ba11  api-patterns.tar.gz

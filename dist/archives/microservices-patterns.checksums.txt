@@ -1,0 +1,2 @@
+dd3274bc64e234c45f1034badc2b3da1f468621ee9d3249a281463cd67c55639  microservices-patterns.zip
+db44c874fcc94a567de3015643005a3bcab40e7ce08fc2a3e90f7e8c3070d019  microservices-patterns.tar.gz

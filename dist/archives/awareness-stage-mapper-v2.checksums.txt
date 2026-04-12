@@ -1,0 +1,2 @@
+37960976e8d9fb9312cf6615abc3c27a34fdca63d2aecf6ee5c0d63b61982dfa  awareness-stage-mapper-v2.zip
+1e1e64f752bd388d42fbf64169ce7f3ecc1e1370886b072c00e8daa2a0e94eb9  awareness-stage-mapper-v2.tar.gz

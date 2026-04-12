@@ -1,0 +1,2 @@
+fdf5981c898760b24e2c6c6463f0305d2c3f52807a39ce6672407c7d1db5d1dd  azure-ai-voicelive-py.zip
+936892f532cf7b4c7d15c43acc7a6a31b8dd365e8ad1b5d068b613c3820c5855  azure-ai-voicelive-py.tar.gz

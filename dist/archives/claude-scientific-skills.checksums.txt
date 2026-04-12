@@ -1,0 +1,2 @@
+6a839c9cc67e5ec8523938b46fb93d56b57203df32ca2e77a73587af0891a151  claude-scientific-skills.zip
+5da2ab7592c34a418a704a91c35a4a149618ba7c2cf494281b55954bb59cf224  claude-scientific-skills.tar.gz

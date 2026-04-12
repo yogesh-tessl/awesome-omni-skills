@@ -1,0 +1,2 @@
+e9ce49e109cfb18ddba548567221998adffff7f6b39382fdfc852ac72e10ef3c  azure-resource-manager-redis-dotnet-v2.zip
+7d1222120234aa290875264c95ea32a84a362ee200982096111c19ce574db098  azure-resource-manager-redis-dotnet-v2.tar.gz

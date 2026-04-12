@@ -1,0 +1,2 @@
+00abe61da13dc0c03b87e8d648622266e71da912c3b4996b569510e3198c5015  ddd-strategic-design-v3.zip
+61bda4344ef36d5ef1330c7b6720dda451fbb598ab917acbafc256f8f509e09f  ddd-strategic-design-v3.tar.gz

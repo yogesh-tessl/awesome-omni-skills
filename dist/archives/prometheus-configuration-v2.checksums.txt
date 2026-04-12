@@ -1,0 +1,2 @@
+909585048d8ffeb93875b0fee9050bb8f656c76547e8d5eacea4bd2d47b02529  prometheus-configuration-v2.zip
+5843062ccb4d0b247aa5b1e1655ef5caa50ea25ddbe001b4694bcf51e43e31de  prometheus-configuration-v2.tar.gz

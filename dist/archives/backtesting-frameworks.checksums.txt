@@ -1,0 +1,2 @@
+11ee4594877375186a3db8fddde4b4a004027dc6fa6fa911e2376b47568127f7  backtesting-frameworks.zip
+81739e00d854488b70b56379fdbff850db2a36e445b973e803ee351e79126d01  backtesting-frameworks.tar.gz

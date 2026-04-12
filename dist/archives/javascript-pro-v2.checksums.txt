@@ -1,0 +1,2 @@
+66b24d82bf71af42eb9e8ea967aea55e7e711493db9262a4557ab5b5e9c9825f  javascript-pro-v2.zip
+b5003731fdc21a51dcc1f03704850c188d41a3dc0d22e396850bde8c48cb2a66  javascript-pro-v2.tar.gz

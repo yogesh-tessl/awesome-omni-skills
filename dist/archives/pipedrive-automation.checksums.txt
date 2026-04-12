@@ -1,0 +1,2 @@
+d7742d0ea28f88f1d8db3748ff8ec0df6be2c39670e2745be99faff7124eb12b  pipedrive-automation.zip
+b9b044bc22ce3fc3020da783c6f74450434f99f9cbd58ea957bd49d5e93f3df6  pipedrive-automation.tar.gz

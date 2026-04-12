@@ -1,0 +1,2 @@
+7e77b2cf48308af4ad25b214f6bb1056867f94b73e84ac718d2796f9c2f51747  rust-async-patterns-v2.zip
+33bd2be78ab490765eecc68d501f85dc8c02ac0add877d80cbf539b0b501c8a9  rust-async-patterns-v2.tar.gz

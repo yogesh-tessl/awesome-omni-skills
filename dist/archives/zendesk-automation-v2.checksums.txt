@@ -1,0 +1,2 @@
+19f2564073565dc348c04d844e615f66d0a19af20ea500631ea2a86743f704e9  zendesk-automation-v2.zip
+9ab94f6486f9491a329a1add0b7aa2bf670b13f5ad6d2b8ea5adbb07b2ffefe2  zendesk-automation-v2.tar.gz

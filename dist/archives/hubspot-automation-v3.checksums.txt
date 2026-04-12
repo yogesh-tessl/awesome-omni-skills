@@ -1,0 +1,2 @@
+6b315fbfbdc9f59e0dc312a1f44d986b4b666ce04e3044ceab4147e4e4a72a9f  hubspot-automation-v3.zip
+499357797f09c726d759837bd066e4099f91961d96c38ec8a6401dcc4f5d73a7  hubspot-automation-v3.tar.gz

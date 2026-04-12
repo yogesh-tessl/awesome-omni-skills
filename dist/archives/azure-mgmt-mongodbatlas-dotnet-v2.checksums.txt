@@ -1,0 +1,2 @@
+d0defb5543230813872725c8e101a516452f357bee1014f52e21a4289ba5df70  azure-mgmt-mongodbatlas-dotnet-v2.zip
+ed167a5fd0ecd566900e72269984c762fff3f3aa7793b9a42970ebf219684dd5  azure-mgmt-mongodbatlas-dotnet-v2.tar.gz

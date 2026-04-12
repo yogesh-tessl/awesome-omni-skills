@@ -1,0 +1,2 @@
+856cf61d1025900fd02876757fbf9fcbbefe0a1cc248051bfe901e8d2d19dabd  posix-shell-pro.zip
+d7eba02596b566124d1c7d6ec9f9e2c6717a0366604a916cd687cef1bf7f3624  posix-shell-pro.tar.gz

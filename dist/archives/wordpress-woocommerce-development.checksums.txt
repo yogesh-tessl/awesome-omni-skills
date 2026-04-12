@@ -1,0 +1,2 @@
+ddd16fc2b7d3571882ceba86ece7f29fbd94bcd6f84db325625d26396a376fe9  wordpress-woocommerce-development.zip
+b5bf6aed7a2c0326855925463cb25e0c57c531df8fdb8839008b9cf5e8777ff3  wordpress-woocommerce-development.tar.gz

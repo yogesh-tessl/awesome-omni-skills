@@ -1,0 +1,2 @@
+ff2c2d699b9fffcb59deb336d7fdc8ebf35359e46edbfdc6aed8e18a80643f24  claude-win11-speckit-update-skill.zip
+fe935dcc877068ecb0a182bec6bf82da3fbea5e645c4cdd7b087942432aa3962  claude-win11-speckit-update-skill.tar.gz

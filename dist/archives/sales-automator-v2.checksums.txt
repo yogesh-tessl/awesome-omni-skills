@@ -1,0 +1,2 @@
+f416059cb04dbcc8b54c01b2eb2cf893aca7a3013a30ddb268826d6a84e71395  sales-automator-v2.zip
+cba54a94e393d63a536d6edc388bafddd671eb59de38654498cff3f22ca18e7b  sales-automator-v2.tar.gz

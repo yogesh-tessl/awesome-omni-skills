@@ -1,0 +1,2 @@
+d12d9eb11ad2059d2a628d308c333e76945139b7234e1f2b149fb5492d5c6343  environment-setup-guide.zip
+86c3ed0f830fe77e84fe86caa3e110210ad65127bb93194abe29a088b424353c  environment-setup-guide.tar.gz

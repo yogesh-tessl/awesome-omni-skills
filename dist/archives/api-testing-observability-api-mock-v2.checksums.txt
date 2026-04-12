@@ -1,0 +1,2 @@
+c426d99c7825ab424757ccacb02a01be781bd48e7e066a564be9f473210260e3  api-testing-observability-api-mock-v2.zip
+ab96e1e7a118c45137a07c4803711a0a5c6771a71fd51f4f2683c380359b895c  api-testing-observability-api-mock-v2.tar.gz

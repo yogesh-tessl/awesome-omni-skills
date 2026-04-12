@@ -1,0 +1,2 @@
+a7fefa8243c6d8692f08a546a6a4256b65f60d359ccddb063c7291a07daee27c  agent-memory-mcp-v2.zip
+fc0703c3dbed311c517b969afeb7f77897103f1e66b21f303e512624bc26edba  agent-memory-mcp-v2.tar.gz

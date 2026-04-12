@@ -1,0 +1,2 @@
+70052e5b54f40540cf636bfd72d5ff5842e389c122e6cc71c8a40c50eaf181d3  incident-responder-v3.zip
+becacc120578677cbb398eba1e11c2b31188d4ec34d823080d18eaafc8df10fd  incident-responder-v3.tar.gz

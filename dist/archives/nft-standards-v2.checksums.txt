@@ -1,0 +1,2 @@
+9779b65361bb4a6879cc2a238e1e50291c71da30e28f5a184fc580ead6cf21c9  nft-standards-v2.zip
+8e474cadf0d7678122cb82ac145ac02c11fabaaf3f394f7072e6389b7b934195  nft-standards-v2.tar.gz

@@ -1,0 +1,2 @@
+0cf68ca2ea46504c98e3822684e7b077eb17c69347dc8b4d66edf035cd9dfbb9  azure-web-pubsub-ts-v2.zip
+8b60d39109431460b4c0fa2fef36e450c198b48b5205685fab7fcc968abefdb0  azure-web-pubsub-ts-v2.tar.gz

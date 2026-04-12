@@ -1,0 +1,2 @@
+5912912e46c27b418f49c1cd06bb39cf93ed28db455887df1efa0909fca097b5  python-pro-v2.zip
+9d790c2a55b931a9bd45c9c8f646b6a41acd205ab76d9654cf513830e3e5cdf6  python-pro-v2.tar.gz

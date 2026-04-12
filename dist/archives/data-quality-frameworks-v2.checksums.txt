@@ -1,0 +1,2 @@
+c9d0968357d50527fceabcd3236d52af6d268d1f034f7449cbb5dd152b2d23db  data-quality-frameworks-v2.zip
+c1776f904586c9fb7f66621d024f93c3aa0dd5a8ffe6201967d273f677b2531b  data-quality-frameworks-v2.tar.gz

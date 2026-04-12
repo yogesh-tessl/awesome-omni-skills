@@ -1,0 +1,2 @@
+722c235aea6a14166b04adc2b18e79ea902b7efd432e5ff2d6f2f90a2d538e60  loss-aversion-designer.zip
+6368613013c27bc5edfc43b189f371a706730d47af992c79144c09b8e244c6c9  loss-aversion-designer.tar.gz

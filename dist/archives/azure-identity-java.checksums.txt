@@ -1,0 +1,2 @@
+1dda90373ae34645178ea56e3d0fb275f75b5cfcca5e5cba4ffada48ffd18fc0  azure-identity-java.zip
+b87f00f6b76734c5bed051d19cb8dfef7556d28aa7ff50bb0ccf410314e9d081  azure-identity-java.tar.gz

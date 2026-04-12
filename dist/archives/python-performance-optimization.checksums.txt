@@ -1,0 +1,2 @@
+aa01001dbb94e324ebae9df9a881d3b29187e6cd34355b0f1d29a5ec88def700  python-performance-optimization.zip
+95a060fc8ec3d497227ff9e9714a42eb8c45dee3c5be78e8df323ced55b8ce7d  python-performance-optimization.tar.gz

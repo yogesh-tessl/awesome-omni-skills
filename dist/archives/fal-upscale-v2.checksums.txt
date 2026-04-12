@@ -1,0 +1,2 @@
+dfe11e0afdd2e83abcc3f22a4a26d1bc3fddd83e7ab33a62768ef0272ad3594c  fal-upscale-v2.zip
+43c175d41595d77207e2a6493253ec9b1064ec30a6db268cdd301d59a0889330  fal-upscale-v2.tar.gz

@@ -1,0 +1,2 @@
+b654f96420c1f1070377e9c2ecf95319a44681162ee2938d2864c6a4df7b957c  app-store-changelog-v2.zip
+e1efb328c9a77a731ec82151fc4dd73b9977abac69510097da8034b9e9408ded  app-store-changelog-v2.tar.gz

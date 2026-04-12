@@ -1,0 +1,2 @@
+f7714993b2af5d53386fd5f72302809674612175e5d322712cdecc7e965bfd75  azure-identity-rust-v2.zip
+ee8b458e3b11ecf0e6163169559a88190f8bd3b075d0fc25f0e242d96b3c85a2  azure-identity-rust-v2.tar.gz

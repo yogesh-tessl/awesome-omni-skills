@@ -1,0 +1,2 @@
+13b485bba44948c764f62d0865034f5c6101e618ba63bffaaf9ac6367a4c2678  cold-email-v2.zip
+60a0c39459f3c574c9781d51cbc43d64fe95abab35dd4ef281c6f53a47fbf7cc  cold-email-v2.tar.gz

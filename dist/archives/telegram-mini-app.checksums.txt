@@ -1,0 +1,2 @@
+5986d60de3cfcb940cb6315d0cca75dbbb651147ecb7078c386590cc4cb1667d  telegram-mini-app.zip
+63d639a4490d75a08c472a25db58d3155bd8b0edcb01779bbbc2161d50ce1ee1  telegram-mini-app.tar.gz

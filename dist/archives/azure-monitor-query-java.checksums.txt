@@ -1,0 +1,2 @@
+3823726d0c9945c5a293e1a61e4ea2c7778f3cbe363a668360757fedb487dc21  azure-monitor-query-java.zip
+28f3f7fbaee409101e6e5d39bfede73a7da056ab61fe1ce5a20bdea912655638  azure-monitor-query-java.tar.gz

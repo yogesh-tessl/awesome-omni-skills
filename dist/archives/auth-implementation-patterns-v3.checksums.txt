@@ -1,0 +1,2 @@
+b64570577103f60cf40900c4cddea07863eba34fccd0b171c59d297693f29e56  auth-implementation-patterns-v3.zip
+b686922c70cc596c9d00232f607a4eb0a821c80f6712de50a549b3f13714113d  auth-implementation-patterns-v3.tar.gz

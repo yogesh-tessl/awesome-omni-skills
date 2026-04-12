@@ -1,0 +1,2 @@
+6aadfcc32a8494a5c93d48fb2321819625fa257e4872aee9531b1e8773099b0a  azure-search-documents-ts-v2.zip
+d5056c0d2ccb05ccdbf000c564583202609aa9405d0452ddd6d9392971743223  azure-search-documents-ts-v2.tar.gz

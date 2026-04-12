@@ -1,0 +1,2 @@
+bb1c06f856aecf5b410c267dea471f90e2abaa9bf306c353883620d717a706e8  makepad-shaders-v3.zip
+361a470f0a31d4387d066c2ade2e33f900ed4b1e707b3e1d2b8a7b89db0bc3a2  makepad-shaders-v3.tar.gz

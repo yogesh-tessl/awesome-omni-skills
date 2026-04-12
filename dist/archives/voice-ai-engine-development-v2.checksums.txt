@@ -1,0 +1,2 @@
+80f55e873f424b6215fb45905fb986c824182fcf1ac8f0a2a65ff4cbeda12e07  voice-ai-engine-development-v2.zip
+20d5cd0d89a7c92fc0cf0ed436bcc94a74f59fd91f216ac0f1fac4b0001e67e1  voice-ai-engine-development-v2.tar.gz

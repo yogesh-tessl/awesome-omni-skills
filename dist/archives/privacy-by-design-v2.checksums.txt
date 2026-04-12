@@ -1,0 +1,2 @@
+a650b3c907caafbafa7e944760935264235860551fa2abc6f25a49fbd25e35c7  privacy-by-design-v2.zip
+86d3b768912430b8577dd1d92845ffcef998ba2748876c78660c4e0ae2bc815e  privacy-by-design-v2.tar.gz

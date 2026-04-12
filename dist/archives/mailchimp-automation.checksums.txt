@@ -1,0 +1,2 @@
+29fc4b732bd09e025695958bd70375975cc90dd07befaff11116e30d5ff5d10f  mailchimp-automation.zip
+78dbbc192cc1ae97cd9e4d2e9869d4ced168e7e00667720ffcc7238f6d2fdc83  mailchimp-automation.tar.gz

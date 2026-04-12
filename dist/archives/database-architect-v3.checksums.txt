@@ -1,0 +1,2 @@
+2f6057473a8d884436f146b554e834a2a2fe3c4b22b4a1a6054e2b2378b534af  database-architect-v3.zip
+0658058c406e8beb5c6e2071106db84392f2cab89d383c0b1d1811ac82f058ae  database-architect-v3.tar.gz

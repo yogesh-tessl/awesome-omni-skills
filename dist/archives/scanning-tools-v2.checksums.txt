@@ -1,0 +1,2 @@
+adf7012c53ac1a2cb4f89523dc2c2a1b37ee81455d6842169f6be8f603b8f9d9  scanning-tools-v2.zip
+75f5a3fb730faf0474711df66af375b4441fb3aa59858dac4ec231ca734b98f6  scanning-tools-v2.tar.gz

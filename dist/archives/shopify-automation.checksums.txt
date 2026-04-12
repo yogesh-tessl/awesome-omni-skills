@@ -1,0 +1,2 @@
+f22387f45e6a453052969fee6e68da589c3d1ed47cf8bb140c5854c4f1e53b3b  shopify-automation.zip
+9a39a5be17c5710efca79c4dba1c668cd9c22a9ad94402c387f0102cc8fc7821  shopify-automation.tar.gz

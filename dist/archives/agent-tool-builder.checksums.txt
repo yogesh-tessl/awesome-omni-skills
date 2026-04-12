@@ -1,0 +1,2 @@
+37cced30e1cb858ea3c3361adf87f7aae3cbf4659ef0c9ad1307696a78634d08  agent-tool-builder.zip
+652a74acf20fb2c384202835ab101eee9ba68f06de40408e2e401d143df99f90  agent-tool-builder.tar.gz

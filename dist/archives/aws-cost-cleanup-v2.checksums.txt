@@ -1,0 +1,2 @@
+2aaebbcfad2caf0f8e2436fe845a384e257232284294757e79ef5410fe39b974  aws-cost-cleanup-v2.zip
+9ad21105667dadddba795cececd954b3306cfb808720da7f58e0fc81c064fbc9  aws-cost-cleanup-v2.tar.gz

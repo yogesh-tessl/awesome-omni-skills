@@ -1,0 +1,2 @@
+aa49e7b8e7acf6cfb3fd56ea92740ac0a07f78a94d29b616fd0cf7c73eef1c58  sam-altman.zip
+44a0f06c9b9750ac30ac351b09701f664b9a00e3b64f2cba4e9e5808c243da55  sam-altman.tar.gz

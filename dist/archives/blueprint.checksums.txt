@@ -1,0 +1,2 @@
+c37ab510dad881bc8bd0d12db8aadbe8d2288a982191bea327b05d2503581c15  blueprint.zip
+fe555b752d8083858efd3ae7aa0b4150eac5ff5995bb5ff401a964d88a88aec9  blueprint.tar.gz

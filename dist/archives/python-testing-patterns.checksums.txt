@@ -1,0 +1,2 @@
+5c854fc63dccb6ad42df052afb1d9a5923955a03e33aa299829f1e94871b5cf0  python-testing-patterns.zip
+e77788f1da245eaea15915c57d28ba7acc2e1445e327036ff478b442610126f9  python-testing-patterns.tar.gz

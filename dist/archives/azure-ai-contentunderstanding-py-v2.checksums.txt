@@ -1,0 +1,2 @@
+7847c9fe353a4ae2d3f270734bd7b8039795cf2f71b822bc5ea43c1e85a79f50  azure-ai-contentunderstanding-py-v2.zip
+25316c1f2b44587eba82d0def5d38fea9d4e1bed974248d1847eb7fbb92e9dbb  azure-ai-contentunderstanding-py-v2.tar.gz

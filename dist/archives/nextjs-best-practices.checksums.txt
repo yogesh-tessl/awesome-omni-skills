@@ -1,0 +1,2 @@
+ccbc90dd46118af879ac20b87aceeaa746c6a3202420d916120475941ab85fc5  nextjs-best-practices.zip
+e6568f6e9fa9f9a66845a45e39787000198c82869e73abf785f575ef43ec3b32  nextjs-best-practices.tar.gz

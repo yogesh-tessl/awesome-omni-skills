@@ -1,0 +1,2 @@
+e1bd2bd6ea79819d6e02f954b0b1ef812daec71317fc1baa31461bb2e97a25bd  app-store-optimization-v4.zip
+f27d0803f97a9767526ac11aad128defe7841c2aa5a036999ee088cfd580a0ac  app-store-optimization-v4.tar.gz

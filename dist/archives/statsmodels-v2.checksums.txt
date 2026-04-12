@@ -1,0 +1,2 @@
+d5d4f294bf380fd3554a9c5f17a3ad350d3cfcb9cc6ed9a5ac57ad9e32af0771  statsmodels-v2.zip
+25e56f53071b15c4f98e6ea4ef8bddee92c46bdf6e5df8fff95ee9b6440ca7ab  statsmodels-v2.tar.gz

@@ -1,0 +1,2 @@
+39d11abdde8129697daef2d8790fcf2ed48fcb745d31c16aef663c361fd82332  api-design-principles.zip
+e6f1672e9ebfa386d79e92b3237bd590138022cd92eac89afc5715914eb93112  api-design-principles.tar.gz

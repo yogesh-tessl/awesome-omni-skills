@@ -1,0 +1,2 @@
+1ca91ee7e9874bf37ecfe4d19ff077d4e2da21e7096901369027090fcbb6b488  data-scientist-v2.zip
+90f6b08b117b70a369370efa1f893a9865d2d2a96da5d89ec753db3dd5c92bc5  data-scientist-v2.tar.gz

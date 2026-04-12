@@ -1,0 +1,2 @@
+afd80059acf58b067bb77fee580dab0a3d4daa2ff25e25846f1c5fc161cb3ee1  seek-and-analyze-video-v2.zip
+b0b528bc1286f6d56089c9f585d85b5b2a9306a7545e1679b4e84c3f0f71a552  seek-and-analyze-video-v2.tar.gz

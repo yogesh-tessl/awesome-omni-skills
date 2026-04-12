@@ -1,0 +1,2 @@
+06208af9285abfe5963ec9df84640eaec9021436bff85a7f6a89ecb03bd05ccb  brevo-automation.zip
+0f206263fb842c8871b2ccd14e6ed548a2f48dbfafe566f5394c6609e1429494  brevo-automation.tar.gz

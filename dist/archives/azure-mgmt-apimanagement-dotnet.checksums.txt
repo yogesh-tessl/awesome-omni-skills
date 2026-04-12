@@ -1,0 +1,2 @@
+20967bf1a35eea5fabf497c390a60fdca1bf9332f4ce72f03627a986b58e1824  azure-mgmt-apimanagement-dotnet.zip
+bad3ab09ba05f647e50405ca8fd4cc9e55141ffe98550864006fe4f1d8168a38  azure-mgmt-apimanagement-dotnet.tar.gz

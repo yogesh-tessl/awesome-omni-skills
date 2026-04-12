@@ -1,0 +1,2 @@
+ffdc3c8d0e56eeab12f75d98f36bb6e9ee34e697487a1c11e629bfc2b16093e3  database-admin.zip
+1e7449e442b680a8755a56da505dcf6a79e28bb4e4fd85568af9f65293232e48  database-admin.tar.gz

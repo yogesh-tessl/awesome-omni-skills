@@ -1,0 +1,2 @@
+0650fcfdbd0815b250b2fe142a520cd3e049014fbe6cfdadf2d041b71578dbbb  skill-rails-upgrade-v2.zip
+aafc27be7291e4834194205e7910c93806ca2041e996907e338dea6eadb03f49  skill-rails-upgrade-v2.tar.gz

@@ -1,0 +1,2 @@
+1d575bfe6250bb9ca16a53904f1a97c6c78fdc1f0e22af8551b8eb66421edf8c  security-requirement-extraction.zip
+59f45373ffa68a75748b001373c0f1637a241840104187baf3c7d606f9f98de9  security-requirement-extraction.tar.gz

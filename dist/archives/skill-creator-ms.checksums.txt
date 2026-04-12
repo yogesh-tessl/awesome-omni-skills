@@ -1,0 +1,2 @@
+4b51aaed35b26778dca4dcfdb71ba8b172fab9acbf1a00c3e2e2817e6d85937f  skill-creator-ms.zip
+983c3f9fb9222f3cba3aa3db934de31b1ffc826fa6dac7de40bb1b838f01935f  skill-creator-ms.tar.gz

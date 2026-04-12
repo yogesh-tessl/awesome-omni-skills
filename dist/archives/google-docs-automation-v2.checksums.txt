@@ -1,0 +1,2 @@
+7fe6942d6a389b3b26cd8cd2ebd148b8b3f0d6ddc476735f59938ae0d47b6a58  google-docs-automation-v2.zip
+1a00da4b61f3a5a6e5809572e4ed6bff33cc7a0ab4dcbc2a1b988b93e05d9dcc  google-docs-automation-v2.tar.gz

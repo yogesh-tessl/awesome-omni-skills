@@ -1,0 +1,2 @@
+a64f8ef69c08556e0f21dc09f5b0199e0c9fa0b4da8ccd37f31aa9dbb6755ebf  cc-skill-clickhouse-io.zip
+6271b9d9a0bd68f5c1667a6b6fa2c2b12b118a99dd2a6536186a5a17f5a7d5ed  cc-skill-clickhouse-io.tar.gz

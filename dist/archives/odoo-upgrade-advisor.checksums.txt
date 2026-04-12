@@ -1,0 +1,2 @@
+918e6d1a2537e0e9add14704677b63ab27770c7f9b43fb2e6db706c470296b6f  odoo-upgrade-advisor.zip
+e3cdabbc456a4c998184d094601fff1c408c18e4e36ae657518d6e8f6884b81a  odoo-upgrade-advisor.tar.gz

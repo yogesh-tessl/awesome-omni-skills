@@ -1,0 +1,2 @@
+bea8bd2eef5733ed7eaeac383fcfe4d7ead732b18ffa16cceadb37399c30a76a  multi-platform-apps-multi-platform-v2.zip
+986c82e1ae9c4923aad197e087b24b59186a6e6949996be9dd3e15520bef72f6  multi-platform-apps-multi-platform-v2.tar.gz

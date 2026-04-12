@@ -1,0 +1,2 @@
+2ecd51a02e30b16bf3a4c50b3a5e059a7959368ca9981e3f0c4567c4ac98afd7  react-nextjs-development-v2.zip
+b63a63eb3f3108a94d6c05c61796d06003f460d301735d942838a65afdbba3bd  react-nextjs-development-v2.tar.gz

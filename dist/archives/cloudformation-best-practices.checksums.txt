@@ -1,0 +1,2 @@
+75887a62a44bd1f2bb2d01ccd27fbd20abb0a0053e1b5abfdeba268c5d458b90  cloudformation-best-practices.zip
+9f554779fe6c5a1ccbd6e5edc04e82822326d3af7248d18331589dfeb99d8b61  cloudformation-best-practices.tar.gz

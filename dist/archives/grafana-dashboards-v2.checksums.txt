@@ -1,0 +1,2 @@
+668ba5dcb85ff841a495d3dd1490b50ae217320ab69eeb8c87d9d32a6e973bee  grafana-dashboards-v2.zip
+88b275a079c0329467cf22cfc8a366acbceee781a147dff70a21a9ff1edd11d8  grafana-dashboards-v2.tar.gz

@@ -1,0 +1,2 @@
+135faeb65d3b674ae5bf049cb2cbfe72099b3bd073ca0facd8cca3320091892c  software-architecture.zip
+2a06546856e4c2db6dc52c8cad44023c18527f700dec63bf52d1b68fa6d04678  software-architecture.tar.gz

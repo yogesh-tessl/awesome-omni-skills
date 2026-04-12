@@ -1,0 +1,2 @@
+e37ed40ad40563f6a05d7a4ad524be7e380e9d2897fb3fdc39944e005a9cfb1c  game-design-v3.zip
+c9c273bdd525e120d0fd058014c5aa479ec485005cef0a2adf7ec074e06ce097  game-design-v3.tar.gz

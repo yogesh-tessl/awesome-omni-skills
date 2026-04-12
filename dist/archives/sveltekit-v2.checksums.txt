@@ -1,0 +1,2 @@
+f2d6d28721ced242ed7106ef571f186e6e12bc90d7edc1898010158a8fb851c2  sveltekit-v2.zip
+b3c1b56d33926f61b3927f160be4abf4efbd7cde043972aad81c4601ddfd6b22  sveltekit-v2.tar.gz

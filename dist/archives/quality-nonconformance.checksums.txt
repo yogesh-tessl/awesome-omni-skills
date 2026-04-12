@@ -1,0 +1,2 @@
+6968a6f7405eadae295a2df04855114c7bcdbffa4ddc322475d9d8770bc0e531  quality-nonconformance.zip
+c5e220d0712203f815845579df478afbb6dd551e5ac1b776f8f0bdcf033d1513  quality-nonconformance.tar.gz

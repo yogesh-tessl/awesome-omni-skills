@@ -1,0 +1,2 @@
+44bd058d6226ccef4cc47aee0e45dada834d6137e9b26041bc7e49d28da0d62a  azure-identity-ts.zip
+09d7ae13d4147822e453d49ff1dffb734ece404d71f32d1269debb90b1462f5e  azure-identity-ts.tar.gz

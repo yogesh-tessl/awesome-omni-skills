@@ -1,0 +1,2 @@
+fede419acbf1ae834ee01832496a4d6e849718591bcd6f31807f5c5c3fbff7a4  odoo-orm-expert.zip
+2ab41173aab8164295cd466e74904a230e868fea03a69a40566f00faf3a117dd  odoo-orm-expert.tar.gz

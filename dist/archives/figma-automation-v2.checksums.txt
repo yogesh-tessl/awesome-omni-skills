@@ -1,0 +1,2 @@
+d4dec715c973cf19c88c8f92041bc9de0ebb5e397402f7fe6f8ec04c07114f7a  figma-automation-v2.zip
+35396cd852dd09d40db22b6dc3ca4d6394d5316e9edf002a644504909bd6e199  figma-automation-v2.tar.gz

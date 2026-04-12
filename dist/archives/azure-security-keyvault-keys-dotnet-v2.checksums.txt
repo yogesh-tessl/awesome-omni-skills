@@ -1,0 +1,2 @@
+331c21cff5311365340bd69f394c457d02d32189c82675565eb1e68228211bcc  azure-security-keyvault-keys-dotnet-v2.zip
+b52058e1f764c7da186dd3a1ceef01a35628df67b12b4497484d9164f0a74515  azure-security-keyvault-keys-dotnet-v2.tar.gz

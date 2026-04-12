@@ -1,0 +1,2 @@
+5784b8e5e1882018c69e50f76e6e5589c10763b4d931ec5b1f6c7c20ab6b32d7  hig-foundations.zip
+e736d724cb5c62a017f6a17351d27545a7a6a3d9edbcb1003acce70bb1d875b2  hig-foundations.tar.gz

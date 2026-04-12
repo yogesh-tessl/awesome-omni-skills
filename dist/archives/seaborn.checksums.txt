@@ -1,0 +1,2 @@
+5059daa8ae3e9cdfe91ad6247c65e99dd1bff6595cbd47a0e8ad14acb37093b2  seaborn.zip
+9e3b592cc41304ce0ba8617e1c69c7ca6e9d16c3099af341df0cebfb878bc257  seaborn.tar.gz

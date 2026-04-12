@@ -1,0 +1,2 @@
+fd933998474f771f0765a5e5b0daf25ca5ec30ecbf2bda65d5bc03dd11c74021  azure-resource-manager-playwright-dotnet.zip
+1f5ebee3870433cb37c0a3bedb3506018a7e5496eaa6e174be711f73562fb45e  azure-resource-manager-playwright-dotnet.tar.gz

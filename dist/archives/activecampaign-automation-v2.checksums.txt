@@ -1,0 +1,2 @@
+e87b3a6a31f8c38fd9e9d3fc8db8e74af435263bc5559085b75a1a0d9c8228e0  activecampaign-automation-v2.zip
+0b5ac7b394ac5c00ca5a722fe0f62894ac2ce39984c2a7240ca21bcb1ffe50f7  activecampaign-automation-v2.tar.gz

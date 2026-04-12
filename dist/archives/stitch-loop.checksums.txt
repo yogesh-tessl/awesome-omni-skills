@@ -1,0 +1,2 @@
+073ab56747f849b8eb105f4c904db0d9ba3a6fedb4845ddfae4238562502e94c  stitch-loop.zip
+d034eb21e034b885bf0c6cff922e9034dd5d2c8648c0b6fc0f5d267181a9aacc  stitch-loop.tar.gz

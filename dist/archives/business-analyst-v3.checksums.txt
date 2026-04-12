@@ -1,0 +1,2 @@
+cafa91562e380d65e4c8e0a3abecd2598f1158fe338ef423c8c9cc9b334c6c67  business-analyst-v3.zip
+e0d0da072c2ba8136b8b4fbeec6b1512b5e7c72608083abefe27b4671804b2b8  business-analyst-v3.tar.gz

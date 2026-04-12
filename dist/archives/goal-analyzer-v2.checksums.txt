@@ -1,0 +1,2 @@
+40ef045b52a8973ea70e4ebbabf1abfafe89f496cd0abfe78c14baa831ebddf8  goal-analyzer-v2.zip
+72921e00bac52e559360d016239b76f5524ad01d6c154170f5bae93b2f6f43f2  goal-analyzer-v2.tar.gz

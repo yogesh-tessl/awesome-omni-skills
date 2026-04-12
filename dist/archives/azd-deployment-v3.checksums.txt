@@ -1,0 +1,2 @@
+1ef42db73a3ef4da9ca4ff8359a778b617fa4ebc67cd9352dac6b5e55db26cd1  azd-deployment-v3.zip
+cfb63f9f26678b6d89c5b472d03b1998d08d6b05831a9a521eed57a70e5a4c1d  azd-deployment-v3.tar.gz

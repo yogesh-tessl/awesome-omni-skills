@@ -1,0 +1,2 @@
+b8aceaaef60a8fc038b9ff65ec548744cfe27c9b746d16565a7163fa18d4d635  azure-resource-manager-mysql-dotnet-v2.zip
+b74d19f202bda2af4d70a3127c575e622d6fc99a0513500d5fe2282b9d605edc  azure-resource-manager-mysql-dotnet-v2.tar.gz

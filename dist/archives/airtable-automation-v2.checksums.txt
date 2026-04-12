@@ -1,0 +1,2 @@
+52db56db3932f5aa3dbfedbaf9d352e64386e3cc9e11cfa63db3227977ed6ab7  airtable-automation-v2.zip
+c41eb20a92956911d66b9874437da3315abb928d998437c9157691d92c9b220e  airtable-automation-v2.tar.gz

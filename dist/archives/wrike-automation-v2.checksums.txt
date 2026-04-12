@@ -1,0 +1,2 @@
+e4deeef17d3469f681e1f6d44a344b89bf85868ad923b911b9a79464093fa697  wrike-automation-v2.zip
+311f9f102ece306283130de10049feb71b04b83a4ae0fd03fa87c2ae8b3c50a7  wrike-automation-v2.tar.gz

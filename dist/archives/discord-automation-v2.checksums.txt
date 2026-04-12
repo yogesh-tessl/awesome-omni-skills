@@ -1,0 +1,2 @@
+042ba0952a112d3c15f72a85997d712269f139e1ffde3f7cc2f695f6830af3ce  discord-automation-v2.zip
+844c73d05301205fdfe514f2abcb42dc695d4f021036f82a396f69b4ec2c6ebf  discord-automation-v2.tar.gz

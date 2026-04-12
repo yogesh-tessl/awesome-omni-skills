@@ -1,0 +1,2 @@
+2e4238af0385f6fb5c3676b2e9a8b7c42cbd64f15fe2ff0a4ca11ec72d5cb83f  ui-skills.zip
+5c58e4a450462cfb48c8630984f9d99469ec6905b2bee0f880da4dea41fc6b30  ui-skills.tar.gz

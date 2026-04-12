@@ -1,0 +1,2 @@
+fc9748889b72a697d81daab2bea117841ace2aae995bd97a585e79e6edfacb28  unity-developer-v2.zip
+df9236dff839a3ee4e17b51ba08df675a0e919445b406c191001b9f4fb63db7f  unity-developer-v2.tar.gz

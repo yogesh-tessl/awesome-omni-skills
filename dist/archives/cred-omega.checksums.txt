@@ -1,0 +1,2 @@
+3458377b205f52cd0cbc0a74ce991ff3c7dba849ca10c674857cff2d5c6bbe38  cred-omega.zip
+d5dcacd819854fbb60d0acc07cf9dcfc961113e3114085c8a7277bd49437edf9  cred-omega.tar.gz

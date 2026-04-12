@@ -1,0 +1,2 @@
+37075ef3c5bde3bc62d98b30da5179327858b02159f24d31596efb05cb297db1  writer.zip
+fb5f453fddd3ff984475ab69d51c47c26a88ee8cf7eab4a48eab4d2c6f5e94df  writer.tar.gz

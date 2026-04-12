@@ -1,0 +1,2 @@
+c169867392546f0ca3b0adc22824915a3ba33cd676f8b032447a8c02fabe7bff  azure-monitor-opentelemetry-exporter-java.zip
+94a3b1aab13028cf6053d83fe7cdb616f1f513ff9da209e973a86160c6eef2f2  azure-monitor-opentelemetry-exporter-java.tar.gz

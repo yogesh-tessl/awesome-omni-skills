@@ -1,0 +1,2 @@
+a773be876904fe41283e86014ca7eb7724e44e4cd635aad8a5ca7492031e2a13  aws-cost-optimizer-v2.zip
+aaa7144bf704270e1954569e04e734fd3cfa4ffad468cc58d74d7bcb916eb975  aws-cost-optimizer-v2.tar.gz

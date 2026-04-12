@@ -1,0 +1,2 @@
+ccb9f5c4ea91c8e4ed2f65f7bbdd6a70ba054396240f7ddf65b1e231e68bc1d8  design-md-v2.zip
+1538059fc74dfdeca2c289cfa0564bb573b7e03eb352f9760a4a7f9726023d26  design-md-v2.tar.gz

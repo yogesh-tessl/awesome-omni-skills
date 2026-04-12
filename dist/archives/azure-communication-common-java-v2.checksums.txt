@@ -1,0 +1,2 @@
+ec57f4925f42ff7505774905da403e301540374db2ef8cb5f9d19e094317eca5  azure-communication-common-java-v2.zip
+e0b2469384bce96480f12cc7f7b305a46fa747220d97e8e20c0609dbfbd593c7  azure-communication-common-java-v2.tar.gz

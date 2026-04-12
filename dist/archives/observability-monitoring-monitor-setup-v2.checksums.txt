@@ -1,0 +1,2 @@
+a5fa2264a56fc9f8857cc09095256c2ab421f55a424dc35eda30f0fcd8b203af  observability-monitoring-monitor-setup-v2.zip
+bb87c8d726643413bc8c189ee5258a185e2a1d5a4313d566fb8bf6e5f26456ed  observability-monitoring-monitor-setup-v2.tar.gz

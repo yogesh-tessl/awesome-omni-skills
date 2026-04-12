@@ -1,0 +1,2 @@
+39fbfff1041400c9b868ecb8735c6abf09b0596f01bd3b7234b5d69d5da392a6  autonomous-agent-patterns.zip
+50dc2ba03b43d58d013f682708543e945f211c3748d3ad37bb44675b366e3c1b  autonomous-agent-patterns.tar.gz

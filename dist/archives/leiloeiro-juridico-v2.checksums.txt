@@ -1,0 +1,2 @@
+801df63d1229a4de7b78410f3cf6777493d81f6b569a2d543889bfc20d0de1f2  leiloeiro-juridico-v2.zip
+2b2ae13d30142f831b620b209f9d5dc67be5bdd290eba063326dbc11ade4407e  leiloeiro-juridico-v2.tar.gz

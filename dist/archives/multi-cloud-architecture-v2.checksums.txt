@@ -1,0 +1,2 @@
+8d14c586f330a93e740e56779fa510ed4cd429c30b709556cb125356fbb9b5f4  multi-cloud-architecture-v2.zip
+bcc7e28315e47da4445d97792517563f8ad475f3ef306592d29e07d998a46db1  multi-cloud-architecture-v2.tar.gz

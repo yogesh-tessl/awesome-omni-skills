@@ -1,0 +1,2 @@
+23959d408cfc2fcbf2acc58d6d3b4af7faf55e91cf81040adee8d862c719683a  aws-penetration-testing.zip
+b6a595c1b72f0745e08be0e94071eea06633dc258a2cb881b8946e99a6cc6dc2  aws-penetration-testing.tar.gz

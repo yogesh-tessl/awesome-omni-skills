@@ -1,0 +1,2 @@
+0972cd020eae95d4de14eacdf3e10ee60a7e543c724d43a0e18d92662cfeae79  trello-automation-v2.zip
+d80eeafaee605ad6ecf307ed89244b916d96c2505e5c48b7116060c6dbd1e4f2  trello-automation-v2.tar.gz

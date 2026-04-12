@@ -1,0 +1,2 @@
+559f2a71275650ef9587cffae22d7b12ca644b1bdfa5644cc679d23fde0be191  core-components.zip
+3db08c63ad6388536405963fb2c65b112cea74a830df9f8db817020ac84a7749  core-components.tar.gz

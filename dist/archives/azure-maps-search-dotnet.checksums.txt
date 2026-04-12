@@ -1,0 +1,2 @@
+c9bf066146181866054a2e866742c7ad8161eb139fb1e4744b89b4a1cff2eb78  azure-maps-search-dotnet.zip
+44c7257730263ebab6e65152f1a82b47b675a60e60db5a72a3b338cf355e6dda  azure-maps-search-dotnet.tar.gz

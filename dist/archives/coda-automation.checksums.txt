@@ -1,0 +1,2 @@
+cdb97d95b20e028ab20d2abf79dd1d90a1057fbb3cda73b351722da72668d9fa  coda-automation.zip
+a5d467d6bfee1e21b660643c03132eec23e1cffa963aed07bbfbc6abfd8ddee1  coda-automation.tar.gz

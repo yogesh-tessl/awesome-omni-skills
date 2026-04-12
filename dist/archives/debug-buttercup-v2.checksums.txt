@@ -1,0 +1,2 @@
+d06cc08cfc56f624da21ce1d12e4e6e1e95ccb25da16654df9165b32430eaf11  debug-buttercup-v2.zip
+a7a2649f38b8a055da21b6dcd4e06d85b39e294051170b204d9ee66f4274c228  debug-buttercup-v2.tar.gz

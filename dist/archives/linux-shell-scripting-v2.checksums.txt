@@ -1,0 +1,2 @@
+3ed27c18acd20e8514950726c2b2da518819de98e78e65b65a81970481d6f404  linux-shell-scripting-v2.zip
+d23655c3668ab35d372ca2c911198918bed4b6a6d59afba18165a2303bc6a6b4  linux-shell-scripting-v2.tar.gz

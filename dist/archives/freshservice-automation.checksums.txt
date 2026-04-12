@@ -1,0 +1,2 @@
+3e6545909bc622a1a2efd0eeadfded01351875f7c213cd0c1346433b5a51c52a  freshservice-automation.zip
+d3f9808da61a2780aa8a55ec733ffbd5554bf0c158e92b73449f07dcb04ebb18  freshservice-automation.tar.gz

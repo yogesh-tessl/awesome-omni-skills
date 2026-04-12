@@ -1,0 +1,2 @@
+73b93a7431c5cce20f800fdfc6fe70cdbf1e0d5ce82475af686a1f40eb609736  airflow-dag-patterns-v2.zip
+29b7946eff1f28a1484e4a1ee40b3997a2aa2a8892dcd505c1ea401317bd3919  airflow-dag-patterns-v2.tar.gz

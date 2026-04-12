@@ -1,0 +1,2 @@
+54bb769ed6aed157610096df89fe5e0a87a7f15da7adcc938877ac4a2490e5e2  linkedin-automation-v2.zip
+a6024632ac3e1b41d5c4988f81596a9030a66b11079f3c61133fbece4bd84210  linkedin-automation-v2.tar.gz

@@ -1,0 +1,2 @@
+7fdad3d09978b5bf0427dba4ddf8588143dad3bd8c4f7a4d11714e40a0133f7f  seo-aeo-schema-generator.zip
+5ed8b2a436c128adc70616d3878a7f65c5930a956c9ea55822773ecf24a7744d  seo-aeo-schema-generator.tar.gz

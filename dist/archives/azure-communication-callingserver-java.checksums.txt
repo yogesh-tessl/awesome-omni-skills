@@ -1,0 +1,2 @@
+8615df3b2f13a907fb5e41a77ce82aaeddebbfb73bebcbb790d29ca2645962b5  azure-communication-callingserver-java.zip
+0aaf1c5c300d42ad671775a92ec245fb42b6682770585aec461178df04ab5156  azure-communication-callingserver-java.tar.gz

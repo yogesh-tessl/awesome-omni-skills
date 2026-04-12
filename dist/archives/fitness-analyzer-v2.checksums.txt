@@ -1,0 +1,2 @@
+76fc9b330c653b8a7e0c2afec8440b4a2f8f4b0725ed6d7b1f996868092e14ee  fitness-analyzer-v2.zip
+cb537f60650ecf711cd3b1491a616bc0f4e16d9dcc473e429025ab994058265b  fitness-analyzer-v2.tar.gz

@@ -1,0 +1,2 @@
+e589b4aa9fc4323ada80eb38d8136996add59c97e3351952327f1271be5d4c60  error-diagnostics-smart-debug-v2.zip
+6579ddca6e63a1b698f408e8517b5422351a30aabf0f6075600b726f624fdf32  error-diagnostics-smart-debug-v2.tar.gz

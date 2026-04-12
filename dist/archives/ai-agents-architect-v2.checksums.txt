@@ -1,0 +1,2 @@
+9f38eec05607da4c9ddf9c6166e418dbfaa5b0b0e922b746d8608f6cbbdc2ee2  ai-agents-architect-v2.zip
+910cf53189445870c962ed079a3dde1fcffff5e176cf9ef99089ce4038b07ca3  ai-agents-architect-v2.tar.gz

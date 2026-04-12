@@ -1,0 +1,2 @@
+61b12c6445acf4dfea4914339d43b2d33cf29f2f0d74b1ae471f40c1cbc38aba  azure-ai-projects-py.zip
+30fca31b6441c0aeea3a5ba84b1173e60b1863249e9e3b47b14db11262ba6e29  azure-ai-projects-py.tar.gz

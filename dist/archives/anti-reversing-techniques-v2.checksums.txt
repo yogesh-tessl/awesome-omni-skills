@@ -1,0 +1,2 @@
+a1aaf97c8e42c46dca2e0030e129eb8eec280125a4cf1fb2b4f8399519c7fb6f  anti-reversing-techniques-v2.zip
+003fa257f3457a83fca5fc2b40d06c5ea778d374c934b06b7280835059dbf1f6  anti-reversing-techniques-v2.tar.gz

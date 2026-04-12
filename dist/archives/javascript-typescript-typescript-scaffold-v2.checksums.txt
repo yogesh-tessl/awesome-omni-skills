@@ -1,0 +1,2 @@
+11225dd3ca374a63dfe18ff84d986aed77b5ebb7e05c36f6ee2d546181c2b252  javascript-typescript-typescript-scaffold-v2.zip
+c39ab03a794e0b4843d32a2eb830b10b277ed0b3fdefe5678f65dbddaddc9824  javascript-typescript-typescript-scaffold-v2.tar.gz

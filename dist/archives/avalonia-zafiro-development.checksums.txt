@@ -1,0 +1,2 @@
+38f1f6b877b0aa59de573f472c6bff2d443ee3a3ac3bc7ecbc7a45ad7d3c9202  avalonia-zafiro-development.zip
+159223c1c821cbd578c90da5e792476279b98f9bf7172d28fba62e6c3f8f1231  avalonia-zafiro-development.tar.gz

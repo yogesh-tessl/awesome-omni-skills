@@ -1,0 +1,2 @@
+6d96b12cb5e0891f2a02922219e95dfbe9ea65de1c9b2d1a0c59a3fc66cea9b8  leiloeiro-risco-v2.zip
+755530a51dc38e313aec3e31ec2393b514d2f9e929998f5c2d9e1dc101ab52ad  leiloeiro-risco-v2.tar.gz

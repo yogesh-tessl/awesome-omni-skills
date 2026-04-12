@@ -1,0 +1,2 @@
+7ad9ff92166bbf84179f9291fbe0324bcf562d8b49fee7fd360efb8cdde6b9b9  azure-mgmt-apicenter-dotnet.zip
+10c219532209201ef85f199118b3655813cc9afd80e79586dad4020848188de3  azure-mgmt-apicenter-dotnet.tar.gz

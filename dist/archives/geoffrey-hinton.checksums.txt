@@ -1,0 +1,2 @@
+05f29c92fd4604ce66e9fe28ffa4b26220e69f00caaf7f604bbc6bfbe5a97183  geoffrey-hinton.zip
+e120669f6f45f396a5a45a23b40956be6e1529b3c044a0b2cb09f38ac72ae8e8  geoffrey-hinton.tar.gz

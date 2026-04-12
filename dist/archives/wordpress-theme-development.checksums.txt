@@ -1,0 +1,2 @@
+17a493248e0d288858c6a91e794b71e74612a22cfde680d60c7c36de22885379  wordpress-theme-development.zip
+8723ec441186faa78c5c8281c2f55bb0121a45148606c40ea89325d6b7d20712  wordpress-theme-development.tar.gz

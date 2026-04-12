@@ -1,0 +1,2 @@
+8ed11b593b4c0112af9454a08c6f9f83022945d8119ae6adad5b56fab1deec12  wiki-researcher.zip
+e2cea75f11fd9c9e542a286c99727da0c4ab1980b77d4b8d1da2b805122b15ed  wiki-researcher.tar.gz

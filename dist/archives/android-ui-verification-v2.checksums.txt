@@ -1,0 +1,2 @@
+98744b374e9490a1f5ebbc0b97fc7e964b95d455ede5b04cb0889e7d0c1555df  android-ui-verification-v2.zip
+42af43e76809b26cd7bee65ee15c67efc88e697e189e3a74686d46afe9c00644  android-ui-verification-v2.tar.gz

@@ -1,0 +1,2 @@
+eb0b5dddf1c339774a785bbd253a8d8699a901a0011e6240216e1c2565132c15  blog-writing-guide-v2.zip
+5a2bdcbef0c4bd96c20ecc61d3c9a4fd2387b0cdcf5e4673e4c48cd6687b5842  blog-writing-guide-v2.tar.gz

@@ -1,0 +1,2 @@
+fa1858e7374cf1c5528308bec4b50441430ac503073d5722bcdd8df3135f3ab7  audio-transcriber.zip
+3a295d283f0653d17884be7d06a30e741f880b2c8222b3f22bdc33ce2a88c575  audio-transcriber.tar.gz

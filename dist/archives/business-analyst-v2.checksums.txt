@@ -1,0 +1,2 @@
+bcdc438a1df30a048865798f62aaf15f78511720e3534328e092fc44e187ec09  business-analyst-v2.zip
+3ae75ab4d2415b8e9b41558bc12aa3351a85c80d2af9dca59cbde52ac75ace39  business-analyst-v2.tar.gz

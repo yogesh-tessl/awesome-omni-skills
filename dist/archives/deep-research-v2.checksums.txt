@@ -1,0 +1,2 @@
+fdf43c3ee5d414d0093583ddb4d3bdd05b95260d9ef8416af90d63a5a2d198f6  deep-research-v2.zip
+2bb389191a64728e96b3a220750ffeb15e62176486d61dbc4103edf7f95374e0  deep-research-v2.tar.gz

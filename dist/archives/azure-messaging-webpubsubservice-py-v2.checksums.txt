@@ -1,0 +1,2 @@
+d4b172087b18affde1a5524aa380ad82176637a4daff8ec1be649e273277842e  azure-messaging-webpubsubservice-py-v2.zip
+249d778c1621667ff79fd34946c994f0444fb7c6b17cd3f81a6f1716eb70d004  azure-messaging-webpubsubservice-py-v2.tar.gz

@@ -1,0 +1,2 @@
+dc43c66df98dfaaf6483295f97e0f42c027da3138ef855aa66ab2cf6e90edbc3  chrome-extension-developer.zip
+9148a62e906825e918c0d3fac1f4ca8c99420cad23515d15859d63ab5cd248eb  chrome-extension-developer.tar.gz

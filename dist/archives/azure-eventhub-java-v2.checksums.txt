@@ -1,0 +1,2 @@
+49cb005f6870e0b495fa9f31bf6509cd3929ab6b7fcb17e5c0c3b6d8961488f4  azure-eventhub-java-v2.zip
+b2bfa1bf155a3542a8486eff7a30872999c512b28b8db7408e9a45e2e75520e3  azure-eventhub-java-v2.tar.gz

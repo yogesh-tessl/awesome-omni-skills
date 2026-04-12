@@ -1,0 +1,2 @@
+08e27967205b769991621fbc82880beeebd488abe81d1fc06600087869bf3bfd  frontend-mobile-security-xss-scan-v2.zip
+66aea6a6d67f1502446e7c2abced05426c2fd3c6499b6f54c8b667ee651fd976  frontend-mobile-security-xss-scan-v2.tar.gz

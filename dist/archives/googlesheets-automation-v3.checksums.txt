@@ -1,0 +1,2 @@
+472d55bf554cb5d110b3543c6c362d0ba39dd2c0a7ad658ede589fa14ddb2470  googlesheets-automation-v3.zip
+87949a5346c1d4f6641caf7e986f7884f2542c21686685ab6efc24fef598270c  googlesheets-automation-v3.tar.gz

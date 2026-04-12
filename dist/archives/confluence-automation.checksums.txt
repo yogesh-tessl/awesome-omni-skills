@@ -1,0 +1,2 @@
+a4d143a089dcd740244c39819d27ebc75b2c857223f42dc0fb34da84f4a34526  confluence-automation.zip
+8a9bfec55fd755aa4d8e99d71c7139303aecd02d886d4155e8ba063d2b652653  confluence-automation.tar.gz

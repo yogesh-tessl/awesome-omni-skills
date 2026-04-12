@@ -1,0 +1,2 @@
+0ecf02cc7fa8907326eaac3023a4cba2fe0732944cdccee59426b25f8238ef48  monorepo-architect.zip
+cfbc94508be3d6955d226dd58606784ad4bb7f813d52538e432783e0816e4294  monorepo-architect.tar.gz

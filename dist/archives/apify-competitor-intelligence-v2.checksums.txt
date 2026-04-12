@@ -1,0 +1,2 @@
+7076ab5a0d10001256a887da4fed699dc5159bccf1bc3dba96de9d0e01aa3b14  apify-competitor-intelligence-v2.zip
+66f26cda8251cd03eb60ad7c872a4dcb63673bf9a2e5d6f05a82ef19e048b1cd  apify-competitor-intelligence-v2.tar.gz

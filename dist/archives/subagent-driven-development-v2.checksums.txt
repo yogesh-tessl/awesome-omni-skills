@@ -1,0 +1,2 @@
+0341872f787ce6b3e2d168542c036970956691f15040d35b4cdf080a59ef2fa5  subagent-driven-development-v2.zip
+36c0b52bea3227d2b6e386e10f571b28d10a7ae74c6d5fd43fec75bdbcc29bf5  subagent-driven-development-v2.tar.gz

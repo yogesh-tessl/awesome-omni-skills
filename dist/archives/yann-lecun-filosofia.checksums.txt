@@ -1,0 +1,2 @@
+107e83eaf4fa8949a8587a601c7d09a280f6b6a2c41c693a79c7aec118864958  yann-lecun-filosofia.zip
+09d2063b1e39b68dd1e5c441aa29ff33550441c9149e12a90abaec4ec0fd9235  yann-lecun-filosofia.tar.gz

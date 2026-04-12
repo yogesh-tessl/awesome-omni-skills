@@ -1,0 +1,2 @@
+2a329a2b6ad38bee3bc2e5e6e00225b9b91788b3e33b496902f9b810da1fda75  salesforce-automation.zip
+b552c9622ca85a33492fcda6ac0ad276570bde44e32641c0466ed11aa824f3ba  salesforce-automation.tar.gz

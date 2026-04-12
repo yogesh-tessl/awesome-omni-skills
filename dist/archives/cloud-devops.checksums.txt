@@ -1,0 +1,2 @@
+fe5d4578b075087e1ea697592af1c4a7b2eb2455698b9b067a233070e589ec01  cloud-devops.zip
+c6ffa512d4cb4e5bcce4039a53c2b89753eda0bee8cf50ed1d8f7fb0d15f769f  cloud-devops.tar.gz

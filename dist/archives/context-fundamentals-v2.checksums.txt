@@ -1,0 +1,2 @@
+66530dc4e8c44463100e81c36657d92dd9dd3b63f08a695c2367b246e0da821b  context-fundamentals-v2.zip
+1058538737a0a89ef907019393daee2579bff007166c9c5859be5cc5eb7f906c  context-fundamentals-v2.tar.gz

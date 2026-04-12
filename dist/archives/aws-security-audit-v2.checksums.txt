@@ -1,0 +1,2 @@
+a3d11fc46bc3d489beca074401d6475444f9ef9ab5c8ca4f66a76ee41d7a1271  aws-security-audit-v2.zip
+71f9fd2729fc79aa885213f4186745d475a70a07823f31b50b2108f2916ff81a  aws-security-audit-v2.tar.gz

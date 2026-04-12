@@ -1,0 +1,2 @@
+c246fbac6011adce4302e3e936319daf6a003a698fc32e5ebb3dfbf722a4d9b8  gitlab-ci-patterns-v2.zip
+e879c588a4372c0eadc9835c762d1729b033961f8f4a8f5cb007dbf0365035fc  gitlab-ci-patterns-v2.tar.gz

@@ -1,0 +1,2 @@
+f00ce43fcefb9b4fc06a6bc98c26ac0f9671cf0bfe77298e1d876925aed5eee3  service-mesh-observability-v2.zip
+a78bc193a708af6d1be1208b0ebac8ac24ab59179fd19f93cda225542bf201e7  service-mesh-observability-v2.tar.gz

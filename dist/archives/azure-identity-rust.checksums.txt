@@ -1,0 +1,2 @@
+3749bbdf2771eb13d603ccbbac980cae520c0817fde638e62e29c026d5f4e555  azure-identity-rust.zip
+0ab57d10a9cb4e0184c907a0aa58c041f064b58dabe07cb4d1c2559832383193  azure-identity-rust.tar.gz

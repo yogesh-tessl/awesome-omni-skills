@@ -1,0 +1,2 @@
+917f870997350cbe9af271495be92f82f091e2fe9804b089bd0ca0b7b15bbe59  hig-technologies-v2.zip
+0b5e220ff9535102872e77b4eb7bdb9584a3bde61b09a8d831fec468d2f34744  hig-technologies-v2.tar.gz

@@ -1,0 +1,2 @@
+c3e9c235b77d088922e4c0b120d36f3680f192e16cddc33162f637cb74f3794d  python-packaging-v2.zip
+feda6723cb7bedd7528ad5d0310567d38b28b2a7ad6f00ad8ec234e4cd16d3e9  python-packaging-v2.tar.gz

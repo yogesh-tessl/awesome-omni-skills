@@ -1,0 +1,2 @@
+d0620e43ba666eeab5dc5871d577eb0d43f2946b642f735022002f2bf92438ec  observability-engineer-v3.zip
+e26682e166893a36bc5345d4f3e64fc30d04153bb6bfebc4184dbd47a64088de  observability-engineer-v3.tar.gz

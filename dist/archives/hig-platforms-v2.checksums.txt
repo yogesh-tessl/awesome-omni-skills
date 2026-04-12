@@ -1,0 +1,2 @@
+048205baa3c2a3b88715f68bc69acc3c720a67b265a31844c62bbc2f729f5842  hig-platforms-v2.zip
+f24f9072ba8fa99ac16f73d06a924ab6b3145a4ac9aec9753c5debfbba81b8a1  hig-platforms-v2.tar.gz

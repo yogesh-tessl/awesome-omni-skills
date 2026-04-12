@@ -1,0 +1,2 @@
+a35756943fb98cef287a570b8febb63883d46842b3e88c8ac7ed870f48a62e47  lightning-architecture-review.zip
+14fc0e72004252798f850768b14ef5e83e2edc37c676b4699748c294b409897e  lightning-architecture-review.tar.gz

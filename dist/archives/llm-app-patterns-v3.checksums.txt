@@ -1,0 +1,2 @@
+d0febcf20500ae61ba5ce56aa23efe8a7a2303a4d5539031df1e317f43120de2  llm-app-patterns-v3.zip
+0353b4d19ffaad603de80c2759bee0cf5f4adf8ad577bb47286f58cf52f1a6b5  llm-app-patterns-v3.tar.gz

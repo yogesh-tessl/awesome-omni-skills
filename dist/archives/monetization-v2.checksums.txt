@@ -1,0 +1,2 @@
+78406f9e92d711c653124b7bd5dab2697859a2af96c17be5fca1a06ce109812e  monetization-v2.zip
+ecbbbeae6a412248c7f46f57cd18a178d97b501dec26aad206a36fbd75dbf591  monetization-v2.tar.gz

@@ -1,0 +1,2 @@
+1fae50f42a4614b4cdb50e4ccbd80c92090abd9e23337011c48dc0d3b653441f  vr-ar-v2.zip
+37df12fbdbe708a2df69424ccc5f45f9c1fa235379da55d70d57e9b4c925fbac  vr-ar-v2.tar.gz

@@ -1,0 +1,2 @@
+9d1f8b2dd521044050b7d77ad6987850405191bc5a1ef39b7f6995ca21458099  hig-patterns-v3.zip
+a52ef7ed02c0858fbce0d7ecbedc1d3039d62a6eacf056b8c148f1bf96d44672  hig-patterns-v3.tar.gz

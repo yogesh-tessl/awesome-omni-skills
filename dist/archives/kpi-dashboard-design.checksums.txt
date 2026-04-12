@@ -1,0 +1,2 @@
+cba5487e2cdfed8289b530f0d8758e0e797cc8c3346e003633f25bb7b050a995  kpi-dashboard-design.zip
+469d3642c9ed7179bbfce59cbf87260dccf7d4571768fdb2886668e40d2f8c59  kpi-dashboard-design.tar.gz

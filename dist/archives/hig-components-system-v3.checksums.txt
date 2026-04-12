@@ -1,0 +1,2 @@
+8fa1564fba60fcb2f74acb513ab1ee6e5b040931fd500f4bb51ab176c159f4be  hig-components-system-v3.zip
+7495f5c3c9871e67fb5cd4eeac13f808876e823fff2401dbe1b42a1ad0edcf7c  hig-components-system-v3.tar.gz

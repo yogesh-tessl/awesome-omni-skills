@@ -1,0 +1,2 @@
+6efe4cf838a23b262af5a1417c82b679dbf59760ea1563a08da9e5d79eec6d7d  sales-enablement-v2.zip
+bb5566e634f305bc195bec5f78464fd13426c2f94a86dd6f37d5f08e4befdd18  sales-enablement-v2.tar.gz

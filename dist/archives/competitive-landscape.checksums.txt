@@ -1,0 +1,2 @@
+84f48fe504ef6dbfaa2ba8f1f0b8cfc468b79b01c04c24053a088fad8e6b9780  competitive-landscape.zip
+7615279b0ae9113ac181cdbf9571a112f07971019a5f13171bf498fa890add1b  competitive-landscape.tar.gz

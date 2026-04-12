@@ -1,0 +1,2 @@
+a19373c82a26effc65e6bb40715825d05841f1a3779ee386c950979ef91742d4  social-proof-architect.zip
+fe758283acf17c240c01639dfcabb23f306ede42fc0801dbfded1b913d232060  social-proof-architect.tar.gz

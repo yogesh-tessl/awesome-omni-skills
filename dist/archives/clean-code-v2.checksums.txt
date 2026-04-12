@@ -1,0 +1,2 @@
+a703caadc851c1dfdfb1f9bf1ec00991e76dca2c212ce2d87875dcc866ba2837  clean-code-v2.zip
+c6d4a3432af6fefc86ac19b3ef5ae2e759eb684a582ea1c5e65197f20367524b  clean-code-v2.tar.gz

@@ -1,0 +1,2 @@
+646ac2facc0da85fe336bd29d6d160a6c77468ca712a9639c8a7ceb7f22696b5  prompt-engineering-patterns.zip
+f87dc54b53d044bff9454707c87ca516b46e7740e3a8e5c130562f0c80d5d12b  prompt-engineering-patterns.tar.gz

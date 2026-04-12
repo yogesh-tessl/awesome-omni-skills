@@ -1,0 +1,2 @@
+fefdf5f2df26ee7a27e938dbd8b65f7d48887c8cc44e78bb754b8845ed58b62d  test-automator.zip
+9981014f674af88eb0891916e53d191a87062b197d1b1bb60fdf361f54cd4c4c  test-automator.tar.gz

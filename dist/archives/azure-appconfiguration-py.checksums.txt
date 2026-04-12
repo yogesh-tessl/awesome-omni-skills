@@ -1,0 +1,2 @@
+9324caca4befd2f295bfcd06773d7495175605769fe9ff82450205e7d3d0d856  azure-appconfiguration-py.zip
+5b30988d925c429b31a5e1f72cb91d3797546181d471777302b4f674e7290cc3  azure-appconfiguration-py.tar.gz

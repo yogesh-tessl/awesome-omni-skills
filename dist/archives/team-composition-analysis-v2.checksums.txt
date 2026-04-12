@@ -1,0 +1,2 @@
+40f5f9bc26e5b205d31e87cef6c03acfbca330707b9386769186fb295be9a754  team-composition-analysis-v2.zip
+c3671498fffd1444bef878e9f915a651030be545e13357bd4ffa19479fc92c58  team-composition-analysis-v2.tar.gz

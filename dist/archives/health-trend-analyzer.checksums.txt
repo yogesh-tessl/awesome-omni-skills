@@ -1,0 +1,2 @@
+406cd726a5e41f73237ea9f4bad3f944d06dfc2ada750f7f03441f7b24f37fdb  health-trend-analyzer.zip
+b8a07c35f3bc8fbca7d03790b274da3a7d5b2d6bf4bc1f7f705a85490bf81b0d  health-trend-analyzer.tar.gz

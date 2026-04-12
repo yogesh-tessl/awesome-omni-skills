@@ -1,0 +1,2 @@
+58e61f4701f137394d90a216fa962e7b8faf360e9ee9595deedeb234984c6569  swiftui-ui-patterns-v2.zip
+d933ac8118ff4c7c678fca2f7a803ca3ed7ce90e0d1970364e0e79cb66a45da5  swiftui-ui-patterns-v2.tar.gz

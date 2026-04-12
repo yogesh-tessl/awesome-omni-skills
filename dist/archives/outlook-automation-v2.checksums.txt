@@ -1,0 +1,2 @@
+fd349c6b1453c2e7b43f05386e34bddf5c7e6837c40001cf8e62b8688c8463c9  outlook-automation-v2.zip
+1eab01da27a122a6c3955b55b672eaf7db9fc9d0bcde4bd001af2810bbf391a6  outlook-automation-v2.tar.gz

@@ -1,0 +1,2 @@
+0e74170ec74700df887e118957d6f3a8b57f0853f408a9107d4ffe4aa3fa51b3  n8n-mcp-tools-expert-v2.zip
+e4a19b26757a7905813fa6d9c1558713dee4588675b8e10eef78be844c24eab6  n8n-mcp-tools-expert-v2.tar.gz

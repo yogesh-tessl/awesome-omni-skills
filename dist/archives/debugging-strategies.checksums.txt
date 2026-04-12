@@ -1,0 +1,2 @@
+af47c054138a5bf0acf4bbf2be05733426a520e3007b5a9c443938ed7af48ee9  debugging-strategies.zip
+2151ed34eea3727593c6c18be02dad3765f340fb8ddb4547653411885d6e41d1  debugging-strategies.tar.gz

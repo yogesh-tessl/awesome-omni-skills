@@ -1,0 +1,2 @@
+742c244766c877a683b66a29e5d180e6d446efd9cae1eb4df659c130f6a399ab  azure-ai-contentsafety-java-v2.zip
+88eb9481ccf96ee3986a261e6d60f11080927542808c6daf613b51cffd57d077  azure-ai-contentsafety-java-v2.tar.gz

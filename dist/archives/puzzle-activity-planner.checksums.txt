@@ -1,0 +1,2 @@
+52b21f6050b9d99430ff799e28aa87a3a0f309427b1dadb12b276961883711cb  puzzle-activity-planner.zip
+5b6dc386cc71408db6eff924ed1515365d8151cae5243e6bf22baec0e09a0cd0  puzzle-activity-planner.tar.gz

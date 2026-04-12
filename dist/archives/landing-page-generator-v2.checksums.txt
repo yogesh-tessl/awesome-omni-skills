@@ -1,0 +1,2 @@
+1cb730e79336b0545b6be67c09cfbbdce9f70079098725e45235e7cf32efcaed  landing-page-generator-v2.zip
+93f514bb354f5f0bcc5df5b0ff65b009482f148c151e34e5c620f3769bbf2c2f  landing-page-generator-v2.tar.gz

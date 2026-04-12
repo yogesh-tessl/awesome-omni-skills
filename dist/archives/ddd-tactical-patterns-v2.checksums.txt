@@ -1,0 +1,2 @@
+8df2f72b12ab7324633eae93bfa4513ffd7db28d153658086c6a2f31d5c92b5b  ddd-tactical-patterns-v2.zip
+0fdee5beb0b8b3cadbfdca0d64ac7a42683e753aec29b5ce031d725dcace57ca  ddd-tactical-patterns-v2.tar.gz

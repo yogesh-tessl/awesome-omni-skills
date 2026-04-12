@@ -1,0 +1,2 @@
+20cb0f0d497a9a7a751abc271ed52a5d4f301f7347bf9ab14ce49c209197e647  canvas-design.zip
+3f4ce281576550ee8e899bccaedfa7b0dea80725fc0a6f6beeab17d765f8339e  canvas-design.tar.gz

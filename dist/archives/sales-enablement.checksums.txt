@@ -1,0 +1,2 @@
+3f9d003f812af1ee7d840883ab12c9af4da14c7fb6da47c73fe5cd0a2696c763  sales-enablement.zip
+aab6504fe990e456e9ee98d78051f1ffa8bd12fa0188a6d3cb858573e26be7b4  sales-enablement.tar.gz

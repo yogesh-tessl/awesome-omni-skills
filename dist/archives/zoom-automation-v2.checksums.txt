@@ -1,0 +1,2 @@
+249522e9dee13a593010b1329d8b87dc822db99d2e56fd939b535eeef5eac70b  zoom-automation-v2.zip
+def401ef5d72f24b619d541a11d65c69d29589f63e531926d3781197bc43d09c  zoom-automation-v2.tar.gz

@@ -1,0 +1,2 @@
+5588bdf87f5b3ec5dca9017d631754c830f3129bdb075d6f1c1256de9da93279  event-store-design-v3.zip
+4072633dcc5381a187343dfda9ea2e9cbde2098d638609e9e0458dadc9e8ab41  event-store-design-v3.tar.gz

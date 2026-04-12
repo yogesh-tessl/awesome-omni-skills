@@ -1,0 +1,2 @@
+91a383339569a0ef1d806bb1367482decbe8482c23a7fa0a1026b34fb037d39b  architecture-decision-records-v3.zip
+afb58889b852942a0fa7487b8146d69a79f8ddfb597eaa57fbccde57d7fd6518  architecture-decision-records-v3.tar.gz

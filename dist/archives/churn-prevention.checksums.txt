@@ -1,0 +1,2 @@
+d5b4047fc73b691564daa536d7caf0aeac9856d4f6e79363496bb7dec8415e8e  churn-prevention.zip
+d410b566d5a0e9e4a1ca4871aaada52ee5a61797c6b89566ecfe9fc52f034178  churn-prevention.tar.gz

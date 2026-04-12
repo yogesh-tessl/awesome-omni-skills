@@ -1,0 +1,2 @@
+ab8cce187398e634a96472a995db496248af62e761124ae1eb9abe0a3153523d  ai-native-cli.zip
+ff08c0267aa7f1dbd98dced81ce5b83e6f757b07d048dbf46bf639e5b601ec4d  ai-native-cli.tar.gz

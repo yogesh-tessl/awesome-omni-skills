@@ -1,0 +1,2 @@
+6676174f895658b29fad35d0ce2f28b6b5b722c1be58d7d68d5f1fcff5e803f1  django-perf-review.zip
+91e79c7315ca8de2a9d8789d18f53c36c453a8189652eebabd6486207b4086b7  django-perf-review.tar.gz

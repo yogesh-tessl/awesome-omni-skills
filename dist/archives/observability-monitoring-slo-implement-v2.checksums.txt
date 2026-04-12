@@ -1,0 +1,2 @@
+6e3d12d5a50391714873e8cf7e1f20309d06d940b0caef148b8eb72e0e3091cf  observability-monitoring-slo-implement-v2.zip
+b1ed37f345dc232ff363779d85b00f907331f8f6bf9155801435d2e3b61864b9  observability-monitoring-slo-implement-v2.tar.gz

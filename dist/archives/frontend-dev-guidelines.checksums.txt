@@ -1,0 +1,2 @@
+e47dc0cb2663c70618b55239b6c0b04c5f89ca30f4327ea4b5692762336f1fd1  frontend-dev-guidelines.zip
+b61e6f89ae9ec034f31bed1586457e005d2b4b7b852c5240e022c2c911cb018e  frontend-dev-guidelines.tar.gz

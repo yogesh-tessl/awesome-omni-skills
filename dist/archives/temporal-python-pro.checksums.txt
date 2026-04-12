@@ -1,0 +1,2 @@
+0b643a712ec7c3f2f23f1594eb8caf8c1636e095f1a8f2644b9c9a000d06fec3  temporal-python-pro.zip
+dd95dc6781470feaba91ce79daa8a0aabbd412411a80d9503a77a852dee30ffe  temporal-python-pro.tar.gz

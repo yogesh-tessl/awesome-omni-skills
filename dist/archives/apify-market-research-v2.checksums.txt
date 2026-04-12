@@ -1,0 +1,2 @@
+da17d0f5ac8333a6608704094fee20eff66bc31b1e4ab2b975165fc4130e5457  apify-market-research-v2.zip
+0d90931bed090e35ba3095b0b4b434e09c7ee994c9d7cda8439878e7ecb9d7a7  apify-market-research-v2.tar.gz

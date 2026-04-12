@@ -1,0 +1,2 @@
+417a124e1143aa56a26f57ae11b04ed7ccfad605e5483c0563b6d04111a14fe5  server-management-v2.zip
+d223163ac215e70e2e3c1ab8b8e4755216e2302b189424c8e14d57a0f9a2282a  server-management-v2.tar.gz

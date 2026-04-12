@@ -1,0 +1,2 @@
+60a1548fb3e14d4b70756e68ddcd5a78148d1056be7c8e71301180e10c75f584  snowflake-development-v2.zip
+e515da5cf8f1f78675f08c5c0af8d1556448aaf893a4820f4485782d56ae698a  snowflake-development-v2.tar.gz

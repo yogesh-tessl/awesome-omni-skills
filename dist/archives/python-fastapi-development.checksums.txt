@@ -1,0 +1,2 @@
+2184ee0475fcaeb94f3459128c7bfe0be24e81d938cb3b4559012b9917097c62  python-fastapi-development.zip
+168532cc5be81b9783042269de8547000fd2727f138aed46c9b8a9482361baef  python-fastapi-development.tar.gz

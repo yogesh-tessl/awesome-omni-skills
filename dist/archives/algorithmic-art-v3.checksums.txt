@@ -1,0 +1,2 @@
+fa3d87a69edf92300b89a11a9f25a44c40595b5a37a8b0f0ac8f8d72988ac1d9  algorithmic-art-v3.zip
+578978728abf3d53a4653d3fd2fde3095e73a3120c74dfded0308b8ac1b9ffaa  algorithmic-art-v3.tar.gz

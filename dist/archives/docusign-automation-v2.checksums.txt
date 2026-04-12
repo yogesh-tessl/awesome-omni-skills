@@ -1,0 +1,2 @@
+3e812e8256ae59f52f2fa0ab634246bb1d27bc5390bdfe469615e4ca77a0b7a1  docusign-automation-v2.zip
+8e142cd80594455a8c7ed9ce0c443d4a06984e814ed22ff84ac3ee86cdfbad54  docusign-automation-v2.tar.gz

@@ -1,0 +1,2 @@
+803c15e274bdf2f8fa7197a99742d6daee1cd59d0ed23c6e78ccddbf6569e81a  task-intelligence-v2.zip
+ddc4e0d35b623357ffab31f1494f328e5763a532c87a240262749410e5280cfe  task-intelligence-v2.tar.gz

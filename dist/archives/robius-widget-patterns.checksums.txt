@@ -1,0 +1,2 @@
+08735da69b1f323a3f841192c4a220c637ba0fdfbf53370a99724355ee762c8c  robius-widget-patterns.zip
+efa048500f57bae08132ea7b2a1351b3d56694d337a37b417345bd157f037425  robius-widget-patterns.tar.gz

@@ -1,0 +1,2 @@
+f26ba3112dffab375c686918a3bcf33421b48d6a0afdc168c2691e7a610fd8c7  yann-lecun.zip
+cabcdb254afc766980b42526d0771b2433f484681a9efaff548c322fdc81a4c8  yann-lecun.tar.gz

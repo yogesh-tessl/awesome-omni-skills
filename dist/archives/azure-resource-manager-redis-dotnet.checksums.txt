@@ -1,0 +1,2 @@
+b1bd44d043d7539cdec51e8b8a442891ee589d1087c0be06ac9c338b37705e9d  azure-resource-manager-redis-dotnet.zip
+c5e76d6251436c90139091026788d27bf0dfba6a9f4f58bd6167d80fa1b025e6  azure-resource-manager-redis-dotnet.tar.gz

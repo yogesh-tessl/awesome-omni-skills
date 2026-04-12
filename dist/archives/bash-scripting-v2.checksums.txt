@@ -1,0 +1,2 @@
+c46e96ccaba26730abc77b162efa0754c4502b6eb0f6c8c8b10d15568ba9b21f  bash-scripting-v2.zip
+bd4234ca13a223ba0270a05fba42898752f5754a5c752c15c60c3078519e5310  bash-scripting-v2.tar.gz

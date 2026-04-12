@@ -1,0 +1,2 @@
+2a39b886d6fa226c1a2a9193d2960ad36bc5156a2d61e44651e93ca6e0e83d10  debugging-toolkit-smart-debug.zip
+8b578c8333f148205cab81019c113173b574a7d5e3625a3691dfd1fccabbf2ea  debugging-toolkit-smart-debug.tar.gz

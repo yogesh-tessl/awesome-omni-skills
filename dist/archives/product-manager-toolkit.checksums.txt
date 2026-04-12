@@ -1,0 +1,2 @@
+cd77141406ef747bf10216d5b27b93f85b309d63404d7c9c5f4bb260bcf6177c  product-manager-toolkit.zip
+1dbbcbd6687366094fa2b58f34998228a0fe3fc3663359bb934ee75a15a5f151  product-manager-toolkit.tar.gz

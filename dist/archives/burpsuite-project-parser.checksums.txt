@@ -1,0 +1,2 @@
+9f0c5c1652e74f992aefac7d0a05572f5e338c4e840c222d177ced220bb2a3c8  burpsuite-project-parser.zip
+993fa563641c1014072ea4e0641ad29c2f790e94646e2f802f1376f17ec8d1c2  burpsuite-project-parser.tar.gz

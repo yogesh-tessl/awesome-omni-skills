@@ -1,0 +1,2 @@
+7cc8680c108bd0d0aa2cb610d66fe4e9bb5e07a58ba948c38c86a49f1c44e6b6  azure-ai-voicelive-dotnet-v2.zip
+cda530ebc0afc0d47a6a348a7d4546692efcbc87f9ee42207f4be2dc816fbc71  azure-ai-voicelive-dotnet-v2.tar.gz

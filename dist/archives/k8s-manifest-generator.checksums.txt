@@ -1,0 +1,2 @@
+331ea7d6bda4e6b9877f1a30cba6c56dcd70de1bf40d9a02cd57153c7e9a8c9f  k8s-manifest-generator.zip
+253871ef489d3382d513af529f7244a44b57abcdfdbcb53a5cbcdef11f925b0a  k8s-manifest-generator.tar.gz

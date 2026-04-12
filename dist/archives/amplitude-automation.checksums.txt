@@ -1,0 +1,2 @@
+92edc37ff8527f54738c00d898c339ffe20fb159ff6db8a08a3ac81acaab83cd  amplitude-automation.zip
+5e217fac38db6350636d0f20c02e585b0273d2800e66e3aa1514168aa6066edd  amplitude-automation.tar.gz

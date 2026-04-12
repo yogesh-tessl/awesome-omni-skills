@@ -1,0 +1,2 @@
+1e799e45752b7502d2f556e59ed863ff58e13788aa1d82717947ddab1b10cf38  similarity-search-patterns-v2.zip
+ab916931cd3ff2906cc78e4bcfaf9b8a6e53747e40c9982f15245065752f227f  similarity-search-patterns-v2.tar.gz

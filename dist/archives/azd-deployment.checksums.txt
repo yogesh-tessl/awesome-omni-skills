@@ -1,0 +1,2 @@
+71b5d5f44c9fcedca0ecc6accbabe9b06febdf0eb303dac3bd0d5073ce541415  azd-deployment.zip
+9d3992d6aeaf2055284d8de2d192e647bd8f9f10ec614ae1b9d0fc93fe59e8a6  azd-deployment.tar.gz

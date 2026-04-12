@@ -1,0 +1,2 @@
+b2a3d3d4aa3952b608df035cfd40625f0ca2c6214f7cba47e3d1220f9df47b9e  sred-work-summary.zip
+79d06a379da45982416596c1890ea298eba9222e5431c80e92325a3a1e25e38f  sred-work-summary.tar.gz

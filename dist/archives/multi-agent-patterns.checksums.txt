@@ -1,0 +1,2 @@
+4fa2c2793a717114c3a8180f3d63b168d5080f5da8bd8bf7b7d526f530dab1fb  multi-agent-patterns.zip
+a855fc846b20a75997fabdac85d3c1cfd621db29e27138652444c2293ce5b989  multi-agent-patterns.tar.gz

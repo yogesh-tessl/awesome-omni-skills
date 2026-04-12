@@ -1,0 +1,2 @@
+6cf8805d6118b5a5bbca94dcb4b6e7d2f983ccf4cb629dd0f3205fc79ab58ff5  red-team-tools.zip
+64adde195a4b0ea1a42a08d292971ee4acbf4b65542891ac210c20025402b769  red-team-tools.tar.gz

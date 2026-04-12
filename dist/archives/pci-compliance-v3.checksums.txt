@@ -1,0 +1,2 @@
+14c59ff338d4ae5eea97cd57fc7ca4e814e1823984694a46bba6396d827d78ae  pci-compliance-v3.zip
+9699723e7a2123ee15cd18e823b952647033c4c8caeda446e3338adf4c3af0ac  pci-compliance-v3.tar.gz

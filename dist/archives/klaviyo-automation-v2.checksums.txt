@@ -1,0 +1,2 @@
+51b58b19a70bf2154de8a3ce9ec45db79f9cc29c89c2aaea4a9065364b3c73aa  klaviyo-automation-v2.zip
+58f652d2fb4e8d708d10711dca740f0f00677a81d145e4a62fd5fc27be8c0438  klaviyo-automation-v2.tar.gz

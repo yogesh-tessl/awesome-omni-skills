@@ -1,0 +1,2 @@
+8bf7ed926048350d8f6c9af1a571e870c395127144d45d56f1a69fe261f77dcb  react-modernization.zip
+9d9c789e3f7aae70100a13918acbb5397982e7cad07315c7ed6ec7ea705a1b00  react-modernization.tar.gz

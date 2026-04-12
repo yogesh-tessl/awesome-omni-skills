@@ -1,0 +1,2 @@
+1c5d5b36a4d9cfc53dee72cd7e40fee07e9d5440a076ec34fe30bafa8456c3a3  react-best-practices-v3.zip
+ef4bf44af9879a4645a75845f759de7b0fcd8a5da1fa3e23d4c6e3d3b58c4f95  react-best-practices-v3.tar.gz

@@ -1,0 +1,2 @@
+2d5e0bba920a0113fddcedd333e2e14d682f3cb2c42e15021bfaee3667298f4f  context7-auto-research-v2.zip
+51e8b38a179437bbacb9d7f29df4181626a6d8b562007adc7d64df0cdb084f73  context7-auto-research-v2.tar.gz

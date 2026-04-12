@@ -1,0 +1,2 @@
+d1daaabd217dbcead4b66a5177050d125d832e3f1cba3b734a0f1c8d4bf2060d  azure-identity-ts-v2.zip
+a8d629cc4ed606b66eec4eb71712f46e5394ea30b59f76fa5b58915d026f011a  azure-identity-ts-v2.tar.gz

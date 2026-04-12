@@ -1,0 +1,2 @@
+d9ded90a59a431ce456ef406f22a15c33c2235d21245de801d77b4dbaf1e3ab6  bats-testing-patterns.zip
+16006fe8f9c20b46c8afc4513ae220d8a379594ad8861a4dcd1b48db8274d113  bats-testing-patterns.tar.gz

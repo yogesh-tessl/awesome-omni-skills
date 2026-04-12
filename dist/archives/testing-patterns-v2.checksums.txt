@@ -1,0 +1,2 @@
+a55ce85d1f2f551d2fc0c70427059836bc90c12c5992d76a5bebcbdb63695516  testing-patterns-v2.zip
+2e847ff9d2295f26a128404c9d7966b4dfa4d44fe9cccbee0d098b33eeaa95b1  testing-patterns-v2.tar.gz

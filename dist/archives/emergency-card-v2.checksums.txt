@@ -1,0 +1,2 @@
+b4c2ce6f8e0307790829504a7e5380db92b3c81d8cca3920d0af8eac06d8c5fa  emergency-card-v2.zip
+ef499aeb2aa5b0ba95100ccf7c4d3efbea41000f548fc6b9ecd5cb41fc9889c2  emergency-card-v2.tar.gz

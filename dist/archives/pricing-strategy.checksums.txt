@@ -1,0 +1,2 @@
+2ba60c793548b8cd6636cea4be3b7c74066340b53f47dda3cd27e19e142f1199  pricing-strategy.zip
+bc8e7398cb27a7db04bdef9e2f91d5233d3bcdfcea934e9b38c5f8e2a7a2b826  pricing-strategy.tar.gz

@@ -1,0 +1,2 @@
+95a4eb62f21e37c5c8d552a24b23351610188a5f238bbe5781473242e3aed355  travel-health-analyzer-v2.zip
+4cf9e4aa8f656c8bf61c1ce61d2b756e473585b3727ac613c5486fc91b1e4ce6  travel-health-analyzer-v2.tar.gz

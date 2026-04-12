@@ -1,0 +1,2 @@
+81b8c19b3af782d10d99682096373361b5adede7eea0183454962c208857025e  explain-like-socrates.zip
+dfcbf14b5d0f1aa4e2ebf4b2084481846408b8fbf3b53cc3583c0f8926a1772b  explain-like-socrates.tar.gz

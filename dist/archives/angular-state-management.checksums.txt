@@ -1,0 +1,2 @@
+69e9f4df79be7170590f74eec63f952daeae9b0c7ac0461bd10e732f0b787b65  angular-state-management.zip
+3a3c828f9ed06d93a414d75fca67e39575e880c8aa8541a4e0e518a8d3f7f772  angular-state-management.tar.gz

@@ -1,0 +1,2 @@
+7e9291953578dab9f7002fc6ad162b3050ec8cda4de201c54079dbf6ff27d73c  azure-communication-chat-java.zip
+7a78ae10cb22c76c399e407f9cbb289c3d7d46de148af1d4cd33b26fd2813f81  azure-communication-chat-java.tar.gz

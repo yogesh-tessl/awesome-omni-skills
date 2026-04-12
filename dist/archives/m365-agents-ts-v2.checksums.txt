@@ -1,0 +1,2 @@
+7cc531a7d4c9889b99c36d1ff4b3870e9dd4cf9110757ad50afcefff53eb1ee0  m365-agents-ts-v2.zip
+ad83ab2f8f0f1c30d7d45fcdf175a550439fb5fd3875002b606145ea92dee296  m365-agents-ts-v2.tar.gz

@@ -1,0 +1,2 @@
+484e06a3617b525d59acab836d205b72e54e16bf04fb5ea08719f394338c2ec1  azure-cosmos-java-v2.zip
+af2b78768d4929f82f4bf56b1b031acb7c156a2801bcf3e0d4838442d1bd5fad  azure-cosmos-java-v2.tar.gz

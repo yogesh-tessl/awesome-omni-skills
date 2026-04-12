@@ -1,0 +1,2 @@
+5b9fc9390bf60f4097f2feed6d2c410817f057d24570945628c552c5f5d79a24  azure-ai-vision-imageanalysis-py.zip
+e298e152a9e9c5fe476b33021ea9dde681f82fc0bbe41eb400bb8c0cd3cda7de  azure-ai-vision-imageanalysis-py.tar.gz

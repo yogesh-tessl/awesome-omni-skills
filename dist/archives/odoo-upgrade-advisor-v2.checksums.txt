@@ -1,0 +1,2 @@
+470485f8c7b79a3fe0d9ba4b4805e7a689a1c13039b61fc65b1f30c6dec7687e  odoo-upgrade-advisor-v2.zip
+dd111f3e4ede4fe1594b66f896162450ec9d62f4908c3379a752ac5114ead687  odoo-upgrade-advisor-v2.tar.gz

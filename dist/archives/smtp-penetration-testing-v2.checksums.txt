@@ -1,0 +1,2 @@
+64d4e6e607eb0e4f573de28616edd57e4ebcd006bf1e86acc74231358318ab95  smtp-penetration-testing-v2.zip
+522a61b75ba862de609e797c9485d5f9d90f8c09d54d588b02e4384f5afe91be  smtp-penetration-testing-v2.tar.gz

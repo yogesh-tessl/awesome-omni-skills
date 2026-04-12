@@ -1,0 +1,2 @@
+1b9fd7c0b8efa0b8393f58b38509c76c64c3dc5f5278fde15c026f3b8aef9a0a  azure-search-documents-py.zip
+23555212e71b0c18309d1192fcf19e2e20d491bf6273d26af76ed9ab60d0ba2c  azure-search-documents-py.tar.gz

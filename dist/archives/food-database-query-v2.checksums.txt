@@ -1,0 +1,2 @@
+7da2cf52f457908333ad0c675ccb189d11b47091007f782f1b9248bfa60d271c  food-database-query-v2.zip
+f603141dbc03f55e2b550f29641f7dcca3121bd763931db895203db17cb3ec1e  food-database-query-v2.tar.gz

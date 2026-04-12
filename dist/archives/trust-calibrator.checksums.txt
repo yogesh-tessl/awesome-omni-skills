@@ -1,0 +1,2 @@
+c8ef48ae34e583f88854e7b57dda313b7735e7885101b7c02d0d05609da6009d  trust-calibrator.zip
+1ac58b13b3ad0166a50b6436a08e14a1dcfa4c7e45b438a2edd08035899744ec  trust-calibrator.tar.gz

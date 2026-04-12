@@ -1,0 +1,2 @@
+0d08a0ff2976102bd356362c299a8f793f45b5a77b81ba87e7a9524558f352a2  concise-planning-v3.zip
+dec0d99dc7f4e16acae09aa30281dafff6f8eaa13fc534805f0b4f4b8b8599ce  concise-planning-v3.tar.gz

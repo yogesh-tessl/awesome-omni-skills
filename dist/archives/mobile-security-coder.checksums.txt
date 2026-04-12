@@ -1,0 +1,2 @@
+0b232c50ad470d8a9994585486b9123c1cbeedf50d866b6cc2a9e8af06a1d7f9  mobile-security-coder.zip
+b61638f0a899ae22f441f1edf30bed696ffa57e8f811e45f4beb9a388d59ff46  mobile-security-coder.tar.gz

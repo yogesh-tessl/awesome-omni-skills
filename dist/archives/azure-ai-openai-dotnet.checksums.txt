@@ -1,0 +1,2 @@
+73fcb8772c6032ed243e14927ba6a1d42c90edd9c93a10c6cce8a85b123b0afc  azure-ai-openai-dotnet.zip
+e31c88bdd383049f95b8f6ce81d60603982b09cc8b4004c2d5a5c656bad635eb  azure-ai-openai-dotnet.tar.gz

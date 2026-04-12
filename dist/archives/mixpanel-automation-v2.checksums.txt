@@ -1,0 +1,2 @@
+d462c414bdca54efe858e07dc98fd92eeb61850c259ab1802f39913bf99a904f  mixpanel-automation-v2.zip
+92acfc5d7d9fb8df82530e4af79b217e51c2446989568f7e6721e59ef7ddf356  mixpanel-automation-v2.tar.gz

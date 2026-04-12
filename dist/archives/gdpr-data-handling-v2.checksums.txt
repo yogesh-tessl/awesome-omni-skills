@@ -1,0 +1,2 @@
+64cdefd3fbffd904e124d14f67184dcc82daa4cf41c467416abd9dbc2646e3bf  gdpr-data-handling-v2.zip
+4956c185d190fc3c163ec7aaaec40bd01a39b8e8fc97e02242c8ee807e1a7647  gdpr-data-handling-v2.tar.gz

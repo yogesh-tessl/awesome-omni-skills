@@ -1,0 +1,2 @@
+a1c3fc1a56ed2efbb2729935618b27ebd1b8c6b8eecd7ab6dd2fbaead9d26cb7  hig-components-layout.zip
+4a2c1305a3e9e095292aff61ad38c4518f41ea7cb7dd10d7a8165f4a828c7cc0  hig-components-layout.tar.gz

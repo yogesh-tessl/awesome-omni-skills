@@ -1,0 +1,2 @@
+09d5b90c4a7467df1ab1d6311fcca2a13a5c1b3ef2a95c55050a20da532860be  rag-implementation-v2.zip
+75c38a92a3719a9a8891523c5919a22761db70a9e9de045eb2c6b5856e2da6f1  rag-implementation-v2.tar.gz

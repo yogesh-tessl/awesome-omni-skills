@@ -1,0 +1,2 @@
+53fde8578061c0893b6aff55ecfc6c15a4b203ecee05ec12381d97d400767877  frontend-mobile-development-component-scaffold.zip
+88c2b9003dbf5d359e3eef4f1a9a2eceb5fb019d7d28d912ae08d2bc9c5d9f6f  frontend-mobile-development-component-scaffold.tar.gz

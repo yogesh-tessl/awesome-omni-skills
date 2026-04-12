@@ -1,0 +1,2 @@
+9f96cfd44a99735b38bb48ad6c848182e30cbcc0d9899221286d98eb7ff9e8bd  shellcheck-configuration-v2.zip
+1f14347aeee860781e65633cca2c4e4dbfa306aae2b583c09ef32dbe010c8fe0  shellcheck-configuration-v2.tar.gz

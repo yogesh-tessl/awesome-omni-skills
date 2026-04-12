@@ -1,0 +1,2 @@
+792d5ca6062d2baec6b20bd67c1ae2f6fec3a519a5fb508c64e126c8ebfb0553  firecrawl-scraper-v2.zip
+360f84ccd760b416c2f6c187ec9d91b7a060da30215782e5a22c0eedb73b825b  firecrawl-scraper-v2.tar.gz

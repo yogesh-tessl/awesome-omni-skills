@@ -1,0 +1,2 @@
+a4e65d17029da6ba566c05039bc0dc18e9edc1bc5c5b0189d59403e252aa732e  azure-monitor-opentelemetry-exporter-py.zip
+0c8f1a2b61074e1582f6f59b5ad79fef671cff88951b5190ec48ec5a8eeeb496  azure-monitor-opentelemetry-exporter-py.tar.gz

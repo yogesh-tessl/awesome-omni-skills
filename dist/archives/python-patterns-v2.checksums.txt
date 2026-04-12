@@ -1,0 +1,2 @@
+0d50d968bc5df503cd7f1217f6733a39ca46bfd0d33d321f0deb5ef2471cf2e6  python-patterns-v2.zip
+384b8caab350f0c58c65438231dbe2bda57229b27acc147483830aca764d2f61  python-patterns-v2.tar.gz

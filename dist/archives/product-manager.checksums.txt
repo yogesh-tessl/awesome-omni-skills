@@ -1,0 +1,2 @@
+0eaa5575faf79f46cdc4530ae51dab2ab4e04b7e3f74b6a0fa387b26679a8ddd  product-manager.zip
+4606a59cf674047db6064eb938cd87eee74897b772bb2fc7742dbecae6e3e24a  product-manager.tar.gz

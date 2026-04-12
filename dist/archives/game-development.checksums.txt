@@ -1,0 +1,2 @@
+40cd757f5cfcca67dcbec0f7ac19706ae8f3229822a0c8798d6ef50127bb87f5  game-development.zip
+1c44a9195a818e340b3fc2d87faa6a3c5adb73503631d3c33f1e4feb0a5e20d2  game-development.tar.gz

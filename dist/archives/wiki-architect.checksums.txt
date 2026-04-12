@@ -1,0 +1,2 @@
+99926d8447147d732718b12e6fcfb94cc9e319caa4e555e88cfabc979d2ac0b1  wiki-architect.zip
+64c13eab0dae060d40e20c53bc4f1cd06203ad10d03b5d63cbf9787c22ef4733  wiki-architect.tar.gz

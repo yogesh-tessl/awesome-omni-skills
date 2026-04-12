@@ -1,0 +1,2 @@
+f45d925f9ca0c6bb8821d6de09b6733c2530bd303dd42d6a125a3ee01fc8d54e  bitbucket-automation.zip
+270506b7b85366a2c20bc8f0397cb13ba99089e6217f41b7b271165223e69346  bitbucket-automation.tar.gz

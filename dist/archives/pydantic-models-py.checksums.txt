@@ -1,0 +1,2 @@
+bfc16bd082d384f87647ed3515e293361e823d30b3f1bd8855c2f4efdcc0b1e9  pydantic-models-py.zip
+6b58a0fa92a881e7da40db9bb7263cae51d0e661a03fa75b4ecc8aa32a7d226b  pydantic-models-py.tar.gz

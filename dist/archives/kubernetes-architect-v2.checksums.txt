@@ -1,0 +1,2 @@
+0aa1204fe608f072951a64fda3d63edf1e780a85b920b348da393bee024e697a  kubernetes-architect-v2.zip
+7ad0dd16c1956013bc99b9b2bb6b87dde7a147287063bae4358b549d6e10c372  kubernetes-architect-v2.tar.gz

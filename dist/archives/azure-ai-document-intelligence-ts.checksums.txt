@@ -1,0 +1,2 @@
+1d1059bd722079b32da71ae6fb82fd24fb4691d242584d0e7c474d86e49b319f  azure-ai-document-intelligence-ts.zip
+f0b29235dad26f100e5fbfc7c12400c82cabd6d9667e015af2044dacf5683a87  azure-ai-document-intelligence-ts.tar.gz

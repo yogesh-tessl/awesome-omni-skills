@@ -1,0 +1,2 @@
+f257801e090d2771cc9283e9008acb47d0e507c5f258cd0b8aa6934f7c8d3258  azure-appconfiguration-ts.zip
+5e8078b8ab07f94cb38b414f0678a54c5bd912d7adc5f7feb5489f0d356ae559  azure-appconfiguration-ts.tar.gz

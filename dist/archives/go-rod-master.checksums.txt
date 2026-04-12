@@ -1,0 +1,2 @@
+e0f6ac97dc7d0a02f02f98fa4c0f5ad16085e3412b6115ea0afbd61a5692afcf  go-rod-master.zip
+67e93c7cc676f4312f4d0777893a0da41859ad98131d05ef08185ce1d70fbfdf  go-rod-master.tar.gz

@@ -1,0 +1,2 @@
+ca160329ddc9d9b7130a82c1c3bfba8206e7f05fab25e744569472cedb91daf2  playwright-java-v2.zip
+41da5ce8ebe2ccd0c63a437cc99fbefc404eedfe7802f00dfdadf4b1a83767a1  playwright-java-v2.tar.gz

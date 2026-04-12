@@ -1,0 +1,2 @@
+9d2f6d62f58f8735e6f8f261417d300a43639c949a515ec822e1fd90b6efbd29  notion-automation.zip
+a27ff39ea118a621a5fd8aee1c964936576f005df73fe2693897e89ab7afb25c  notion-automation.tar.gz

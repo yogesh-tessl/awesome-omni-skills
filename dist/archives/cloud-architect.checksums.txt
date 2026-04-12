@@ -1,0 +1,2 @@
+d9c05c02ad6f0373b913aac922dcf0170e9b80701a5df604a7dd7fb0d99cee5c  cloud-architect.zip
+51e2cbbbbeb6565798a86bdae5dbb7c7395cce42d20e5fbf3008e66e929f470f  cloud-architect.tar.gz

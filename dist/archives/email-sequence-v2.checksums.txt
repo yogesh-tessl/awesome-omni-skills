@@ -1,0 +1,2 @@
+d9194a13c6fc9c612a1074ac133d7bcf20f325b6c54f79cb5b3bc1b06e24ed0f  email-sequence-v2.zip
+9cb81635c6df17358fccb59723d9b31daf6cbf5310b1f8d509f2a55c3412a32d  email-sequence-v2.tar.gz

@@ -1,0 +1,2 @@
+9e78cdc924b1fad783cff19b3ca2c0022686a612aae64c9f3314d05500c03a34  google-calendar-automation-v3.zip
+10b1fe69d6f797d195faac587385b88ed53d50fcdf847a6bd945dd102cf97e20  google-calendar-automation-v3.tar.gz

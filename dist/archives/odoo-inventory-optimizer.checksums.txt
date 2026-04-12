@@ -1,0 +1,2 @@
+e90ab60f0d6b8e20c1ccac873800a2575ffbcbe9e9b3f6c6e131bf13d9b19489  odoo-inventory-optimizer.zip
+1df82c4f5601bde46ce98b2a7dbca259cc4e6334c5c98e3a4e076ec9074af937  odoo-inventory-optimizer.tar.gz

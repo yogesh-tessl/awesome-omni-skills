@@ -1,0 +1,2 @@
+88396c2ea43d7293ce26e7ade954793d7299b5ca650dd1608f62d7ac35e5c826  progressive-estimation.zip
+0ffa3a489040a0b1a66507a00a65d58e82c4854c592c4680c857f8b5280a99c7  progressive-estimation.tar.gz

@@ -1,0 +1,2 @@
+ec18976fc082a67afc370338f2b1c7ed8f63c5f2ad21c116652d693ce1026845  memory-forensics.zip
+d4cabc8f9e276ec2712e243ff67f4d40c17679777504b4399db9fa71c3f33419  memory-forensics.tar.gz

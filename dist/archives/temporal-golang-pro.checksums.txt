@@ -1,0 +1,2 @@
+3e2fdaa4658708ed7dbb82ce35352143ca0c93fbeef5decb49bd4e14a5509dea  temporal-golang-pro.zip
+6cf3beff1177c97180b16ea13533dccdcda94027fd218c863144b44f262760e5  temporal-golang-pro.tar.gz

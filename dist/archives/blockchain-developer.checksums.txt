@@ -1,0 +1,2 @@
+3eb5ccd404edd35742ee839890afd57328236c3162a4f2261182efb09262c225  blockchain-developer.zip
+ae121c9bc3e7ce70e12dd7c0e07a353f71714c5aa48fde51349739136b17ac9d  blockchain-developer.tar.gz

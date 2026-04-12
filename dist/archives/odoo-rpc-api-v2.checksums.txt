@@ -1,0 +1,2 @@
+aa99bf8c3d1b33109809870b66b4a711237ea565ea2845accccb1ccd6b92e527  odoo-rpc-api-v2.zip
+633e7e01d79ee3bc9c273c065b1a2bbf2e6c7a755065ac1b812566d37f7cbb78  odoo-rpc-api-v2.tar.gz

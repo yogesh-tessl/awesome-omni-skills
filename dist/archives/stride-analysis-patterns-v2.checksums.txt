@@ -1,0 +1,2 @@
+f7ffcbec2e619a1d3883f60bad1ce2f6a8bc2e8d52090751da9159f9ad3aeabd  stride-analysis-patterns-v2.zip
+80daa1a7c00bc56fa326cb295334e142b01f795bda221b92962475317dbd20b1  stride-analysis-patterns-v2.tar.gz

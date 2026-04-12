@@ -1,0 +1,2 @@
+f09fe1de800cb3bb5538464f327c513c547d8defe5726e9ac915daf2a55ff8ef  azure-ai-voicelive-ts.zip
+869e5add4786d8e1207df3ee620183f4733bbdf8dc6eeef5ea1e9b86ea474cf8  azure-ai-voicelive-ts.tar.gz

@@ -1,0 +1,2 @@
+0821b34dd59c9595ee31ff477bc8d46906eb1400880863efb436c52a1be0f7c3  varlock-claude-skill-v2.zip
+ea33d4affc712c409feff704451152f999c1a2f8977237447cf254080fd41dbf  varlock-claude-skill-v2.tar.gz

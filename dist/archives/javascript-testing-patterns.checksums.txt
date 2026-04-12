@@ -1,0 +1,2 @@
+5839397b4f16d059108a07a9756f806e8ec98b74639ca56297b327f28e9d39ad  javascript-testing-patterns.zip
+c4ea318ac4721f4ae573d06df427d0884c9119b24ff82fd59d61b29b58b0cc92  javascript-testing-patterns.tar.gz

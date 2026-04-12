@@ -1,0 +1,2 @@
+750c7e0a14ee2589a0edb61355c219a120d262f48fb2944804182d1296148d73  api-security-best-practices-v3.zip
+f6a8459c465f845d3956072f569bc0edf07950561c633178a73ddd4c47ba6059  api-security-best-practices-v3.tar.gz

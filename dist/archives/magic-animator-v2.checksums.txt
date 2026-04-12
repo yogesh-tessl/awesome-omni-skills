@@ -1,0 +1,2 @@
+191b9ac099fc801963db37063479c37fdcd5e8db4344d31f331048c2ffed0d09  magic-animator-v2.zip
+1ac2b60a5be2bb6b69050d90ca32ca6f23b46d8170e86100c8a9013b5078cbe2  magic-animator-v2.tar.gz

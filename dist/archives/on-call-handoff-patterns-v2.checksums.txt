@@ -1,0 +1,2 @@
+51dda5489a80263d1c57fbddb24aa999c28bb03ea10c514075c6c110651a6e24  on-call-handoff-patterns-v2.zip
+3e7e71e68b9a6c4a8496795fb4b03d1786c4c71d8fed2f145095185eb13db4a6  on-call-handoff-patterns-v2.tar.gz

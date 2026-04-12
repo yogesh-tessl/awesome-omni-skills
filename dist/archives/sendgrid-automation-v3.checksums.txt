@@ -1,0 +1,2 @@
+e110a8c0102b61ed126edc72bdfd223fe8df435855f837d903949b87ffaeeb15  sendgrid-automation-v3.zip
+c55d793611e1eda1272529649874f3b672779ae72733645756bb158a0e9c7248  sendgrid-automation-v3.tar.gz

@@ -1,0 +1,2 @@
+563c9dab594aca247145f4ddaef472ecb6614244108d4d40a4b78cc679024b64  outlook-automation.zip
+a842422e02a06c0a99de981f0f5f60a7f0705e57dffcd9ced86d722005b1713b  outlook-automation.tar.gz

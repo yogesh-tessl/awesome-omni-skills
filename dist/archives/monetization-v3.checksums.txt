@@ -1,0 +1,2 @@
+e95d16f7099dddd0b99ef7b2f44ff94029256c7231850088ed2c669cfe17e3c4  monetization-v3.zip
+8110966329cae4cd460bbf86608bbba1ab8a4977d4f41e4a9a5dab8606b0b518  monetization-v3.tar.gz

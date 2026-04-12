@@ -1,0 +1,2 @@
+ac6f6f9c970b1d00c3af5bc92d07e456a9388774beb36779d7edf55ebb4c652b  startup-business-analyst-financial-projections-v2.zip
+74fe14806d32997d3ce778e62b47d6d3886f49f9b8ba0f8f86374118483ae182  startup-business-analyst-financial-projections-v2.tar.gz

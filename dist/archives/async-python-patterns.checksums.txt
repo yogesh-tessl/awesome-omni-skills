@@ -1,0 +1,2 @@
+0632c101da9392540252659ccacbe28f890b954abd962e9ec29716aa4d4ac7f7  async-python-patterns.zip
+359504fca3c461567a1ce442d263e4068e36814d67d74f86c7aa6d7b6d0e87c4  async-python-patterns.tar.gz

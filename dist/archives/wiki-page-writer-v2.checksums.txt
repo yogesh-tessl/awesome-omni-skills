@@ -1,0 +1,2 @@
+72e891f964d530319d194c57f5308c7e3b16ed7d3b8cb66e113668b3d712fa0f  wiki-page-writer-v2.zip
+2a64c8f887085c097469fd4dab37f41b68f768210b30ba3c45d977e5f109acfa  wiki-page-writer-v2.tar.gz

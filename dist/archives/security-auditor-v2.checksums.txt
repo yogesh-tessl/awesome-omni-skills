@@ -1,0 +1,2 @@
+0512738e5eb51bf79f1f2866a300ab6c249f433ba823572f6a63ebb6935ffa8b  security-auditor-v2.zip
+aa662d5c016216ac19d144c261e9bdf54fa0c77148f022a40638e7b075f9d23f  security-auditor-v2.tar.gz

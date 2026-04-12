@@ -1,0 +1,2 @@
+ef0334d348635fddb438bc33612f77e43fe8a4dcb324cef5b32fd7ee30c52c00  vexor-cli.zip
+9d4afef76d8664711066bfa554e5cbe88262f3cf7d1358551c78fbac8df4bc2e  vexor-cli.tar.gz

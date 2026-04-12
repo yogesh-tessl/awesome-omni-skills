@@ -1,0 +1,2 @@
+df952af82b01d73d8e4bfcb7fa317a7288c1df421bcea17b901c5bd6348dd597  seo-forensic-incident-response-v2.zip
+1e47a1164f974ed2efd3ce1bf8d8c0387d63fc335513823627114d40a8b7c75f  seo-forensic-incident-response-v2.tar.gz

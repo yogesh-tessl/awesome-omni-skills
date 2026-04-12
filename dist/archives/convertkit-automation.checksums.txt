@@ -1,0 +1,2 @@
+ddb135ef9769e738c483edb8e89ae95a2d39c9f06a100d0ce42e23d325ac583a  convertkit-automation.zip
+b32baa4a80cc8bab7eecbec76208c9e483fb2eb4c123f0451b554b00afa7dbf1  convertkit-automation.tar.gz

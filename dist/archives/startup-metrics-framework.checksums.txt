@@ -1,0 +1,2 @@
+e737527d72146ce99e0cbd016bb975a19f2ad297d4f62e2a50354b91ba1efd4e  startup-metrics-framework.zip
+ac933211a67087568895bb82dea24ad9566b79449021adf95405f723f5715b61  startup-metrics-framework.tar.gz

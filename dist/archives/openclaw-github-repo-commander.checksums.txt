@@ -1,0 +1,2 @@
+1582ef07e237be4141bd62c2c9ad9cb2874800fe1f138386f4d877a18bba71c0  openclaw-github-repo-commander.zip
+f12b902c291ca0f8797ad8b195cc837786cf234acbc2d3bc4ecbdbcae9a26f9c  openclaw-github-repo-commander.tar.gz

@@ -1,0 +1,2 @@
+6e68cb2ec7398324e6b07bc1baac6d474a82db91bf1f0416d49643c612c44bbb  vercel-automation.zip
+921d21182eb94a273be907eca3b58a94c8b8c93745165d39cc9ae08bfc8386e4  vercel-automation.tar.gz

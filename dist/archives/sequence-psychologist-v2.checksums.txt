@@ -1,0 +1,2 @@
+06689f09c8bdb0e45b696331d30272a5d66799c0158d7afaeb76a4ebad2ff1a2  sequence-psychologist-v2.zip
+b7535da5d4c6541ed90cfc90d72ed11acaab6310bc9c438274e3b5a0cf94a52f  sequence-psychologist-v2.tar.gz

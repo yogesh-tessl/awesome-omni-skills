@@ -1,0 +1,2 @@
+d1daa410c293192a94b783ebca6e6cb29639d2e6e551256e7a45b669dbbec79a  canvas-design-v2.zip
+9bac7a4928544f10d1cbcac446a6b84374e6dc3320b56fc32c10e0509c8c2cd1  canvas-design-v2.tar.gz

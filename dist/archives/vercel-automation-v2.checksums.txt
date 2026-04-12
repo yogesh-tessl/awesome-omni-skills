@@ -1,0 +1,2 @@
+d0386be00b797e02172c8f7a659f5f8dc7a3302a1f06c314d8063b37a1ac088e  vercel-automation-v2.zip
+bfad986603cfd7ef0f9ed9d30d45a3635e327682b57c73165cb8865c372d36f3  vercel-automation-v2.tar.gz

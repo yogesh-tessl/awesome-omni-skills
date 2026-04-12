@@ -1,0 +1,2 @@
+67d12baaaf5278d4fa956c4712c7d634f6b7ecdf28c2c607b11a64b8ca8c2130  error-handling-patterns-v2.zip
+9c70928675c8b1bf528904b8a7c788a4cc15a6f150cbd9a1eab8fa440401ea80  error-handling-patterns-v2.tar.gz

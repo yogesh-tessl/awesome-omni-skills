@@ -1,0 +1,2 @@
+5d62c1bdb8a7e760b1a04e31a537c830465c478efd13fdb5e97898ae81a4111d  azure-ai-projects-ts.zip
+12b2bcc3f122e4f2da9fc1d9bbad89543d09f2de767a46def9d98b09ff4d7cc9  azure-ai-projects-ts.tar.gz

@@ -1,0 +1,2 @@
+ef3ac2bbe0a128fc916c106a5f00f6ae315ac8760fa94f30598bdefcec5db0d4  haskell-pro-v2.zip
+8b4b00a7be13596ec700e6aa1e359d19a87bbe7a01baaca431b02844cc6dfc6b  haskell-pro-v2.tar.gz

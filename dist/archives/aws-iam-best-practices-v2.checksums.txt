@@ -1,0 +1,2 @@
+0b9c321c5599f9a7f5f14f501a49e6fef461a78687774f38f31e04c8b1b93c5c  aws-iam-best-practices-v2.zip
+bf39f32c3aae58450bc6c2e104eea1235b143a2c9af66832965a377e854318b5  aws-iam-best-practices-v2.tar.gz

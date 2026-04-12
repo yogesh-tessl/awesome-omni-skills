@@ -1,0 +1,2 @@
+95d4a02b133ba023ebbac53a2ab36b8449f29bee307c6d7a333e7e3436459ae6  azure-identity-py-v3.zip
+31c1947aa4805eda64b152148907429afcce1046389d25e47d12afc136f6320a  azure-identity-py-v3.tar.gz

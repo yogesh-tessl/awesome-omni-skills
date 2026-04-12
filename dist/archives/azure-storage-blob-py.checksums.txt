@@ -1,0 +1,2 @@
+31a7f97d7a5e658457e913725de1d9ad733b88c0318fc7a29d8ad2165972100b  azure-storage-blob-py.zip
+2a18a8d380f0fba561881616594d073b1a5c495f0897d963b1d7bbc2b4e8bdb4  azure-storage-blob-py.tar.gz

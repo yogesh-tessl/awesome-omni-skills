@@ -1,0 +1,2 @@
+469c67ae705af9ac34f36d4e100e627f50b058ca9d82c22da9e24b6a25abfe90  azure-resource-manager-durabletask-dotnet-v2.zip
+8c852803aee5e11f8d2e47ac7b82a177437d268eced4d762766ff80d98a55690  azure-resource-manager-durabletask-dotnet-v2.tar.gz

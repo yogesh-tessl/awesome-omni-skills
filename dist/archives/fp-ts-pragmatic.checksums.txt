@@ -1,0 +1,2 @@
+ee9f85f006e941fc72abdd7684197a8c187226291b68a5ef7010ddc259dac98d  fp-ts-pragmatic.zip
+65be06106ea33c81a0f8d0d745d6a1fda3528a84f6887797169ad3e6ece9f174  fp-ts-pragmatic.tar.gz

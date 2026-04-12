@@ -1,0 +1,2 @@
+b75b31f407cb0bd9ea474811f5cbe0e2b4434edd698ff99f51a367a43ed1dc57  azure-ai-translation-text-py.zip
+2bd034b3d8056c77a1fb729d43b593deed612a4481f9ad5cd720bc46eadd3387  azure-ai-translation-text-py.tar.gz

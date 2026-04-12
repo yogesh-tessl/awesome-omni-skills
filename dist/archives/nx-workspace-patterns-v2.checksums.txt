@@ -1,0 +1,2 @@
+80e118f3e71864d0b47b25c9f1964e68a385d35d3a3bdf315c59c0c71477e025  nx-workspace-patterns-v2.zip
+578c6ed5000b9ea29763f3d8ae228f34fb74761487a880461ac7eb43073d0f53  nx-workspace-patterns-v2.tar.gz

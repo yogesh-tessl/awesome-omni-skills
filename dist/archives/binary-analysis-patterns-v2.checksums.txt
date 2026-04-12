@@ -1,0 +1,2 @@
+12ca183d3a09de78beedffdf7a9dba485c96c08cc24026f1994cab0435c844e2  binary-analysis-patterns-v2.zip
+b92c202fa9aec6158ab7f913bbda00cce6357b468665b5d7adb5ab20682a6b40  binary-analysis-patterns-v2.tar.gz

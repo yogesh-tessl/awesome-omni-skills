@@ -1,0 +1,2 @@
+caab0aa961d3c6bac1420c51dded0e3a65ef78518c1282e13d3ed70a7ded596a  content-strategy-v2.zip
+7fe674b0210cc1b9b7192be9b25ad72b6a53b1ea9536a953a6827757d180e5d1  content-strategy-v2.tar.gz

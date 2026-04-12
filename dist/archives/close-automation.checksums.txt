@@ -1,0 +1,2 @@
+e3c6467fa2415d02e3ed1b23de43e0a6cae76b48d92ce675534d319fbc253d04  close-automation.zip
+d11346d592b638196616680a7b20f1778da05eaccc37f020db6dcc9c343a6369  close-automation.tar.gz

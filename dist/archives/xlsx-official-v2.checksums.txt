@@ -1,0 +1,2 @@
+dd7f017cde9257c0fefbeebbdbedcdc4ae50c7cc2661ee0ced264c5dfa5d6115  xlsx-official-v2.zip
+3e8120e722e681879de40bcef416ce434b77ec5b23e7803af83e1305254ac01d  xlsx-official-v2.tar.gz

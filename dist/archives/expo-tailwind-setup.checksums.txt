@@ -1,0 +1,2 @@
+4a24b598d835d33f9f3fc76a3009480d0f4cfa7357ccdd304fcb341924ce71a9  expo-tailwind-setup.zip
+b5c596f8bb885397b698c7ee5035801456e25b75e9d1770b40bbb0b5fa11400b  expo-tailwind-setup.tar.gz

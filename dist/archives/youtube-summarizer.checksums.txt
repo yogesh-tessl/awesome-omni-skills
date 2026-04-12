@@ -1,0 +1,2 @@
+a11d28db7ee6de753ff9e7fdcd9db40ab66d65f68fd4aba9474385927d13e724  youtube-summarizer.zip
+6736186f8476a5d34d32306ab352febac44a028df20eceaa5da32a17296b908f  youtube-summarizer.tar.gz

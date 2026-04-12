@@ -1,0 +1,2 @@
+209196d15983aa6b8a49bcf8a42f1663fa5b060b78eb24eec9c9017482d95ee2  tailwind-design-system-v2.zip
+85d0657919d133782d7d9846f5ce3066f4b095d604a01d04952c624831fdbd5e  tailwind-design-system-v2.tar.gz

@@ -1,0 +1,2 @@
+962f8edd6f88fac8048d3a3857071fc258cde9220a87fe49e1f7ba0350791dc3  competitor-alternatives-v3.zip
+0cb9a4150a729a663e8536d6409c1215c5d8cae2adf5cfe9ee84570a2bc0648b  competitor-alternatives-v3.tar.gz

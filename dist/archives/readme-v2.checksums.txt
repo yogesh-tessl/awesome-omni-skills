@@ -1,0 +1,2 @@
+d08fce6f7c889d5356a8b6ccb714d3ddcd7a3ef9b580a1c25729dbf108a073d0  readme-v2.zip
+62511a0c4cf064b9f6fdeb76a7d58bb5b963b8ae3a06991bcd0fa006b1485fd4  readme-v2.tar.gz

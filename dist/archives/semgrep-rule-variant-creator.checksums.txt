@@ -1,0 +1,2 @@
+36af92eb201217ca38cebec2ed489162f28b32fa315bd7fd7546c457bf33802d  semgrep-rule-variant-creator.zip
+919c28cf000d8e36f7e7c61bb656479d97b25d57ed01388e5e2361b7ac7c10b8  semgrep-rule-variant-creator.tar.gz

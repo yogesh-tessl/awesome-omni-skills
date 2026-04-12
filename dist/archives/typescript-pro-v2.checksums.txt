@@ -1,0 +1,2 @@
+40fde3e4de73c43ce66e232c5c3cbf6624d5dd92848c82b5aef658f4c3d926e2  typescript-pro-v2.zip
+f2d087c88a6cf2f908a0071411d93db8c54933647e6ca5c8ae2d84bfb9ac36cb  typescript-pro-v2.tar.gz

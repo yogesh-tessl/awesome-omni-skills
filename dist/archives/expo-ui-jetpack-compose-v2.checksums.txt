@@ -1,0 +1,2 @@
+35b4984d98840395182a7ad496dd97a4c127b481f47007ccf4c75755f2226fda  expo-ui-jetpack-compose-v2.zip
+a5d40d35398a316db3cfdcdac2b15212785998697e6a4989de18937da8f7bb89  expo-ui-jetpack-compose-v2.tar.gz

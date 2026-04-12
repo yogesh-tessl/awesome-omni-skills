@@ -1,0 +1,2 @@
+06cca0ed5ef57706cfb4fce062c470df510daf51b7b43fa24a61813816c451bb  azure-mgmt-botservice-py.zip
+760f24f128882cb41cf0406bc254676a42b5c05e3a0487487bf690a257e7ed00  azure-mgmt-botservice-py.tar.gz

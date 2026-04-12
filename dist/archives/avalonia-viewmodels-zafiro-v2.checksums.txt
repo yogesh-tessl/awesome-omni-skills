@@ -1,0 +1,2 @@
+ff81a04765358cfb48c13517b3aa15462392734b22869f73edd3d776b13d305d  avalonia-viewmodels-zafiro-v2.zip
+15e1bbe14a9b42bcff55ede23a7d001ad7785a134b9da31c43c9b4648e12bf91  avalonia-viewmodels-zafiro-v2.tar.gz

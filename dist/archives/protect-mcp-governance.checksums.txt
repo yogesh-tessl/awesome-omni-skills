@@ -1,0 +1,2 @@
+6d646414b608aef814424d9fb636ee21206444c39575e5b144ca1cd70c4e44d8  protect-mcp-governance.zip
+b2a473da77ceb0e26e4fe1cefd8737864b54afda260ed580c3d63aab5caddf1c  protect-mcp-governance.tar.gz

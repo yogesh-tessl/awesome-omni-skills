@@ -1,0 +1,2 @@
+c96f68ae383c4c6d026d0cd96df35b0af21c5256355f975706e0bbeb01c81141  design-spells.zip
+c60c3aa77a3bbcc163b986bae83c3b7940c657b544400986de0c7a97ac48e48b  design-spells.tar.gz

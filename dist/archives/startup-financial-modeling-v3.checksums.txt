@@ -1,0 +1,2 @@
+e7f5e498d1effc3e77a433f22711de336aee31afdfbdb4cd70d40e76c4c71fe0  startup-financial-modeling-v3.zip
+1388f230e9fab8bbc8c48d66c554742cc81161e20a7ffa41f227d4745b755185  startup-financial-modeling-v3.tar.gz

@@ -1,0 +1,2 @@
+2c6f3a02bc72acca4259a641032fdcc0089f572dd7d468c77966c39134ce7687  deployment-procedures-v2.zip
+98ecf9d524af5cbba565ec634da355d2be65ca03a718efc6e57cbae8704bf04d  deployment-procedures-v2.tar.gz

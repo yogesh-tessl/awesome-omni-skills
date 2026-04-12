@@ -1,0 +1,2 @@
+785fa0b5831edee5d7178eaa108fc7f16ef2849750e921cdf907de9d01749528  hig-components-content-v2.zip
+f41b7331aa5c17361bfeef9f5bd1a3b659d5f4dfe86d87d11457049e3f5c472b  hig-components-content-v2.tar.gz

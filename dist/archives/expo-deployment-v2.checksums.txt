@@ -1,0 +1,2 @@
+d5a0ef0f67b58faa1fd2a2654aeb1510977031871e9ce896f7d04e529598ceba  expo-deployment-v2.zip
+4df1408e953ae5abec5f6d96ea9a9ecca417a0fee863b3b538d93505d475d616  expo-deployment-v2.tar.gz

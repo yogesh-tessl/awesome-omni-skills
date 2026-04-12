@@ -1,0 +1,2 @@
+1a7e0ee59c918e3a3c38a4b7b3155aa1826a7f35210c06021b3c47fac1a90be8  web-design-guidelines.zip
+307777bccf609ba3063b01b4fb8032ff229b4d2a3ecf7aafb64cbe850c40418c  web-design-guidelines.tar.gz

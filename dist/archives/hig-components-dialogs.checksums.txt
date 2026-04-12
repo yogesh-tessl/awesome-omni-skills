@@ -1,0 +1,2 @@
+bdaeb1848a55d3de7d858ceb73ecc24eecdaeaa18cfba962e8d1a8719554b13a  hig-components-dialogs.zip
+3fa04683d4ecc0cd6677cc47cb1c0448f552af3d73d685ca7baab023ba8d651f  hig-components-dialogs.tar.gz

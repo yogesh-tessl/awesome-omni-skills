@@ -1,0 +1,2 @@
+ce63e0e4b9579b4df1ad25feaf42c0a5664c358fec157b8d33f7a2d3ffa0273f  mcp-builder-v3.zip
+2acc7508d094f2e01273ca0dce16876e0c6a2e95f96136c22d8b6ce9bdc9245c  mcp-builder-v3.tar.gz

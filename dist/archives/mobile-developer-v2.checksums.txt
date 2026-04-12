@@ -1,0 +1,2 @@
+1d3c478d22003d1e7ab3d5a271995c6a15dd451b2295a11156c5905e7fafde0c  mobile-developer-v2.zip
+64453de2de586bcf8c96ba093f92df4ac370853d31f32027cd52d2a8da43101b  mobile-developer-v2.tar.gz

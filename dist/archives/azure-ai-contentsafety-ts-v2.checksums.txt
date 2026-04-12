@@ -1,0 +1,2 @@
+2cdb72a6dc169e8d55c86fa15c732f7349deecd6a856ac507bfcddf6defc71a2  azure-ai-contentsafety-ts-v2.zip
+bcd9cf688b43de58df5b4a8e36744ee3174bd70713dafbb192a5450b3d7955aa  azure-ai-contentsafety-ts-v2.tar.gz

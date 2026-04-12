@@ -1,0 +1,2 @@
+ac5ebd6431c5a10cde68bdbc7a6d2d4442c033f881b390c47c661a7ed19a7ea2  daily-news-report-v2.zip
+a30c8433d677df8aa5762928cdd102418a21141b8b6ef960bf988e916da20ba1  daily-news-report-v2.tar.gz

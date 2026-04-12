@@ -1,0 +1,2 @@
+63e3a1ff5b8a1f1c525794ef76f03e93f1e259aaba77a3df9d341b91ed49bf53  frontend-dev-guidelines-v2.zip
+87faa6ebcdf09e39f128c5fe1c6b30158453e9e8d06b7a6259175e2950c668e6  frontend-dev-guidelines-v2.tar.gz

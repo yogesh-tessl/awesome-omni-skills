@@ -1,0 +1,2 @@
+a2a48e78b64dbf4478af52f015e41bac01ce7e59fbc08d5961d3baed97945f8e  graphql.zip
+c2b16d87d008ef3699df9e6f163a58fea03d46a21fb89d1ba81b91044876f5a7  graphql.tar.gz

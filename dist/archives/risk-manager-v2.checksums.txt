@@ -1,0 +1,2 @@
+9d61ac0be24cdc2fb6a2e94e2df7dff12b87442c73566b21d6662ab4d9768028  risk-manager-v2.zip
+1d37f6f2ddd5b6ce2be5775db53fd7f009f5a31ac1c4846cb0a72ef44901c10c  risk-manager-v2.tar.gz

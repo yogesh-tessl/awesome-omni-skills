@@ -1,0 +1,2 @@
+0a7995a81038cc1b91f82db95a8ed52b69f0392758a4ad5c408cc8571f76f933  azure-monitor-ingestion-py.zip
+c24ac3e788484c12c14717b0c774e65a69f630e53d0f5d773f860e81767e0657  azure-monitor-ingestion-py.tar.gz

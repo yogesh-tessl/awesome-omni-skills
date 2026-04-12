@@ -1,0 +1,2 @@
+c8a56b137680a45c8ebf224ab6cce60023b854752f121a0d83d9cccf6d930094  kubernetes-deployment.zip
+3a1693a982d2bcae6d6a7f62f995f9076680d6125514a9a30bc64e743d336c3a  kubernetes-deployment.tar.gz

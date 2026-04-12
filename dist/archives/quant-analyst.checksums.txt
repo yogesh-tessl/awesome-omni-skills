@@ -1,0 +1,2 @@
+dc6981d38a9177393321bcda0d851b4f2616ec25c9d0ffecb9688cc32d895df5  quant-analyst.zip
+6865ce221c403882020c3b62d2a8e67faaf1f5aa2c51f30298e759cc403d0a0b  quant-analyst.tar.gz

@@ -1,0 +1,2 @@
+27cdd9ba4c962f5d5eb7c91cf85902d56782f2337cbfc8e1d981c4bd408251bb  behavioral-modes-v2.zip
+4c2d3d3a11461887cdf182a2f88ec93377a776e66515482b830e75b48c1023dc  behavioral-modes-v2.tar.gz

@@ -1,0 +1,2 @@
+e745afcb941d9ddadad9f147d1b877a785f946ff9681abd742cae62813084dc3  competitor-alternatives-v2.zip
+ea9f1d2be7ba6547a9000dc0946caf5b549e984ebd443f16428b075a1ec04f00  competitor-alternatives-v2.tar.gz

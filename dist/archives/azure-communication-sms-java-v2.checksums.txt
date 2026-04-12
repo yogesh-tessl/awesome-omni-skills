@@ -1,0 +1,2 @@
+3bea35d1d85b9f248a8b537a4efe6b575d23792cb37c29213ccd923f88968262  azure-communication-sms-java-v2.zip
+02288799d7c6a1e2d0d762041302dbe09b70d5abd879e60d981943cb17e9e9df  azure-communication-sms-java-v2.tar.gz

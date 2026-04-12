@@ -1,0 +1,2 @@
+8597bce43101599168621a03ea57bad37ce683dabf46ee9db59644159e27ed5c  monorepo-management.zip
+406050dce1f0f83cc62b207e687a5e9db02706ad5e638f4c6d60a1fb2bbb6fd6  monorepo-management.tar.gz

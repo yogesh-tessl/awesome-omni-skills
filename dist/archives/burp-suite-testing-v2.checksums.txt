@@ -1,0 +1,2 @@
+238111ebb3fdb3bedde675c9a47ae79d3a855426eaf5853fc144332297879043  burp-suite-testing-v2.zip
+06bcd3d06a137c845f4ca9de548685ea0e7fc43b56691a5ca96669ab1fc63d92  burp-suite-testing-v2.tar.gz

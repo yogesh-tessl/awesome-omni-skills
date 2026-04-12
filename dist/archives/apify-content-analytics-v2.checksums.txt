@@ -1,0 +1,2 @@
+b10b63fc0b5b3b8747d36ab33848c476ff9bb1d41a550251472cc66ef58fd2de  apify-content-analytics-v2.zip
+90a455e5a19b49f7de7ee84dd74c7dffdbd0b84bad281a32199b2ae8ea49c850  apify-content-analytics-v2.tar.gz

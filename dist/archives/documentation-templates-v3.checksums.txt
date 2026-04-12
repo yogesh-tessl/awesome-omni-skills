@@ -1,0 +1,2 @@
+ab6983c7e63925410b5cdb43dc7aeff9a375b5207a7d04ab929b04998dba2663  documentation-templates-v3.zip
+37ec2abf4438335ff9efdcc5a366de5fa236220b7335cd7d83fec3b1e50b3cbe  documentation-templates-v3.tar.gz

@@ -1,0 +1,2 @@
+b13fc8dc324e5caa2b92733ed544230c1bb5d641c1febfb069364593e4bb528e  fal-image-edit-v2.zip
+29cd13d6a9d5021574ef27f25bb240c626e6d70226617893e8f12bdc486c9dde  fal-image-edit-v2.tar.gz

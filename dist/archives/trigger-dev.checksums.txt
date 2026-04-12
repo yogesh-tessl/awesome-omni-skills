@@ -1,0 +1,2 @@
+80aa7819c64d33add90a0bdef1bece07981edfbd73e5fadb71dcd6b7350152a5  trigger-dev.zip
+42f4adaedfba6d6e4d178ff64638188571f27425399b23e5210b8ee1ec13625e  trigger-dev.tar.gz

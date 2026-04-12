@@ -1,0 +1,2 @@
+35d93c65bde44f348801def3208103cc282d84940e8dd886e9207c3965b606b7  finishing-a-development-branch-v2.zip
+570ff7b2cc038103bf43220aa5f44f6e655f95e076f99ac1e02df4da416dec8d  finishing-a-development-branch-v2.tar.gz

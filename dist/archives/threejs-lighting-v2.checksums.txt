@@ -1,0 +1,2 @@
+04b88fdfd2d9757a881b0ffbbc8aee55ac068127ad8ad9a58e0d9bc09d1ffacd  threejs-lighting-v2.zip
+4e854eee3257ec941436c887152e6772ceea2d9ee63b32b5d766a910f6d3fc96  threejs-lighting-v2.tar.gz

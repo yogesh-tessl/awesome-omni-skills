@@ -1,0 +1,2 @@
+cc3607094f7dbab9a18770ceb212a36e9b17f2af2493aff58e93fca40768a7be  domain-driven-design-v3.zip
+fb90a617dc5d8634d63693aa72fd60772c9103c5c9b009797f52565cd0ce878f  domain-driven-design-v3.tar.gz

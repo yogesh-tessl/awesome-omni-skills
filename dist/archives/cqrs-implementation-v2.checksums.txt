@@ -1,0 +1,2 @@
+61e80f90e07b14daa75186b9ae0512de8e52554428523bfe6ef5fe3973744d8d  cqrs-implementation-v2.zip
+e6037d6015a57abfe0c8568cfc7769e2c37d3951df59496c783e8064a92833a4  cqrs-implementation-v2.tar.gz

@@ -1,0 +1,2 @@
+a17eda4ad88524b77b6cf6d4f1df89a7e9838ebf52848ab8f741533d3dca8961  microsoft-teams-automation.zip
+e7e4316625e7d798cca2f4b1844b901e60616b06d801c0a46d58c790d3a95721  microsoft-teams-automation.tar.gz

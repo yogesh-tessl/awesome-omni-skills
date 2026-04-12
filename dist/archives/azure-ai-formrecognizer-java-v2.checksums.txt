@@ -1,0 +1,2 @@
+ef2cb009fc28e502e54fe096268e737c23feadf0b7eaf31fe2c047da527b4bea  azure-ai-formrecognizer-java-v2.zip
+57e88cb34266bd8b8c6518e2785cb2e3b94a5db494c87c8d56773d51fda3df09  azure-ai-formrecognizer-java-v2.tar.gz

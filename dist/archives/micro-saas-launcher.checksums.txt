@@ -1,0 +1,2 @@
+f0b5de2fc707d5d00fa3a54070759aeb44a76323032bccc29405365c59d742ba  micro-saas-launcher.zip
+a6f1e90c012596eb4cda7513f3443a62e289dcbd519037a7081c6515c8ba5436  micro-saas-launcher.tar.gz

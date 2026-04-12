@@ -1,0 +1,2 @@
+3ed12157d6b2558a104a7c5895ad8953b66af52e8db083b94398752431ec5380  postgresql-optimization-v2.zip
+4e343adfb6d7a6b539d051500d77ccbc5ec699b1b126b805ff15efe9485f2a2a  postgresql-optimization-v2.tar.gz

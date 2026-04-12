@@ -1,0 +1,2 @@
+1251e1398d662d696f27de30ba8a30527e37bba9b9f15e258c145f717c76d8d1  azure-storage-blob-java-v2.zip
+0859254a396d7fdb360959d366b5aba0bf90333e16c5e4acb462d0d16019d98f  azure-storage-blob-java-v2.tar.gz

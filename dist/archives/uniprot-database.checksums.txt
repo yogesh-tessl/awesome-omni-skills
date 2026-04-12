@@ -1,0 +1,2 @@
+84196fd7dbe2e6b46cefd7041cad356dba16f9c4bc8f9c48a3c41bdb5354e0b2  uniprot-database.zip
+53a1ff3432c30c11e06600469b34fa5ee8f9e77e0e4b584375da14606d242a71  uniprot-database.tar.gz

@@ -1,0 +1,2 @@
+b8fb06ea33a26f73fb4df5a1218278b35c7ed49293c93041a052f7a845126e37  ffuf-web-fuzzing.zip
+0bb7e28bb8b5a98a84b3710decf2441b6a68a6832240276a40cdfa5ba19b3ce2  ffuf-web-fuzzing.tar.gz

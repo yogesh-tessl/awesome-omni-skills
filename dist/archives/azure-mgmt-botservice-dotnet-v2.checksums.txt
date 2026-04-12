@@ -1,0 +1,2 @@
+3e6bd9b5f8a6ccfb19c39e2cbf611de430ad3790379e77ef042824e54b6a89e0  azure-mgmt-botservice-dotnet-v2.zip
+2e4c3ee16e4e8979a6b08d21bff9579025aa361437d25b2924b5d35130292314  azure-mgmt-botservice-dotnet-v2.tar.gz

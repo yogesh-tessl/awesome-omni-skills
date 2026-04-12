@@ -1,0 +1,2 @@
+e7ab24b5ccd194f9082109e230bce8dc1d313b3d65d89dc787b34327ce40e4e3  azure-monitor-query-py.zip
+ab41943f1a4645d817dd601ebdbd1ad8f0cc83fe60459f3f2bbe084f57a3c2a7  azure-monitor-query-py.tar.gz

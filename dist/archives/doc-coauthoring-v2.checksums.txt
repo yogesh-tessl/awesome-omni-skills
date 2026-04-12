@@ -1,0 +1,2 @@
+e7ea0b52449a1e4fe317aeed5c928db79a8785d0350280cf9b4556965edd58d8  doc-coauthoring-v2.zip
+851fdc8f73f4266b15545edb2ec0c4403d3a9f59db45ac765bab5debd8955e12  doc-coauthoring-v2.tar.gz

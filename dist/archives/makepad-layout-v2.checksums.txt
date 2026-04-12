@@ -1,0 +1,2 @@
+c5dbf04318faf2a56c83ce11f524a8691b0a44a13e8ebec6543ee14004f53c29  makepad-layout-v2.zip
+050f889d8200dc00621e12ba7936ea2c2b656dff2fa0abc7397c9eaec41e73fb  makepad-layout-v2.tar.gz

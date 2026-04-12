@@ -1,0 +1,2 @@
+524247e7536e54761b1215324faa8d1092fcaf125b012c13a0f484a997fae8fc  swift-concurrency-expert-v2.zip
+02c79852eaa3a6312c47a0214cd3bde10752d493ca537f4047a303adfc9b91e6  swift-concurrency-expert-v2.tar.gz

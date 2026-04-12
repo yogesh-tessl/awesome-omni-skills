@@ -1,0 +1,2 @@
+78415a6181c2c76a057fd09889d0fa639c95892d39285f1b07f44e33c3cdcba3  azure-mgmt-fabric-py.zip
+31fb723bb0912201f04f48b4a98a1bb8b380d5d818438620c44bd9ba8e91cc73  azure-mgmt-fabric-py.tar.gz

@@ -1,0 +1,2 @@
+c3a348c189cb5c77b301b1962b553ff5599efa6472c2433a7952b14e6566f0fe  lightning-channel-factories.zip
+84e29e367481a8d1b460a179b69c7a883b0a8dadb61f004ee735b9e953f8d399  lightning-channel-factories.tar.gz

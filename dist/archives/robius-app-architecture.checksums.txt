@@ -1,0 +1,2 @@
+d57d0f6f3e7d80f55cbbbd4cb85e540fa0cbe81ae9d5f1efa3857b0378ea61d9  robius-app-architecture.zip
+8a5cc33e476493ee72a9c8fedac10bb6fd08d9ab535c366acb63bfe9ea80c5ac  robius-app-architecture.tar.gz

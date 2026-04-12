@@ -1,0 +1,2 @@
+56f4c9f4d21c048e64df1ca16420e152edef9e7a800b4f0f32431cf25dc408c3  k6-load-testing-v2.zip
+67ba9d4472e69d0f3721be151a66c3cb348ebc946c48c95d2e1d272334a425b8  k6-load-testing-v2.tar.gz

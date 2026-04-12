@@ -1,0 +1,2 @@
+80dc5139b2d0431329d30bfae7886032be7cbc85189178350a17c2f837aaabc3  dotnet-architect.zip
+73b5c6f87f612d7381bcdddd1de65ed34e9eaefef95dba877335168e301ae871  dotnet-architect.tar.gz

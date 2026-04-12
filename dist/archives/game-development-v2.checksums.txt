@@ -1,0 +1,2 @@
+ad89dc89cac3859171e1aa497c2bc78be457be574d398dffca4c09b5c249e1fe  game-development-v2.zip
+9c97e45dd79b4f83594f4ec1ea2b770731dbeb94cb9de91f94d8901843f96a0a  game-development-v2.tar.gz

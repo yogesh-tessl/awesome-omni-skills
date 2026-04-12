@@ -1,0 +1,2 @@
+f231f98126b85cb766f32e6b8ef1c645e0045c182fe61e7a2c915f499740a626  bevy-ecs-expert-v2.zip
+8b8fe806cb84f57cbeaba4f7adf7f74429c9e94ee4794704af9f165128e439d7  bevy-ecs-expert-v2.tar.gz

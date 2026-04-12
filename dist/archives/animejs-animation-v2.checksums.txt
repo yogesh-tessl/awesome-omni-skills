@@ -1,0 +1,2 @@
+cf7d97bcfbf3715a3d62f40bb9d61942cdc0f776c376232eb2addb264b197a96  animejs-animation-v2.zip
+a7eda8cbd5611f5420b762ceb518a0b1c8ffecd1b830b6ad6677d89803ccf4d8  animejs-animation-v2.tar.gz

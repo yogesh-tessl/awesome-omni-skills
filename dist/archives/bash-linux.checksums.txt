@@ -1,0 +1,2 @@
+b0b7c8fbf0e2513e54a5739929f94066840cbd186c24e3c1c88e1f4ad13cf8ac  bash-linux.zip
+e51563ee0abc6d4bafccfba5f107bdf9116f520dd5c5d98552f37e4f4cfc5588  bash-linux.tar.gz

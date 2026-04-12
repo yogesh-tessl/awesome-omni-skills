@@ -1,0 +1,2 @@
+5d315e59e44689d9bde23ef0940e4c31738ad0b315b0806e4f2e945c9145df20  azure-functions-v3.zip
+bb5c899543d91781a3d8df78071ce8dc207b38a5d4af3740cbd4feec1d88bebd  azure-functions-v3.tar.gz

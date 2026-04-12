@@ -1,0 +1,2 @@
+7d39c26bf216f14029128ac45f2bba0b913ca1eb68597af7fea452488bd3bed8  moodle-external-api-development.zip
+06d0902e119d23bbb135593a45a185f5c66dc7fb54864300d954db7d2b82d8e4  moodle-external-api-development.tar.gz

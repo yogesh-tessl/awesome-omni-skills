@@ -1,0 +1,2 @@
+60db0dad8863b654c7cdca88080c39f52ace57b0fd6f410398e24bd7803402d8  amazon-alexa-v2.zip
+e1c21d89ba15477f495624b7a884581fb93aa7565db0fdfdbec26585b599aad1  amazon-alexa-v2.tar.gz

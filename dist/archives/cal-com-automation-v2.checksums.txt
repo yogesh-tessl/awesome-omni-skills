@@ -1,0 +1,2 @@
+ae9fd0e2d02b0edd20eb8bc3e6ac8124b75701a981d6bb7cb75e9cd4dddfe338  cal-com-automation-v2.zip
+a0cad7f3435939901f16d40e4fb75d19948f72a53fd5db325e24de290110e56d  cal-com-automation-v2.tar.gz

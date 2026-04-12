@@ -1,0 +1,2 @@
+19440e251eececf84ade09e3e21543d18888ec035786efe740a9767d4914e316  nutrition-analyzer-v2.zip
+efb6fbc51dc6b31a6115e9980e43bce3ae8c9453f914ad9ae283e9f1a11160cc  nutrition-analyzer-v2.tar.gz

@@ -1,0 +1,2 @@
+19a605df91f164d249860106f23a09b7ca26140108346f5a5fe034dceef8db8e  content-marketer-v2.zip
+f97c0bfcba29b7b10193db9241b802b0fb5acd5331ef05e42883a8f70f4eeaf2  content-marketer-v2.tar.gz

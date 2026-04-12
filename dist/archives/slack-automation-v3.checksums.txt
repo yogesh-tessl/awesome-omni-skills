@@ -1,0 +1,2 @@
+cadfae431410323e3937d9f20aa2908f3353a4cbeba0336e6903770d890b9d4e  slack-automation-v3.zip
+cf5f6cceaa3b92fcbbab428bbd9c45d2a8e5efe65a405fc10f3482c9fc29d74f  slack-automation-v3.tar.gz

@@ -1,0 +1,2 @@
+9135e39e7c9ace0eefcf6bf630949c806a7740d2aef3dfbdc07d08668b55377c  openapi-spec-generation-v2.zip
+3c84c6424c3476e925d36a0401eabc982e7690de5ced1082b4adbbd1bf3657a1  openapi-spec-generation-v2.tar.gz

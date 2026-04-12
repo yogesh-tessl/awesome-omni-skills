@@ -1,0 +1,2 @@
+9280b2d40c9009d14b0a929df03785644af7deb0fa52846dce3332319cf3f2a1  dbos-typescript-v2.zip
+51b7bc428fbf9477e6841417fbdc31148aa81d96a50c0fd2fbc75e5ab871446f  dbos-typescript-v2.tar.gz

@@ -1,0 +1,2 @@
+4ca5b612a090c91d429909378fcf22b7499fe83b667fb7be16ccb078353585ff  framework-migration-legacy-modernize-v2.zip
+6b27a33fe99ff07d9db228fbdb5af627ad71739d4ab5a293b2cf0472152a8f69  framework-migration-legacy-modernize-v2.tar.gz

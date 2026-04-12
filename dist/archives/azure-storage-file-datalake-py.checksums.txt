@@ -1,0 +1,2 @@
+425af398ab272ae5486c00ad255d2f4c7ca7fafdc6b1afa14d561695a399d5b6  azure-storage-file-datalake-py.zip
+f54f95d2d9399d3649822e9d44e74ce639d4d1353d6b06512327ecb4c5d57fee  azure-storage-file-datalake-py.tar.gz

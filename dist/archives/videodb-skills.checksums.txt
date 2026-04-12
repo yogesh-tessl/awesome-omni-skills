@@ -1,0 +1,2 @@
+211d70fe3aad0c6a40cf0d1a216692ebb1ab725e55bfc0f07ef5ea0dce8f1f85  videodb-skills.zip
+8a9da17342ee7fddda286410055382332c771b565951a2b44f664b27ad84a76d  videodb-skills.tar.gz

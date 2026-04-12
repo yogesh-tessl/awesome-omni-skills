@@ -1,0 +1,2 @@
+5bcd0627a6745efe36e4bb22f77a417effb8967057c868c77cb7e28c5b076235  windows-privilege-escalation-v2.zip
+0673c8d38a1619b230c9451447df66b0bb5874f8aa7a0847640f46919247d340  windows-privilege-escalation-v2.tar.gz

@@ -1,0 +1,2 @@
+62a6e172eb6eed38c4ca3d38a7fa8092019bcf5f9a796115c96d6bedb7697b25  andrej-karpathy-v2.zip
+5444dafb1d91498b312c53001ec012f08821340861565d5e86d431b0b2ed3c9e  andrej-karpathy-v2.tar.gz

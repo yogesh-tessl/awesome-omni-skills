@@ -1,0 +1,2 @@
+85534813e0ab4e4a02e22a4052b3bf20731afe870b1d577b3d83d7ed2591fea7  projection-patterns-v3.zip
+e02b940b8dffb84170e8a7779d9446538b5f01d3337821ec51bdcbe237aa7760  projection-patterns-v3.tar.gz

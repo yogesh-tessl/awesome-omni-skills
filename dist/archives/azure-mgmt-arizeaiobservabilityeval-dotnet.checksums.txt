@@ -1,0 +1,2 @@
+ed6870d8420cba7d06f4b10c80f58e3d2dc2d82e16248c21126a1d9ff31261a7  azure-mgmt-arizeaiobservabilityeval-dotnet.zip
+837efea6b9d85925fadf50bf8769a89b4a296dc65c34c445682a30ff9457071a  azure-mgmt-arizeaiobservabilityeval-dotnet.tar.gz

@@ -1,0 +1,2 @@
+30509dda7c08a7e6fe36f0df693487375d5aa6f91f76997310adab7c09898870  azure-data-tables-java.zip
+2af835e2d30ba9c4868eeb50b044181b6f13525f782b9bf0470173da8f3966b7  azure-data-tables-java.tar.gz

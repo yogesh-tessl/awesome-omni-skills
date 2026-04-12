@@ -1,0 +1,2 @@
+9456e4513a3f33831ac4fe61957e8fd78cf914541cce93daf448e8a28df691be  azure-containerregistry-py-v2.zip
+1297f2d4d628c73a0b2ac292005b494718cab0f42b192844e4c400707f910563  azure-containerregistry-py-v2.tar.gz

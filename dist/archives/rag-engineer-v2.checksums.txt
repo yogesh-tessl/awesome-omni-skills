@@ -1,0 +1,2 @@
+71c6c8e5d5b361c301a5eb9adc16935e539ca46673fb1e96a63ab0c3486d4138  rag-engineer-v2.zip
+4b46dee6b43335b2c2fb805dfc7e1cb500c43e6007375e95d1afee5f1476f2bd  rag-engineer-v2.tar.gz

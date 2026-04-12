@@ -1,0 +1,2 @@
+68ed39c978f9379dffdf7e994597c0c56caf2f688a7307e03ada58422e16a77c  spec-to-code-compliance-v2.zip
+f37d698343f83a28ba2b2115bda4257e20d37f3e7d5054558c2729a09e8dbd44  spec-to-code-compliance-v2.tar.gz

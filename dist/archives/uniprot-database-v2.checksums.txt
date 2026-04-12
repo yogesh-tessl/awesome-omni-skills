@@ -1,0 +1,2 @@
+f8ae2ed8e42910a3a0378b443e5457ad3ad9a23c222d27ebf2c0f26e63182c08  uniprot-database-v2.zip
+785ef0c0b0f50b650943509bb4eb3887162d3f428d7fc9da6ba93a9a147c0e44  uniprot-database-v2.tar.gz

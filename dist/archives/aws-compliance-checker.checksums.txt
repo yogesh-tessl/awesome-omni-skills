@@ -1,0 +1,2 @@
+7b44d96bd83ef8b99621834c3437dde3350cf669e1eee6318dd5ee2fc002534d  aws-compliance-checker.zip
+49452b7853917713b48ddf356cb3bdd448f700fe42ef41acfdc4b4b6b1a620a3  aws-compliance-checker.tar.gz

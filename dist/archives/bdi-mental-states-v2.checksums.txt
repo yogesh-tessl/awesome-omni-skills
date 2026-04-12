@@ -1,0 +1,2 @@
+a19c7f849b9ddc55d7bbab2f57036a80b52cc164595ba3d3063095d2c4e4d050  bdi-mental-states-v2.zip
+bd3684ad99ea25eee2bfd74b8e0b2317f1903b1ce7c2c8bfb5be717df70d2a96  bdi-mental-states-v2.tar.gz

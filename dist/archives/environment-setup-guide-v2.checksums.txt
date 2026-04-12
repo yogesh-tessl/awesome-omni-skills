@@ -1,0 +1,2 @@
+786fdb338ad2a9e51f0bb86a56a6c6a67ed2549bb0b4b14e50ac3cc86afcf473  environment-setup-guide-v2.zip
+0d1262c38ce3212ae170477a337bbb216929c9b4f374bb45ef164e0438625534  environment-setup-guide-v2.tar.gz

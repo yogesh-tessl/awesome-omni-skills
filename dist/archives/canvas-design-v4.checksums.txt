@@ -1,0 +1,2 @@
+bd87966ac9dea2cfdbabb42e0ed5909584e82be2974c0452431b5261ece7e12f  canvas-design-v4.zip
+5d159c8c36c338ebdd0142eed8431117efcd2b71cc006bb553beff31d4368153  canvas-design-v4.tar.gz

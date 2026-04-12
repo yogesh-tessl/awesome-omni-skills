@@ -1,0 +1,2 @@
+70d46079174173208f492dd318ad6eba3bec3f00291c77b47fd82a42b6ab7d22  prompt-engineering-v2.zip
+56a692b5af0886de0f14c38e1b9baaff829b4c141e501f7a1abdeca92d02b05f  prompt-engineering-v2.tar.gz

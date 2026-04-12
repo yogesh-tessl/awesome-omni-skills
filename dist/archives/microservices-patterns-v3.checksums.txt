@@ -1,0 +1,2 @@
+c0652aff8e71b30350cae36c9bfac358cfab36baccc0e28214a0f1aaa2b5cb4a  microservices-patterns-v3.zip
+0834c35942fbc621e21d4d0bea6cd69b7127c400dcdb90b74a7f1bafea7f5ae7  microservices-patterns-v3.tar.gz

@@ -1,0 +1,2 @@
+9035613d6fd130618a48d09cd627fa93d8ef29e9a65b24264907cc199f01571b  paywall-upgrade-cro.zip
+0b1985d88600381a3e6a6f4fbfe753506b02ce7d1bdea5e5391e14be5493864c  paywall-upgrade-cro.tar.gz

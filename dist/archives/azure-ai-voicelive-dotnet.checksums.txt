@@ -1,0 +1,2 @@
+accc41718aa00faa39d401e29805748498a7aaae782f4a5d8a8e514205aff6dd  azure-ai-voicelive-dotnet.zip
+8bfd95967c1a417db6d1470e7f523d4837b7a4bc26bf165e9bbb87a0b51465f6  azure-ai-voicelive-dotnet.tar.gz

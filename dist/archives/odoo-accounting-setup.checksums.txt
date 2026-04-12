@@ -1,0 +1,2 @@
+6134e9be0c38536c76fe4a1094fcf7a1177979bbad89d7931ef6c6a7fc1333d9  odoo-accounting-setup.zip
+7bed50ee88a1470637c27088e001c2c7c8b7c25f1e803f6b7491720e92fa9ff8  odoo-accounting-setup.tar.gz

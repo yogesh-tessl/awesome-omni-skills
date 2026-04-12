@@ -1,0 +1,2 @@
+374fc0fc6af0915bb110dd76a6aca7ad1922e77034d85ff7fac589c7d760498b  azure-maps-search-dotnet-v2.zip
+0e13758e49053db4213160ac532935a1cfe82a5f2d3963e02769ae3f41681241  azure-maps-search-dotnet-v2.tar.gz

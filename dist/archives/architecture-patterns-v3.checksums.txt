@@ -1,0 +1,2 @@
+fa98f5f8c65dc1988f1eae1dc5cbfb0cc8641b3af31fee6bc90a98a964f908f9  architecture-patterns-v3.zip
+a42dbe72f2d6dcd2b3cec3634514b7180fe3279685aa1a9363477447450b497f  architecture-patterns-v3.tar.gz

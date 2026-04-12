@@ -1,0 +1,2 @@
+521295cb1dc1efa240f4bc99d8e2508aa309a23d0dd01fba05d81585400b81db  kubernetes-architect-v3.zip
+ee848704d820b25ce23fab515c6a84733a9ab64d608d61e4120af44901a0cdf5  kubernetes-architect-v3.tar.gz

@@ -1,0 +1,2 @@
+2e28870780b1b562057d306ecab0a909163ebfe185c6667e5abe15703e2fa9d5  ui-visual-validator.zip
+0f703c21a4b6c0fad3c62f31710e01217f0b27cffe1d700a220339e7121b1a4c  ui-visual-validator.tar.gz

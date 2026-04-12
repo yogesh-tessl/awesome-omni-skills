@@ -1,0 +1,2 @@
+370a6332d449f5f89f25e66eea0275ce6a5f0cab8d95f04836e9d00b22756022  metasploit-framework.zip
+ac56a4d6fb0754211b1a3025f88e25c6350b53810a07b48a7d056e61cdcac3ac  metasploit-framework.tar.gz

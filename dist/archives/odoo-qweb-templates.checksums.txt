@@ -1,0 +1,2 @@
+d478cef1b8707eb06bedf73b5d6e85af71cab5d9010237feb0113350d1b351e9  odoo-qweb-templates.zip
+89cc5ee7f2fe1385332ca8d8b9ba80cc5e85824add8a7c97f19cfd067292c187  odoo-qweb-templates.tar.gz

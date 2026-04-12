@@ -1,0 +1,2 @@
+d3e3ccb271051bbe961dfdb4e280c2672e7d3a598cf0389b51c347af81307d6e  cc-skill-project-guidelines-example.zip
+a88827fd3889d9d5afe2e12eeb10fdbcf2e9b578f49041d4528c851409447225  cc-skill-project-guidelines-example.tar.gz

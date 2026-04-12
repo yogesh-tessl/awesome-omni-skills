@@ -1,0 +1,2 @@
+7a88a7061e1613d399d839a3aa5fae31dba31c07f0ff4672349604f6f5b08d42  swiftui-liquid-glass-v2.zip
+e20476c01c23f90c5a3aa80ab4e5ae2fc6a92a6b4b6ebea92e83d29f4c62aab9  swiftui-liquid-glass-v2.tar.gz

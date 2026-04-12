@@ -1,0 +1,2 @@
+b6933f67062f0c5ee8ef5eeef5920bcaae7921bd03b23efdd16852ffc03a2758  cloud-architect-v2.zip
+f2b2ed2ca01843b0907a21232372b35bcf72b574889be7e8025d4a3c6a766159  cloud-architect-v2.tar.gz

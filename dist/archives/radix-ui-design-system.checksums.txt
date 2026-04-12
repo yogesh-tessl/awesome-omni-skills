@@ -1,0 +1,2 @@
+a5f4ca13b50e8b00ee1259a748f94860ec7641c81694ff14ee1c66c9e1db609c  radix-ui-design-system.zip
+c295f3f91f64d04329a313dc12638d404b5b85beeb5d63cd44ef6e55e7a90c28  radix-ui-design-system.tar.gz

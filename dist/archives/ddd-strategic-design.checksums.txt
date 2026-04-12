@@ -1,0 +1,2 @@
+4c973d3ca67b2230fd4fc892137f2940122f71c940d5f0c2f4f5dc745ede0caf  ddd-strategic-design.zip
+361dd92220cb13400d6aacc2adaefbb9ff7d837a6f8700f9f15f2f0547b09ee2  ddd-strategic-design.tar.gz

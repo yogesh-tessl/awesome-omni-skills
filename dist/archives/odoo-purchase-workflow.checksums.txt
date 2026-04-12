@@ -1,0 +1,2 @@
+7a538f6b1a3101e05344a05afa1aa5973ad00e858824754d2842a466d213df56  odoo-purchase-workflow.zip
+ba7de3eaee09906c4fb499db2327d4f236c5eb698cd1daba9f769a2c51d17048  odoo-purchase-workflow.tar.gz

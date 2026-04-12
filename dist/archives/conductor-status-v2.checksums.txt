@@ -1,0 +1,2 @@
+6b6b1186de05177c73943cc8bbfb6365289dc8aa2bdc476efb6fdb1d79a7008a  conductor-status-v2.zip
+eefc6814c8657326ef871c41bc27b9e501e136166b90ce56774c23ec613a82d1  conductor-status-v2.tar.gz

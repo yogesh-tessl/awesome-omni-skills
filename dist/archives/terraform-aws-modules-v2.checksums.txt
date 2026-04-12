@@ -1,0 +1,2 @@
+c41242fbbc67ef6c7b3749a5185046dbfbf7281b530bb329481c53174a095853  terraform-aws-modules-v2.zip
+e8ce178abef90f9d40a14990bc3aedce96dbe9e3a9ad70c0d661204b44174892  terraform-aws-modules-v2.tar.gz

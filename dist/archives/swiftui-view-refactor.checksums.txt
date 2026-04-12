@@ -1,0 +1,2 @@
+55baea66f01cabf2d17668ef16999bd9f3833b4d777922781b3612bb75212aa4  swiftui-view-refactor.zip
+170c1ad7664d69fcb877cc3c1b2c132e2924010ce157c09034da67fc03839d0f  swiftui-view-refactor.tar.gz

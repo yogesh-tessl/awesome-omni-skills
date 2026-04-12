@@ -1,0 +1,2 @@
+687ed00680abd95990ac228b78ad16edd0ae6810f7010d07265b58d8a6017606  data-engineering-data-pipeline-v2.zip
+9d14945adb427e8d8b851308975b8f5c638c75541aa87c2c2d938aa0727151f5  data-engineering-data-pipeline-v2.tar.gz

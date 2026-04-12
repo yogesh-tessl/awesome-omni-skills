@@ -1,0 +1,2 @@
+5706370f5d9501a1056e5f571014b6fbfe2f952d06328636be405852409cbc92  react-ui-patterns-v2.zip
+ee8fcde47672b76f636409ff4ec0dc0d7d405fb44c82e5f83fbf72dfdd311443  react-ui-patterns-v2.tar.gz

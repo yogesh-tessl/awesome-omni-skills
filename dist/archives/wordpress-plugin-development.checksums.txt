@@ -1,0 +1,2 @@
+74c2df649a8dcb36a7fc61d45225aab5892f1ee5536d63809881f38b788104bf  wordpress-plugin-development.zip
+ee8e7ba55843f4e30aff8ff4a2c9abd594ab49f55e9ac9eca55d00369d48a41a  wordpress-plugin-development.tar.gz

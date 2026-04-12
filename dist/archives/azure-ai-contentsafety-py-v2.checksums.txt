@@ -1,0 +1,2 @@
+b8cbdfe911ce56a1fc29f4ed97492f50163e9386de84c89a68cc3716c664f839  azure-ai-contentsafety-py-v2.zip
+b7f0d60bfe335d54c0ceb34fd2b867599bc5c2f2b6ea0345518e41e5e6b4f716  azure-ai-contentsafety-py-v2.tar.gz

@@ -1,0 +1,2 @@
+2ec1928dc2eb9fa44d4011db7a0abe399008a10428288142780d6e9f8ddc55ef  fp-taskeither-ref.zip
+a430866b072d82e61328dc539112ecd878341a46ca0a03fa598b03ae86db83d8  fp-taskeither-ref.tar.gz

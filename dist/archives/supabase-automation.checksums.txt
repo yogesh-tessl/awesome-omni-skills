@@ -1,0 +1,2 @@
+1fde77fb653118d0d97b37a0b874e8e79fd670af06697ccd44a0bc0a0893d8fe  supabase-automation.zip
+658d76bb74d487a346c6557f9c7a2523aa2102ccd3fc95f899a294d537a86c33  supabase-automation.tar.gz
