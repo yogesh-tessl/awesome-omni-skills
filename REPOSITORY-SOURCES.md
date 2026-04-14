@@ -54,7 +54,7 @@ Merging a row here still does **not** enable sync and does **not** open a PR aut
 | vercel-labs-agent-skills | https://github.com/vercel-labs/agent-skills | main | skills | tracked | vercel-labs | review-required | fully merged through native PR #10 and curated PR #11 |
 | tech-leads-club-agent-skills | https://github.com/tech-leads-club/agent-skills.git | auto | auto | candidate | tech-leads-club | review-required | grouped monorepo pilot for smart discovery under packages/skills-catalog/skills |
 | diegosouzapw-omni-skills-dashboard-acceptance-pilot-20260331 | https://github.com/diegosouzapw/omni-skills-dashboard-acceptance-pilot-20260331 | main | skills | disabled | diegosouzapw | internal-pilot | dashboard acceptance pilot retained as a public example row |
-| license-failure-source | /tmp/tmpcgi9ppi_/source-license-failure | auto | auto | tracked | tmpcgi9ppi_ | review-required | added from the private dashboard runtime |
+| license-failure-source | /tmp/tmpkn1wpk4c/source-license-failure | auto | auto | tracked | tmpkn1wpk4c | review-required | added from the private dashboard runtime |
 <!-- registry:repositories:end -->
 
 ## 📊 Registry Status
